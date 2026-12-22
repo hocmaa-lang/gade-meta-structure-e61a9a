@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GA-DE · מבנה המדיה במטא: היום ומה משנים</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0c0d);--ink:light-dark(#141113,#f5eff1);--mut:light-dark(#655c60,#b5a9ae);--line:light-dark(#e3dadd,#38303a);--soft:light-dark(#fbeef3,#231820);--acc:light-dark(#b32a63,#f07aa8);--good:light-dark(#0a6b3a,#5fd394);--bad:light-dark(#a3261c,#ff8a7a);--warn:light-dark(#8a5a00,#f2c14e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(16px,calc((100vw - 1200px)/2))}
+.top{background:#b32a63;color:#fff}.soft{background:var(--soft)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 10px;font-weight:800}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.15;margin:0 0 6px;font-weight:800}
+h3{font-size:21px;margin:30px 0 4px}p{margin:0 0 12px;max-width:74ch}
+.mut{color:var(--mut)}bdi{unicode-bidi:isolate}
+.sum{display:grid;margin-top:26px}
+.sum a{display:grid;grid-template-columns:110px 2fr 1.4fr;gap:16px;align-items:center;color:#fff;text-decoration:none;border-top:1px solid #ffffff66;padding:14px 0}
+.sum a:hover strong,.sum a:focus-visible strong{text-decoration:underline}
+.sum b{font-size:34px;line-height:1;font-weight:800}.sum small{font-size:14px;display:block;opacity:.9}.sum strong{font-size:19px}
+ol,ul{margin:0;padding-inline-start:22px}li{margin-bottom:10px;max-width:80ch}
+.set{border-top:2px solid var(--line);padding:26px 0 8px}
+.head{display:flex;justify-content:space-between;gap:20px;align-items:start;flex-wrap:wrap}
+.head h3{margin:0}.head .id{font-size:14px;color:var(--mut)}
+.tag{flex:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:8px;border:2px solid currentColor}
+.t-keep{color:var(--good)}.t-move{color:var(--acc)}.t-end{color:var(--mut)}.t-stop{color:var(--bad)}.t-fix{color:var(--warn)}
+dl{display:grid;grid-template-columns:140px 1fr;margin:14px 0 0}
+dt,dd{margin:0;padding:8px 0;border-top:1px solid var(--line)}dt{font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px;margin:18px 0}
+.nums b{display:block;font-size:25px;line-height:1.15}.nums span{font-size:14px;color:var(--mut)}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px 16px;margin-top:14px}
+figure{margin:0}video,.pic{width:100%;aspect-ratio:9/16;object-fit:contain;background:#141113;border-radius:8px;display:block}
+.pic{aspect-ratio:4/5;background:#fff;border:1px solid var(--line)}
+.car{display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:4/5;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px}
+.car img{width:100%;height:100%;object-fit:contain}
+figcaption{font-size:14px;padding-top:8px;line-height:1.45}figcaption strong{font-size:15px;display:block;direction:ltr;text-align:right;overflow-wrap:anywhere}
+figcaption .v{display:inline-block;margin-top:6px;font-weight:700}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.box{border:1px solid var(--line);border-top:6px solid var(--acc);border-radius:10px;padding:16px 18px;background:var(--bg)}
+.box .pct{font-size:34px;font-weight:800;color:var(--acc);line-height:1}.box h3{margin:6px 0 2px}.box .nm{font-size:13px;color:var(--mut);direction:ltr;text-align:right}
+.box ul{margin-top:10px}.box li{font-size:15px;margin-bottom:6px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.mini img{width:54px;height:72px;object-fit:cover;border-radius:6px;background:#141113;border:1px solid var(--line)}
+.mini .new{width:54px;height:72px;border-radius:6px;border:2px dashed var(--line);display:grid;place-items:center;font-size:12px;color:var(--mut);text-align:center;line-height:1.2}
+table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mut)}
+.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:14px;margin-top:16px;max-width:820px}
+.bar{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center}
+.bar .tr{height:26px;background:var(--line);border-radius:6px;overflow:hidden;display:flex}
+.bar .tr i{display:block;height:100%}
+.lg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-top:10px}.lg span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;background:var(--c);vertical-align:-1px}
+.st{font-weight:700;white-space:nowrap}.st.w{color:var(--warn)}.st.g{color:var(--good)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+@media(max-width:640px){.sum a{grid-template-columns:70px 1fr;gap:4px 12px}.sum a>span:nth-of-type(2){grid-column:2}dl{grid-template-columns:1fr}dd{border:0;padding-top:0}.ads{grid-template-columns:1fr 1fr}.bar{grid-template-columns:90px 1fr 56px}table{font-size:14px}}
+</style></head><body>
+<header class="band top">
+<h1>מבנה המדיה במטא: מה רץ היום ומה משנים לינואר</h1>
+<p>GA-DE ארה״ב, פייסבוק ואינסטגרם. הנתונים הם של 8–21.12.2026 לפי הדיווח של מטא, שמייחסת לעצמה בערך פי 4 רכישות ממה שנרשם בחנות. אף שינוי עוד לא בוצע. כל מה שמסומן כאן מחכה לאישור.</p>
+<nav class="sum" id="sum"></nav>
+</header>
+
+<section class="band soft"><h2>בקצרה: שבעה שינויים</h2>
+<ol>
+<li><strong>קבוצת הסרטונים הופכת לקמפיין הראשי (A).</strong> היא היחידה שמביאה רכישות מקהל חדש. התקציב עולה מ-$45 ל-$84 ביום, אחרי שמבצעי ינואר מאושרים.</li>
+<li><strong>כל המודעות בקמפיין הראשי כתובות על ״פריט שני ב-50%״.</strong> כשהמבצע נגמר, צריך מודעות חדשות עם טקסט קבוע, כי מטא לא מאפשרת לערוך טקסט של מודעה קיימת. מעלים אותן ביום אחד.</li>
+<li><strong>הריטרגטינג נגמר ב-24.12 ולא מאריכים אותו.</strong> במקומו קמפיין C בבסיס של $10 ביום, שגדל רק בימי מבצע חזק.</li>
+<li><strong>קמפיין TRUE COLOR נסגר, ושלוש המודעות שלו עוברות לקמפיין הראשי.</strong> המודעות עלו ב-21.12 ועוד לא הוציאו כסף.</li>
+<li><strong>האאוטלט נשאר כמו שהוא.</strong> צריך רק להוציא מהסט את שפתון SELFIE #851, שכמעט נגמר.</li>
+<li><strong>שתי מודעות לא ממשיכות:</strong> עיפרון השפתיים (IG14), שהוציא $96 בלי רכישה, וגרסת המסקרה SELFIE LASH, לפי תוכנית ינואר.</li>
+<li><strong>בונים שני קהלים חסרים:</strong> מבקרים ב-30 הימים האחרונים, וצופים בסרטונים ב-30 הימים האחרונים.</li>
+</ol></section>
+
+<section class="band" id="now"><h2>מה רץ היום</h2>
+<p>כל קבוצת מודעות שרצה או רצה עד לאחרונה, עם המודעות שבתוכה. התווית בצד מראה מה קורה לקבוצה במבנה החדש. מתחת לכל מודעה כתוב מה קורה לה.</p>
+<div id="sets"></div></section>
+
+<section class="band soft" id="new"><h2>המבנה החדש: שלושה קמפיינים קבועים</h2>
+<p>פייסבוק ואינסטגרם רצים באותם קמפיינים. כל מודעה עולה בכל הגדלים, ומטא מחלקת בין פיד, סטורי ורילס. מבצע לא מקבל קמפיין משלו. הוא נכנס כמודעות לקמפיין קבוע ויוצא כשהוא נגמר.</p>
+<div class="cols" id="cols"></div></section>
+
+<section class="band" id="budget"><h2>תקציב יומי: היום מול המבנה החדש</h2>
+<p>היום $94 ביום על ארבע קבוצות. במבנה החדש $113 ביום בבסיס, ועוד תוספות בימי מבצע. את ההגדלה מומלץ לעשות רק אחרי שמבצעי ינואר מאושרים.</p>
+<div class="bars" id="bars"></div>
+<div class="lg"><span style="--c:#b32a63">רכישות כלליות (A)</span><span style="--c:#e07aa3">אאוטלט (B)</span><span style="--c:#6b4a59">ריטרגטינג (C)</span><span style="--c:#c9b8bf">TRUE COLOR</span></div></section>
+
+<section class="band soft" id="todo"><h2>רשימת השינויים, לפי סדר</h2>
+<p>כל שורה היא פעולה אחת בממשק. שום דבר לא יבוצע בלי אישור.</p>
+<table><thead><tr><th>#</th><th>מה עושים</th><th>מתי</th><th>סטטוס</th></tr></thead><tbody id="todo-rows"></tbody></table></section>
+
+<section class="band" id="aud"><h2>קהלים</h2>
+<p>בקמפיין הראשי הקהל רחב, ומטא בוחרת לבד. הרשימות רק אומרות לה את מי לא להראות ואת מי לספור כלקוחה קיימת. בריטרגטינג הרשימות הן הקהל עצמו.</p>
+<table><thead><tr><th>קהל</th><th>מה זה</th><th>איפה משמש</th><th>מצב בחשבון</th></tr></thead><tbody id="aud-rows"></tbody></table>
+<p class="mut" style="margin-top:14px">לא משתמשים בקהלים דומים, בתחומי עניין או בפילוח לפי גיל. בהיסטוריה של החשבון כולם הפסידו לקהל הרחב. את הפרסונה מכניסים בקריאייטיב.</p></section>
+
+<section class="band soft"><h2>לאישור מול שרון</h2>
+<p>ארבע נקודות שבהן המבנה שונה מתוכנית ינואר שאושרה:</p>
+<ol>
+<li><strong>C1 ו-C2 מתאחדים לקמפיין אחד.</strong> שני קמפיינים רחבים, אחד של $54 ואחד של $35, יתחרו על אותו קהל. עם תקציב של $4,000 בחודש אף אחד מהם לא יסיים את שלב הלמידה. במקום קמפיין נפרד ללקוחות חדשות מגדירים תקרה של 20% מהתקציב ללקוחות קיימות.</li>
+<li><strong>C4 רץ כקבוצה אחת ולא כשתיים.</strong> קבוצה של $8 ביום לא לומדת. ריטרגטינג בלי מבצע חזק הביא ROAS של 0.84 בשבועיים האחרונים.</li>
+<li><strong>TRUE COLOR נכנס כמודעות בקמפיין הראשי.</strong> כקמפיין נפרד הוא הביא ROAS של 0.86. קמפיינים של מוצר בודד לא הצליחו בחשבון הזה אף פעם.</li>
+<li><strong>מתחילים ב-$113 ביום ולא ב-$129.</strong> המבצעים בתוכנית עדיין לא אושרו, וחלקם שונים מהגאנט הישראלי.</li>
+</ol></section>
+
+<footer class="band"><p class="mut">מקור: חשבון המודעות של GA-DE במטא (1772731329423946), נמשך ב-22.12.2026. הנתונים הם 14 ימים, 8–21.12, לפי שיוך ברירת המחדל של מטא. ROAS ו-CPA מחושבים מהרכישות שמטא מדווחת. ההחלטה אם הפרסום רווחי נקבעת לפי ההזמנות בחנות. המדיה היא הקבצים שעלו למודעות. בקרוסלות קטלוג מוצגות דוגמאות, ומטא בוחרת את המוצרים לכל צופה.</p></footer>
+
+<script>{
+const $=n=>'$'+Number(n).toLocaleString('en-US',{maximumFractionDigits:0});
+const $2=n=>'$'+Number(n).toFixed(2);
+const b=s=>`<bdi>${s}</bdi>`;
+const SETS=[
+ {n:'VIDEO | A+ US broad | 2ND50 + bags | 13.12',camp:'GADE ALWAYS ON | A+ Sales | US',tag:['להמשיך: הופך לקמפיין A','t-move'],
+  dl:[['תקציב','$45 ביום'],['קהל','ארה״ב, גיל 18–65, קהל רחב. מוחרגות כל הקונות (5 רשימות)'],['מבצע בטקסט','פריט שני ב-50%, כל דצמבר']],
+  k:[358.53,5,1.73,71.71,3.25],
+  ads:[
+   {f:'lib35',n:'LIB35 lash (SELFIE mascara)',s:163.31,c:48,p:2,v:151,x:['לא ממשיכה: בתוכנית ינואר הגרסה הזו נעצרת','t-stop']},
+   {f:'lib11',n:'LIB11 inbar IDYLLIC blush',s:72.54,c:26,p:1,v:175.5,x:['עוברת ל-A עם טקסט קבוע','t-move']},
+   {f:'ig04',n:'IG04 Blush stick',s:38.52,c:6,p:1,v:119.39,x:['עוברת ל-A עם טקסט קבוע','t-move']},
+   {f:'ig03',n:'IG03 Get the look',s:20.70,c:8,p:0,v:0,x:['עוברת ל-A. מעט נתונים','t-move']},
+   {f:'ig16',n:'IG16 Blush x contour creator',s:6.08,c:1,p:0,v:0,x:['מטא כמעט לא מוציאה עליה. להחליף ב-UGC חדש','t-fix']},
+   {f:'lib23',n:'LIB23 may_davary blush stick',s:4.06,c:0,p:0,v:0,x:['מטא כמעט לא מוציאה עליה. להחליף ב-UGC חדש','t-fix']}]},
+ {n:'RT | warm + past buyers + subscribers | excl Purch7 | 2ND50',camp:'GADE ALWAYS ON | A+ Sales | US',tag:['נגמר ב-24.12. לא מאריכים','t-end'],
+  dl:[['תקציב','$15 ביום'],['קהל','גיל 25–65: מבקרים באתר, עגלה, קופה, מעורבות ב-IG וב-FB, קונות עבר ומנויות. מוחרגות קונות של 7 ימים'],['מבצע בטקסט','פריט שני ב-50%']],
+  k:[330.61,2,0.84,165.31,3.39],
+  ads:[
+   {f:'client',n:'DEC26 RT | client video story + P1T2 feed',s:168.87,c:31,p:2,v:278.48,x:['עוברת לקמפיין C','t-move']},
+   {f:'ig14',n:'IG14 Lip liner shades',s:95.92,c:21,p:0,v:0,x:['לא ממשיכה: $96 בלי רכישה','t-stop']},
+   {f:'ig03',n:'IG03 Get the look 0-100',s:18.70,c:2,p:0,v:0,x:['נגמרת עם הקבוצה','t-end']},
+   {f:'ig04',n:'IG04 Blush stick swatch',s:7.08,c:2,p:0,v:0,x:['נגמרת עם הקבוצה','t-end']},
+   {f:'ig11',n:'IG11 Blush card',s:4.45,c:0,p:0,v:0,x:['נגמרת עם הקבוצה','t-end']}]},
+ {n:'Advantage Ad set (OUTLET)',camp:'DEC26 | OUTLET up to 60% | ASC | US',tag:['להשאיר: הופך לקמפיין B','t-keep'],
+  dl:[['תקציב','$19 ביום'],['קהל','Advantage+ קניות, ארה״ב'],['פתוח','שפתון SELFIE #851 קיבל חלק גדול מהתקציב, ונשארה ממנו יחידה אחת. צריך להוציא אותו מהסט ידנית']],
+  k:[216.03,5,1.95,43.21,2.24],
+  ads:[{car:['o_0','o_1','o_2','o_3'],n:'DEC26 | carousel outlet (in-stock, no perfume)',s:212.85,c:105,p:5,v:420.32,x:['נשארת. הטובה בחשבון','t-keep']}]},
+ {n:'TRUE COLOR | US broad A+ | no Audience Network',camp:'GADE ALWAYS ON | CATALOG TRUE COLOR | US',tag:['נסגר. המודעות עוברות ל-A','t-move'],
+  dl:[['תקציב','$15 ביום ברמת הקמפיין'],['קהל','ארה״ב, קהל רחב, בלי Audience Network'],['הערה','ההוצאה של השבועיים הייתה על מודעות שכבר נעצרו. שלוש המודעות הנוכחיות עלו ב-21.12 ועוד לא הוציאו כסף']],
+  k:[158.46,2,0.86,79.23,1.69],
+  ads:[
+   {f:'lib09',n:'EYESHADOW – LIB09 SELFIE palette video',s:0,c:0,p:0,v:0,x:['עוברת ל-A','t-move']},
+   {car:['es_0','es_1','es_2','es_3'],n:'EYESHADOW – catalog carousel, 9 products',s:0,c:0,p:0,v:0,x:['עוברת ל-A','t-move']},
+   {car:['tc_0','tc_1','tc_2','tc_3'],n:'TRUE COLOR – satin lipstick catalog carousel',s:0,c:0,p:0,v:0,x:['עוברת ל-A','t-move']}]},
+ {n:'SPRAY GWP | RT warm + past buyers + subscribers | 10–18.12',camp:'GADE ALWAYS ON | A+ Sales | US',tag:['הסתיים ב-18.12','t-end'],
+  dl:[['תקציב','$15 ביום'],['מבצע','ספריי מתנה עם כל תיק, עד 18.12'],['מצב','מופיעה כפעילה, אבל תאריך הסיום עבר ואין הוצאה']],
+  k:[126.15,2,1.95,63.08,null],
+  ads:[
+   {img:'spray_feed',n:'SPRAY GWP | approved mobile banner',s:73.22,c:26,p:2,v:246,x:['הסתיימה','t-end']},
+   {f:'ig05',n:'IG05 Bag It Love It',s:47.20,c:14,p:0,v:0,x:['הסתיימה','t-end']}]}
+];
+document.getElementById('sum').innerHTML=[
+ ['3','קמפיינים קבועים','היום 3 פעילים, ו-TRUE COLOR נסגר. אחד חדש לריטרגטינג','#new'],
+ ['3','קבוצות מודעות','היום 5. קבוצה אחת בכל קמפיין, כי התקציב לא מספיק ליותר','#now'],
+ ['$113','תקציב יומי בבסיס','היום $94. ועוד תוספות בימי מבצע','#budget'],
+ ['10','שינויים בממשק','לפי סדר. אף אחד לא בוצע','#todo']
+].map(([x,t,s,h])=>`<a href="${h}"><b>${b(x)}</b><span><strong>${t}</strong><small>${s}</small></span><span><small>לפרטים</small></span></a>`).join('');
+const media=a=>a.car?`<div class="car">${a.car.map(f=>`<img src="media/${f}.jpg" alt="" loading="lazy">`).join('')}</div>`:a.img?`<img class="pic" src="media/${a.img}.jpg" alt="${a.n}" loading="lazy">`:`<video controls muted playsinline preload="none" poster="media/${a.f}.jpg" src="media/${a.f}.mp4" aria-label="${a.n}"></video>`;
+document.getElementById('sets').innerHTML=SETS.map(s=>{const[sp,p,r,cpa,fq]=s.k;return `<div class="set"><div class="head"><div><h3><bdi>${s.n}</bdi></h3><div class="id">קמפיין: <bdi>${s.camp}</bdi></div></div><span class="tag ${s.tag[1]}">${s.tag[0]}</span></div>
+<dl>${s.dl.map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl>
+<div class="nums"><div><b>${b($(sp))}</b><span>הוצאה, 14 ימים</span></div><div><b>${p}</b><span>רכישות לפי מטא</span></div><div><b>${r}</b><span>ROAS</span></div><div><b>${b($(cpa))}</b><span>עלות לרכישה</span></div>${fq?`<div><b>${fq}</b><span>תדירות</span></div>`:''}</div>
+<div class="ads">${s.ads.map(a=>`<figure>${media(a)}<figcaption><strong>${a.n}</strong>${a.s?`הוצאה ${b($2(a.s))} · קליקים ${a.c} · רכישות ${a.p}${a.v?' ('+b($(a.v))+')':''}`:'עוד לא הוציאה כסף'}<br><span class="v ${a.x[1]}">${a.x[0]}</span></figcaption></figure>`).join('')}</div></div>`}).join('');
+const COLS=[
+ {pct:'65%',t:'A · רכישות כלליות',nm:'GADE_US_A_EVERGREEN_SALES',li:['Advantage+ Sales, אופטימיזציה לרכישה','קבוצה אחת: ארה״ב, גיל 18 ומעלה, קהל רחב','מוחרגות קונות של 7 ימים. תקרה של 20% ללקוחות קיימות','6–8 קונספטים קבועים, ועוד 2–4 מודעות בזמן מבצע','$84 ביום בבסיס'],
+  mini:['lib11','ig04','ig03','lib09','es_0','tc_0'],nw:['UGC INTENSE ×4','טקסט קבוע']},
+ {pct:'15%',t:'B · אאוטלט',nm:'GADE_US_B_OUTLET_CATALOG',li:['Advantage+ Sales עם קטלוג האאוטלט','קרוסלה דינמית, כמו היום','לא יותר מ-$30 ביום. מעבר לזה הקהל נשחק','$19 ביום'],mini:['o_0','o_1','o_2'],nw:[]},
+ {pct:'15%',t:'C · ריטרגטינג',nm:'GADE_US_C_RT_DYNAMIC',li:['מודעות קטלוג דינמיות ומודעת הסרטון של הלקוחה','קהל: מבקרים, עגלה, קופה, מעורבות ב-IG וב-FB, צופים בסרטונים','מוחרגות קונות של 7 ימים','$10 ביום. בימי מבצע חזק עולה דרך תזמון תקציב'],mini:['client'],nw:['קטלוג דינמי']}
+];
+document.getElementById('cols').innerHTML=COLS.map(c=>`<div class="box"><div class="pct">${b(c.pct)}</div><h3>${c.t}</h3><div class="nm">${c.nm}</div><ul>${c.li.map(l=>`<li>${l}</li>`).join('')}</ul><div class="mini">${c.mini.map(f=>`<img src="media/${f}.jpg" alt="" loading="lazy">`).join('')}${c.nw.map(t=>`<div class="new">${t}</div>`).join('')}</div></div>`).join('')+
+ `<p class="mut" style="grid-column:1/-1;margin:0">עוד 5% מהתקציב שמורים לתזמון תקציב בקמפיין A בימי מבצע. מסגרת מקווקווה = מודעה שעוד צריך לבנות.</p>`;
+const BARS=[['היום',[[45,'#b32a63'],[19,'#e07aa3'],[15,'#6b4a59'],[15,'#c9b8bf']],94],['מבנה חדש',[[84,'#b32a63'],[19,'#e07aa3'],[10,'#6b4a59']],113]];
+document.getElementById('bars').innerHTML=BARS.map(([l,p,t])=>`<div class="bar"><strong>${l}</strong><div class="tr">${p.map(([v,c])=>`<i style="width:${v/130*100}%;background:${c}" title="$${v}"></i>`).join('')}</div><span class="n">${b('$'+t)}</span></div>`).join('');
+const TODO=[
+ ['לא להאריך את קבוצת הריטרגטינג. היא נגמרת לבד ב-24.12','24.12','לא נדרשת פעולה'],
+ ['לבנות את הקהלים GADE_WV_30 ו-GADE_VIDEO_50_30','עד 29.12','מחכה לאישור'],
+ ['להקים את קמפיין C: ריטרגטינג דינמי, $10 ביום, בלי קונות של 7 ימים','עד 31.12','מחכה לאישור'],
+ ['להגדיר לקוחות קיימות בהגדרות החשבון: CRM buyers ו-purch180','עד 31.12','מחכה לאישור'],
+ ['להעלות לקבוצה הראשית מודעות עם טקסט קבוע: IDYLLIC, Blush stick, Get the look, הצלליות ו-TRUE COLOR. ביום אחד','1.1','מחכה לקריאייטיב'],
+ ['לעצור את המודעות עם הטקסט ״פריט שני ב-50%״','1.1','מחכה לאישור'],
+ ['לסגור את קמפיין TRUE COLOR','1.1','מחכה לאישור'],
+ ['להחליף את ההחרגה בקבוצה הראשית מ״כל הקונות״ ל״קונות של 7 ימים״ עם תקרה של 20% ללקוחות קיימות. זה מתחיל את הלמידה מחדש','1.1','מחכה לשרון'],
+ ['להעלות את התקציב של הקבוצה הראשית מ-$45 ל-$84 ביום, בשלבים','אחרי אישור המבצעים','מחכה לשרון'],
+ ['להוציא את SELFIE #851 מסט המוצרים של האאוטלט','השבוע','ידני: אין לי הרשאה לערוך את הסט']
+];
+document.getElementById('todo-rows').innerHTML=TODO.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${r[0]}</td><td class="n">${r[1]}</td><td class="st ${r[2].startsWith('לא')?'g':'w'}">${r[2]}</td></tr>`).join('');
+const AUD=[
+ ['GADE_PUR_7D','רכשו ב-7 הימים האחרונים','החרגה ב-A וב-C','קיים: OCT26 | Purchasers 7d'],
+ ['GADE_PUR_180D','רכשו ב-180 הימים האחרונים','הגדרת לקוחה קיימת ב-A','קיים: purch (180) - 16.2.25'],
+ ['GADE_CRM_BUYERS','כל הקונות מ-Klaviyo','לקוחה קיימת ב-A, שימור ב-C','קיים: Buyers all time (22.11.26), 13.5–15.9 אלף'],
+ ['GADE_CRM_SUBS','מנויות פעילות לניוזלטר','קהל ב-C','קיים: Subscribers engaged (22.11.26), 10.8–12.7 אלף'],
+ ['GADE_WV_30','ביקרו באתר ב-30 הימים האחרונים','קהל ב-C','חסר. צריך לבנות'],
+ ['GADE_ATC_14','הוסיפו לעגלה ב-14 יום ולא קנו','קהל ב-C','קיים: a2c (14) but no purch'],
+ ['GADE_IC_30','התחילו קופה ב-30 יום','קהל ב-C','קיים: OCT26 | InitiateCheckout 30d'],
+ ['GADE_IG_ENG_60','מעורבות בעמוד האינסטגרם ב-60 יום','קהל ב-C','קיים: OCT26 | IG engaged 60d, 1.3–1.5 אלף'],
+ ['GADE_FB_ENG_60','מעורבות בעמוד הפייסבוק ב-60 יום','קהל ב-C','קיים: FB ENG. (60)'],
+ ['GADE_VIDEO_50_30','צפו בחצי סרטון לפחות ב-30 יום','קהל ב-C','חסר. הקיים הוא מ-2023']
+];
+document.getElementById('aud-rows').innerHTML=AUD.map(r=>`<tr><td><bdi>${r[0]}</bdi></td><td>${r[1]}</td><td>${r[2]}</td><td class="${r[3].startsWith('חסר')?'st w':''}">${r[3]}</td></tr>`).join('');
+}</script>
+</body></html>

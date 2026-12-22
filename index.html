@@ -49,6 +49,35 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 .lg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-top:10px}.lg span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;background:var(--c);vertical-align:-1px}
 .st{font-weight:700;white-space:nowrap}.st.w{color:var(--warn)}.st.g{color:var(--good)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tree{margin-top:22px}
+.root{max-width:620px;margin:0 auto;text-align:center;border:2px solid var(--acc);border-radius:12px;padding:14px 18px;background:var(--bg)}
+.root b{font-size:20px;display:block}.root span{font-size:14px;color:var(--mut)}
+.stem{width:2px;height:22px;background:var(--acc);margin:0 auto}
+.branch{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-top:2px solid var(--acc);padding-top:22px;position:relative}
+.branch>div{position:relative}.branch>div:before{content:"";position:absolute;top:-22px;right:50%;width:2px;height:22px;background:var(--acc)}
+.cmp{border:1px solid var(--line);border-top:6px solid var(--c,var(--acc));border-radius:10px;background:var(--bg);padding:12px 14px}
+.cmp .code{font-weight:800;font-size:22px;color:var(--c,var(--acc))}.cmp h4{margin:2px 0;font-size:17px}
+.cmp .nm{font-size:12px;color:var(--mut);direction:ltr;text-align:right;overflow-wrap:anywhere}
+.cmp .bud{font-weight:700;margin:6px 0 0}
+.as{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px;line-height:1.45}
+.as .nm{margin-bottom:6px}.as p{margin:0 0 6px;font-size:14px}.as b{font-size:13px;color:var(--mut);display:block}
+.inc{color:var(--good)}.exc{color:var(--bad)}
+.diffnote{display:block;margin-top:8px;font-size:13px;color:var(--warn);font-weight:700}
+.mx{margin-top:16px;overflow-x:auto}.mx table{min-width:640px}
+.mx td,.mx th{text-align:center}.mx td:first-child,.mx th:first-child{text-align:start}
+.y,.no,.mb{display:inline-block;min-width:64px;padding:4px 8px;border-radius:6px;font-weight:700;font-size:14px}
+.y{background:light-dark(#dff3e7,#163626);color:var(--good)}.no{background:light-dark(#fbe3e0,#3a1a17);color:var(--bad)}.mb{background:light-dark(#fff1cf,#3a2e10);color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;direction:ltr;justify-content:flex-end}.chips span{border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:13px;background:var(--bg);direction:ltr}
+.layers{display:grid;gap:8px;margin-top:18px}
+.ly{display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:stretch}
+.ly .lbl{border-radius:10px;padding:12px 14px;color:#fff;font-weight:700;display:flex;flex-direction:column;justify-content:center}
+.ly .lbl small{font-weight:400;opacity:.9;font-size:13px}
+.ly .txt{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;background:var(--bg)}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.steps li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg);margin:0;font-size:15px}
+.steps li:before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:light-dark(#fff,#1c0a12);font-weight:800;margin-inline-end:8px}
+@media(max-width:980px){.branch{grid-template-columns:1fr 1fr}.branch>div:before{display:none}}
+@media(max-width:600px){.branch{grid-template-columns:1fr}.ly{grid-template-columns:1fr}}
 @media(max-width:860px){.cols{grid-template-columns:1fr}}
 @media(max-width:640px){.sum a{grid-template-columns:70px 1fr;gap:4px 12px}.sum a>span:nth-of-type(2){grid-column:2}dl{grid-template-columns:1fr}dd{border:0;padding-top:0}.ads{grid-template-columns:1fr 1fr}.bar{grid-template-columns:90px 1fr 56px}table{font-size:14px}}
 </style></head><body>
@@ -56,6 +85,7 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <h1>מבנה המדיה במטא: מה רץ היום ומה משנים לינואר</h1>
 <p>GA-DE ארה״ב, פייסבוק ואינסטגרם. הנתונים הם של 8–21.12.2026 לפי הדיווח של מטא, שמייחסת לעצמה בערך פי 4 רכישות ממה שנרשם בחנות. אף שינוי עוד לא בוצע. כל מה שמסומן כאן מחכה לאישור.</p>
 <nav class="sum" id="sum"></nav>
+<p style="margin:22px 0 0"><a href="#plan" style="color:#fff;font-weight:700">לסכמה לפי תוכנית ינואר</a> · <a href="#generic" style="color:#fff;font-weight:700">לתבנית הכללית ללקוח חדש</a></p>
 </header>
 
 <section class="band soft"><h2>בקצרה: שבעה שינויים</h2>
@@ -90,6 +120,117 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <p>בקמפיין הראשי הקהל רחב, ומטא בוחרת לבד. הרשימות רק אומרות לה את מי לא להראות ואת מי לספור כלקוחה קיימת. בריטרגטינג הרשימות הן הקהל עצמו.</p>
 <table><thead><tr><th>קהל</th><th>מה זה</th><th>איפה משמש</th><th>מצב בחשבון</th></tr></thead><tbody id="aud-rows"></tbody></table>
 <p class="mut" style="margin-top:14px">לא משתמשים בקהלים דומים, בתחומי עניין או בפילוח לפי גיל. בהיסטוריה של החשבון כולם הפסידו לקהל הרחב. את הפרסונה מכניסים בקריאייטיב.</p></section>
+
+<section class="band soft" id="plan"><h2>סכמה: המבנה לפי תוכנית ינואר</h2>
+<p>כך המסמך DE_Meta_Plan_January_2027 בונה את החשבון: ארבעה קמפיינים וחמש קבוצות מודעות, $129 ביום ו-$4,000 בחודש. כל הקמפיינים מכוונים לרכישה באתר ורצים רק בפייסבוק ובאינסטגרם, בפיד, בסטוריז וברילס. ההערות בצהוב מראות איפה המבנה שבדשבורד הזה מציע אחרת.</p>
+<div class="tree">
+<div class="root"><b>GA-DE ארה״ב · $4,000 בינואר</b><span>Sales / Website / Purchase · Highest volume · פייסבוק ואינסטגרם בלבד · ייחוס: 7 ימי קליק ויום צפייה</span></div>
+<div class="stem"></div>
+<div class="branch">
+<div><div class="cmp"><div class="code">C1</div><h4>מכירות לכלל הקהל</h4><div class="nm">GADE_US_C01_SALES_COMMERCIAL_JAN27</div><div class="bud">$54 ביום · $1,674 בחודש</div>
+<div class="as"><div class="nm">AS01_US_BROAD_COMMERCIAL_18PLUS</div>
+<p><b>כולל</b><span class="inc">ארה״ב, גיל 18 ומעלה, כל המגדרים, בלי תחומי עניין. גם לקוחות קיימות</span></p>
+<p><b>מחריג</b><span class="exc">קנו ב-7 הימים האחרונים</span></p>
+<p><b>מודעות</b>5 מודעות, הצעה מסחרית אחת בכל תקופה</p></div>
+<span class="diffnote">בדשבורד: הופך לקמפיין A, עם תקרה של 20% ללקוחות קיימות</span></div></div>
+<div><div class="cmp" style="--c:#7a3b9e"><div class="code">C2</div><h4>גיוס לקוחות חדשות</h4><div class="nm">GADE_US_C02_SALES_NEW_CUSTOMERS_JAN27</div><div class="bud">$35 ביום · $1,085 בחודש</div>
+<div class="as"><div class="nm">AS01_US_BROAD_EXCL_BUYERS</div>
+<p><b>כולל</b><span class="inc">קהל רחב, גיל 18 ומעלה. מותר: מבקרות, נוטשות עגלה, עוקבות ומנויות שעוד לא קנו</span></p>
+<p><b>מחריג</b><span class="exc">כל הקונות: Shopify, רכישות באתר ב-180 יום, רשימות עבר, חוזרות, VIP ו-Gold Premium</span></p>
+<p><b>מודעות</b>4–5 מודעות, משתנה אחד בכל סבב: IDYLLIC, סטיק סומק, שפתונים</p></div>
+<span class="diffnote">בדשבורד: מתאחד עם C1</span></div></div>
+<div><div class="cmp" style="--c:#d0679a"><div class="code">C3</div><h4>אאוטלט מהקטלוג</h4><div class="nm">GADE_US_C03_SALES_OUTLET_CATALOG</div><div class="bud">$20 ביום · $620 בחודש</div>
+<div class="as"><div class="nm">AS01_US_OUTLET_BROAD</div>
+<p><b>כולל</b><span class="inc">קהל רחב, גיל 18 ומעלה, כולל קונות עבר</span></p>
+<p><b>מחריג</b><span class="exc">קנו ב-7 הימים האחרונים</span></p>
+<p><b>מודעות</b>הקרוסלה הדינמית הקיימת, ועוד קרוסלה של רבי-מכר</p></div>
+<span class="diffnote" style="color:var(--good)">זהה בדשבורד: קמפיין B</span></div></div>
+<div><div class="cmp" style="--c:#5a3a48"><div class="code">C4</div><h4>ריטרגטינג ושימור</h4><div class="nm">GADE_US_C04_SALES_REMARKETING_RETENTION</div><div class="bud">$20 ביום · $620 בחודש</div>
+<div class="as"><div class="nm">AS01_US_RT_HIGH_INTENT_EXCL_BUYERS · $8</div>
+<p><b>כולל</b><span class="inc">התחילו קופה ב-7 ימים, הוסיפו לעגלה ב-14 יום, צפו במוצר ב-30 יום</span></p>
+<p><b>מחריג</b><span class="exc">כל הקונות המזוהות. לא כולל את כל המנויות ולא מבקרות של 180 יום</span></p>
+<p><b>יעד</b>ROAS של 2.0, עד $55 לרכישה</p></div>
+<div class="as"><div class="nm">AS02_US_RETENTION_PAST_BUYERS · $12</div>
+<p><b>כולל</b><span class="inc">קונות באתר ב-180 יום וקונות בחנות ב-365 יום, כולל חוזרות ו-VIP</span></p>
+<p><b>מחריג</b><span class="exc">קנו ב-30 הימים האחרונים</span></p>
+<p><b>יעד</b>ROAS של 3.2, עד $45 לרכישה, סל של $125 ומעלה</p></div>
+<span class="diffnote">בדשבורד: קבוצה אחת בבסיס נמוך, שגדלה בימי מבצע</span></div></div>
+</div></div>
+
+<h3>מי מקבל מודעות מאיזה קמפיין</h3>
+<p>טבלת הזכאות מהמסמך. בין מכירות, גיוס ואאוטלט יש חפיפה מכוונת, ולכן בדוח של החנות סופרים כל הזמנה פעם אחת בלבד.</p>
+<div class="mx"><table><thead><tr><th>מי</th><th>C1 מכירות</th><th>C2 גיוס</th><th>C3 אאוטלט</th><th>C4 כוונה גבוהה</th><th>C4 שימור</th></tr></thead><tbody>
+<tr><td>קנו לפני 1–7 ימים</td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td></tr>
+<tr><td>קנו לפני 8–30 יום</td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td></tr>
+<tr><td>קנו לפני 31–365 יום</td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td></tr>
+<tr><td>קנו לפני יותר משנה</td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td></tr>
+<tr><td>צפו במוצר או הוסיפו לעגלה ולא קנו</td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="mb">לפי חלון</span></td><td><span class="no">לא</span></td></tr>
+<tr><td>רק מעורבות ברשתות</td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td></tr>
+</tbody></table></div>
+
+<h3>הקהלים שהמסמך מבקש להכין</h3>
+<table><thead><tr><th>סוג</th><th>מקור</th><th>חלונות בימים או רשימות</th></tr></thead><tbody>
+<tr><td>אתר</td><td>כל המבקרים</td><td><div class="chips"><span>GADE_WV 7</span><span>30</span><span>90</span><span>180</span></div></td></tr>
+<tr><td>אתר</td><td>צפייה במוצר</td><td><div class="chips"><span>GADE_VC 14</span><span>30</span></div></td></tr>
+<tr><td>אתר</td><td>הוספה לעגלה</td><td><div class="chips"><span>GADE_ATC 7</span><span>14</span><span>30</span></div></td></tr>
+<tr><td>אתר</td><td>התחלת תשלום</td><td><div class="chips"><span>GADE_IC 7</span><span>14</span></div></td></tr>
+<tr><td>אתר</td><td>רכישה</td><td><div class="chips"><span>GADE_PUR 7</span><span>30</span><span>90</span><span>180</span></div></td></tr>
+<tr><td>רשתות</td><td>מעורבות באינסטגרם</td><td><div class="chips"><span>GADE_IG_ENG 30</span><span>90</span><span>365</span></div></td></tr>
+<tr><td>רשתות</td><td>מעורבות בפייסבוק</td><td><div class="chips"><span>GADE_FB_ENG 30</span><span>90</span></div></td></tr>
+<tr><td>רשתות</td><td>צפייה בסרטון</td><td><div class="chips"><span>GADE_VIDEO 50%</span><span>75%</span><span>95%</span><span>30 days</span></div></td></tr>
+<tr><td>לקוחות מהחנות</td><td>רשימות GADE_CRM</td><td>כל הקונות, 2 רכישות ומעלה, 3 ומעלה, VIP, סל מעל $149, איפור, שפתיים, טיפוח, Gold Premium, לא חזרו, מנויות שלא קנו</td></tr>
+<tr><td>דומים</td><td>1% מחוזרות, ערך גבוה, טיפוח ואיפור</td><td>מכינים, אבל בלי תקציב בתחילת ינואר</td></tr>
+</tbody></table></section>
+
+<section class="band" id="generic"><h2>תבנית כללית ללקוח חדש</h2>
+<p>אותו היגיון, בלי פרטים של GA-DE. מחלקים את הקהל לפי כמה הוא קרוב לרכישה, ומחליטים מראש איזה קמפיין מדבר עם כל שכבה ואת מי הוא מחריג. מספר הקמפיינים נקבע לפי התקציב, לא לפי מספר השכבות.</p>
+
+<h3>שכבות הקהל</h3>
+<div class="layers">
+<div class="ly"><div class="lbl" style="background:#3d3a3c">קר<small>לא מכירים את המותג</small></div><div class="txt">קהל רחב במדינת היעד, בלי תחומי עניין ובלי קהלים דומים. מטא מוצאת לבד את מי שעשוי לקנות. את הפרסונה מכניסים בקריאייטיב ולא בטרגוט.</div></div>
+<div class="ly"><div class="lbl" style="background:#7a3b5c">מעורבות<small>מכירים ברשתות</small></div><div class="txt">עוקבים, הגיבו או שמרו פוסט ב-30–90 יום, צפו בחצי סרטון לפחות. מקבלים את הקמפיין הרחב, ולא ריטרגטינג ייעודי.</div></div>
+<div class="ly"><div class="lbl" style="background:#a32d63">כוונה<small>היו באתר</small></div><div class="txt">צפו במוצר ב-14–30 יום, הוסיפו לעגלה ב-7–14 יום, התחילו קופה ב-7 ימים. כאן רץ הריטרגטינג, אבל הוא מחזיר את עצמו רק כשיש הצעה חזקה.</div></div>
+<div class="ly"><div class="lbl" style="background:#d0679a">לקוחות<small>קנו בעבר</small></div><div class="txt">קנו לפני 8–365 יום, ורשימות CRM מהחנות: חוזרים, VIP, לפי קטגוריה. מקבלים את הקמפיין הרחב, ומוצר משלים בקמפיין שימור אם יש מוצרים מתכלים.</div></div>
+<div class="ly"><div class="lbl" style="background:#9b9196">קנו עכשיו<small>1–7 ימים</small></div><div class="txt">מוחרגים מכל הקמפיינים. בזבוז להראות להם מודעה רגע אחרי הקנייה.</div></div>
+</div>
+
+<h3>סוגי קמפיינים ומי נכנס לכל אחד</h3>
+<div class="mx"><table><thead><tr><th>סוג קמפיין</th><th>קר</th><th>מעורבות</th><th>כוונה</th><th>לקוחות</th><th>קנו עכשיו</th><th>מתי פותחים</th></tr></thead><tbody>
+<tr><td><strong>1. מכירות רחב</strong><br><span class="mut">Advantage+ Sales</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td>תמיד. זה הקמפיין הראשי</td></tr>
+<tr><td><strong>2. גיוס לקוחות חדשים</strong><br><span class="mut">רחב, מחריג קונים</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td>רק בתקציב גדול. אחרת: תקרה ללקוחות קיימים בתוך קמפיין 1</td></tr>
+<tr><td><strong>3. קטלוג או אאוטלט</strong><br><span class="mut">קרוסלה דינמית</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td>אם יש קטלוג תקין וסט מוצרים מוגדר. עם תקרת תקציב</td></tr>
+<tr><td><strong>4. ריטרגטינג</strong><br><span class="mut">כוונה גבוהה</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td><td><span class="mb">לפי מבצע</span></td><td><span class="no">לא</span></td><td>בסיס נמוך, וגדל רק בזמן מבצע חזק</td></tr>
+<tr><td><strong>5. שימור</strong><br><span class="mut">מכירה משלימה</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="no">לא</span></td><td><span class="y">כן</span></td><td><span class="no">לא</span></td><td>אם יש אלפי לקוחות ומוצר שנגמר וקונים שוב</td></tr>
+</tbody></table></div>
+
+<h3>כמה קמפיינים התקציב מחזיק</h3>
+<p>כל קבוצת מודעות צריכה בערך 50 רכישות בשבוע כדי לצאת משלב הלמידה. החישוב: <strong>מספר קבוצות ≈ תקציב שבועי ÷ (עלות לרכישה × 50)</strong>. רוב החשבונות לא מגיעים ל-50, ולכן הכלל המעשי הוא לא לפצל יותר מהצורך.</p>
+<table><thead><tr><th>תקציב חודשי</th><th>מבנה מומלץ</th></tr></thead><tbody>
+<tr><td class="n">עד $5,000</td><td>קמפיין 1 עם קבוצה אחת, ועוד קטלוג או ריטרגטינג קטן. זה המצב של GA-DE.</td></tr>
+<tr><td class="n">$5,000–$15,000</td><td>קמפיין 1, קטלוג, וריטרגטינג שגדל בימי מבצע. גיוס נפרד רק אם יש מספיק רכישות.</td></tr>
+<tr><td class="n">מעל $15,000</td><td>כל חמשת הסוגים, כל אחד עם קבוצה אחת וקהל ברור.</td></tr>
+</tbody></table>
+
+<h3>מה לא פותחים, בשום תקציב</h3>
+<ul>
+<li>קמפיין לתנועה, למעורבות או לאופטימיזציה להוספה לעגלה. מטא תביא בדיוק את זה, ולא רכישות.</li>
+<li>קמפיין חדש לכל מבצע. מבצע נכנס כמודעות לקמפיין קבוע, עם תאריך סיום.</li>
+<li>קמפיין למוצר בודד. דוחפים מוצר דרך מודעות בקמפיין הראשי.</li>
+<li>Audience Network. בחשבונות שבדקנו הוא אכל עד 91% מהתקציב.</li>
+</ul>
+
+<h3>הקמה ללקוח חדש, לפי סדר</h3>
+<ol class="steps">
+<li>לבדוק שהפיקסל וה-API שולחים רכישה עם ערך, ושהקטלוג מסונכרן.</li>
+<li>לקרוא היסטוריה של שנה לפחות: מה עבד, אילו מבצעים ואילו קהלים.</li>
+<li>להעלות רשימות לקוחות מהחנות ולבנות את קהלי האתר והרשתות, לפי מוסכמת השמות.</li>
+<li>להגדיר לקוחות קיימים בהגדרות החשבון (Audience segments).</li>
+<li>לפתוח את קמפיין 1 עם 6–8 קונספטים שונים באמת, וקמפיין קטלוג אם יש.</li>
+<li>להחריג קונים של 7 ימים בכל קמפיין, ו-Audience Network בכל מקום.</li>
+<li>לבדוק פעם בשבוע מול ההזמנות בחנות. שינוי אחד בכל פעם, ולרשום אותו.</li>
+</ol>
+<p class="mut" style="margin-top:14px">מוסכמת שמות: <bdi>BRAND_GEO_C##_TYPE</bdi> לקמפיין, <bdi>BRAND_WV_30</bdi>, <bdi>BRAND_ATC_14</bdi>, <bdi>BRAND_PUR_7</bdi>, <bdi>BRAND_CRM_BUYERS</bdi> לקהלים, ו-<bdi>CR##_CONCEPT_FORMAT_DATE</bdi> למודעות.</p>
+</section>
 
 <section class="band soft"><h2>לאישור מול שרון</h2>
 <p>ארבע נקודות שבהן המבנה שונה מתוכנית ינואר שאושרה:</p>

@@ -49,6 +49,24 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 .lg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-top:10px}.lg span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;background:var(--c);vertical-align:-1px}
 .st{font-weight:700;white-space:nowrap}.st.w{color:var(--warn)}.st.g{color:var(--good)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.dia{margin:22px 0 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:10px}
+.dia svg{width:100%;height:auto;display:block}
+.dia text{font-family:Heebo,Arial,sans-serif}
+.dlg{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;margin:4px 6px 6px}.dlg i{display:inline-block;width:28px;height:0;border-top:3px solid var(--mut);vertical-align:middle;margin-inline-end:6px}.dlg i.d{border-top:3px dashed var(--mut)}.dlg i.x{border:0;width:12px;height:12px;background:var(--bad);border-radius:3px}
+.hz{overflow-x:auto;margin:14px 0 8px;padding-bottom:6px}
+.hroot{max-width:560px;margin:0 auto 16px;text-align:center;border:2px solid var(--acc);border-radius:12px;padding:10px 16px;background:var(--bg);position:relative}
+.hroot b{display:block;font-size:18px}.hroot span{font-size:13px;color:var(--mut)}
+.hg{display:grid;gap:16px 10px;min-width:960px}
+.hg>div{position:relative;border-radius:10px;font-size:14px;line-height:1.4}
+.hl{font-weight:700;color:var(--mut);font-size:13px!important;align-self:center}
+.lnk:before{content:"";position:absolute;top:-16px;right:50%;width:2px;height:16px;background:var(--c)}
+.hc{background:var(--c);color:#fff;padding:10px 12px}.hc b{font-size:17px;display:block}.hc span{font-size:13px;opacity:.92}
+.ha{border:2px solid var(--c);background:var(--bg);padding:9px 11px}.ha .nm{font-size:11.5px;direction:ltr;text-align:right;overflow-wrap:anywhere;color:var(--mut)}.ha b{display:block;font-size:16px;margin-top:2px}
+.hi,.he,.hd,.hk{border:1px solid var(--line);background:var(--bg);padding:8px 11px}
+.hi{border-inline-start:4px solid var(--good)}.he{border-inline-start:4px solid var(--bad)}
+.hi ul,.he ul,.hd ul{margin:0;padding-inline-start:16px}.hi li,.he li,.hd li{margin:0 0 3px}
+.hd li b{color:var(--c)}
+.hk{font-size:13px!important;color:var(--mut)}.hk.w{color:var(--warn);font-weight:700;border-color:var(--warn)}
 .tree{margin-top:22px}
 .root{max-width:620px;margin:0 auto;text-align:center;border:2px solid var(--acc);border-radius:12px;padding:14px 18px;background:var(--bg)}
 .root b{font-size:20px;display:block}.root span{font-size:14px;color:var(--mut)}
@@ -123,39 +141,10 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 
 <section class="band soft" id="plan"><h2>סכמה: המבנה לפי תוכנית ינואר</h2>
 <p>כך המסמך DE_Meta_Plan_January_2027 בונה את החשבון: ארבעה קמפיינים וחמש קבוצות מודעות, $129 ביום ו-$4,000 בחודש. כל הקמפיינים מכוונים לרכישה באתר ורצים רק בפייסבוק ובאינסטגרם, בפיד, בסטוריז וברילס. ההערות בצהוב מראות איפה המבנה שבדשבורד הזה מציע אחרת.</p>
-<div class="tree">
-<div class="root"><b>GA-DE ארה״ב · $4,000 בינואר</b><span>Sales / Website / Purchase · Highest volume · פייסבוק ואינסטגרם בלבד · ייחוס: 7 ימי קליק ויום צפייה</span></div>
-<div class="stem"></div>
-<div class="branch">
-<div><div class="cmp"><div class="code">C1</div><h4>מכירות לכלל הקהל</h4><div class="nm">GADE_US_C01_SALES_COMMERCIAL_JAN27</div><div class="bud">$54 ביום · $1,674 בחודש</div>
-<div class="as"><div class="nm">AS01_US_BROAD_COMMERCIAL_18PLUS</div>
-<p><b>כולל</b><span class="inc">ארה״ב, גיל 18 ומעלה, כל המגדרים, בלי תחומי עניין. גם לקוחות קיימות</span></p>
-<p><b>מחריג</b><span class="exc">קנו ב-7 הימים האחרונים</span></p>
-<p><b>מודעות</b>5 מודעות, הצעה מסחרית אחת בכל תקופה</p></div>
-<span class="diffnote">בדשבורד: הופך לקמפיין A, עם תקרה של 20% ללקוחות קיימות</span></div></div>
-<div><div class="cmp" style="--c:#7a3b9e"><div class="code">C2</div><h4>גיוס לקוחות חדשות</h4><div class="nm">GADE_US_C02_SALES_NEW_CUSTOMERS_JAN27</div><div class="bud">$35 ביום · $1,085 בחודש</div>
-<div class="as"><div class="nm">AS01_US_BROAD_EXCL_BUYERS</div>
-<p><b>כולל</b><span class="inc">קהל רחב, גיל 18 ומעלה. מותר: מבקרות, נוטשות עגלה, עוקבות ומנויות שעוד לא קנו</span></p>
-<p><b>מחריג</b><span class="exc">כל הקונות: Shopify, רכישות באתר ב-180 יום, רשימות עבר, חוזרות, VIP ו-Gold Premium</span></p>
-<p><b>מודעות</b>4–5 מודעות, משתנה אחד בכל סבב: IDYLLIC, סטיק סומק, שפתונים</p></div>
-<span class="diffnote">בדשבורד: מתאחד עם C1</span></div></div>
-<div><div class="cmp" style="--c:#d0679a"><div class="code">C3</div><h4>אאוטלט מהקטלוג</h4><div class="nm">GADE_US_C03_SALES_OUTLET_CATALOG</div><div class="bud">$20 ביום · $620 בחודש</div>
-<div class="as"><div class="nm">AS01_US_OUTLET_BROAD</div>
-<p><b>כולל</b><span class="inc">קהל רחב, גיל 18 ומעלה, כולל קונות עבר</span></p>
-<p><b>מחריג</b><span class="exc">קנו ב-7 הימים האחרונים</span></p>
-<p><b>מודעות</b>הקרוסלה הדינמית הקיימת, ועוד קרוסלה של רבי-מכר</p></div>
-<span class="diffnote" style="color:var(--good)">זהה בדשבורד: קמפיין B</span></div></div>
-<div><div class="cmp" style="--c:#5a3a48"><div class="code">C4</div><h4>ריטרגטינג ושימור</h4><div class="nm">GADE_US_C04_SALES_REMARKETING_RETENTION</div><div class="bud">$20 ביום · $620 בחודש</div>
-<div class="as"><div class="nm">AS01_US_RT_HIGH_INTENT_EXCL_BUYERS · $8</div>
-<p><b>כולל</b><span class="inc">התחילו קופה ב-7 ימים, הוסיפו לעגלה ב-14 יום, צפו במוצר ב-30 יום</span></p>
-<p><b>מחריג</b><span class="exc">כל הקונות המזוהות. לא כולל את כל המנויות ולא מבקרות של 180 יום</span></p>
-<p><b>יעד</b>ROAS של 2.0, עד $55 לרכישה</p></div>
-<div class="as"><div class="nm">AS02_US_RETENTION_PAST_BUYERS · $12</div>
-<p><b>כולל</b><span class="inc">קונות באתר ב-180 יום וקונות בחנות ב-365 יום, כולל חוזרות ו-VIP</span></p>
-<p><b>מחריג</b><span class="exc">קנו ב-30 הימים האחרונים</span></p>
-<p><b>יעד</b>ROAS של 3.2, עד $45 לרכישה, סל של $125 ומעלה</p></div>
-<span class="diffnote">בדשבורד: קבוצה אחת בבסיס נמוך, שגדלה בימי מבצע</span></div></div>
-</div></div>
+<div class="dia"><div id="dia-plan"></div><div class="dlg"><span><i></i>הקהל נכנס לקמפיין</span><span><i class="d"></i>חלקית, לפי חלון הזמן</span><span><i class="x"></i>מוחרג מכל הקמפיינים</span></div></div>
+<h3>מבנה מלא: קמפיין, קבוצת מודעות, קהלים ומודעות</h3>
+<p>כל עמודה היא קבוצת מודעות אחת. מלמעלה למטה: הקמפיין שהיא שייכת אליו, התקציב, מי נכלל בקהל, מי מוחרג, אילו מודעות רצות בה ומה היעד.</p>
+<div class="hz" id="hier-plan"></div>
 
 <h3>מי מקבל מודעות מאיזה קמפיין</h3>
 <p>טבלת הזכאות מהמסמך. בין מכירות, גיוס ואאוטלט יש חפיפה מכוונת, ולכן בדוח של החנות סופרים כל הזמנה פעם אחת בלבד.</p>
@@ -184,6 +173,10 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 
 <section class="band" id="generic"><h2>תבנית כללית ללקוח חדש</h2>
 <p>אותו היגיון, בלי פרטים של GA-DE. מחלקים את הקהל לפי כמה הוא קרוב לרכישה, ומחליטים מראש איזה קמפיין מדבר עם כל שכבה ואת מי הוא מחריג. מספר הקמפיינים נקבע לפי התקציב, לא לפי מספר השכבות.</p>
+<div class="dia"><div id="dia-gen"></div><div class="dlg"><span><i></i>הקהל נכנס לקמפיין</span><span><i class="d"></i>רק בזמן מבצע</span><span><i class="x"></i>מוחרג מכל הקמפיינים</span></div></div>
+<h3>מבנה מלא: קמפיין, קבוצת מודעות, קהלים ומודעות</h3>
+<p>אותה תבנית ברמת קבוצת המודעות. פותחים רק את העמודות שהתקציב מחזיק, ובדרך כלל מתחילים בעמודות 1 ו-3.</p>
+<div class="hz" id="hier-gen"></div>
 
 <h3>שכבות הקהל</h3>
 <div class="layers">
@@ -331,6 +324,73 @@ const AUD=[
  ['GADE_FB_ENG_60','מעורבות בעמוד הפייסבוק ב-60 יום','קהל ב-C','קיים: FB ENG. (60)'],
  ['GADE_VIDEO_50_30','צפו בחצי סרטון לפחות ב-30 יום','קהל ב-C','חסר. הקיים הוא מ-2023']
 ];
+const CC=['#b32a63','#7a3b9e','#d0679a','#c98a1b','#2f8f6b'];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function dia(el,L,C,M){
+ const W=1000,AW=290,CW=310,AX=W-20-AW,CX=20,AH=58,AG=12,CH=72,CG=16;
+ const aT=L.length*AH+(L.length-1)*AG,cT=C.length*CH+(C.length-1)*CG,H=Math.max(aT,cT)+60;
+ const ay=i=>30+(H-60-aT)/2+i*(AH+AG),cy=i=>30+(H-60-cT)/2+i*(CH+CG);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="תרשים קהלים וקמפיינים">`;
+ s+=`<text x="${AX+AW}" y="18" direction="rtl" text-anchor="start" font-size="15" font-weight="700" fill="var(--mut)">שכבות קהל</text><text x="${CX+CW}" y="18" direction="rtl" text-anchor="start" font-size="15" font-weight="700" fill="var(--mut)">קמפיינים</text>`;
+ C.forEach((c,ci)=>L.forEach((l,li)=>{const v=M[ci][li];if(!v||l[2])return;
+  const y1=ay(li)+AH/2+(ci-(C.length-1)/2)*5,y2=cy(ci)+CH/2+(li-(L.length-1)/2)*4,x1=AX,x2=CX+CW,mx=(x1+x2)/2;
+  s+=`<path d="M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${CC[ci]}" stroke-width="2.6" stroke-opacity=".85"${v<1?' stroke-dasharray="7 6"':''}/>`;}));
+ L.forEach((l,i)=>{const y=ay(i),x=l[2];
+  s+=`<rect x="${AX}" y="${y}" width="${AW}" height="${AH}" rx="10" fill="${x?'light-dark(#fbe3e0,#3a1a17)':'var(--soft)'}" stroke="${x?'var(--bad)':'var(--line)'}" stroke-width="${x?2:1}"/>`+
+  `<text x="${AX+AW-14}" y="${y+(l[1]?24:34)}" direction="rtl" text-anchor="start" font-size="17" font-weight="700" fill="${x?'var(--bad)':'var(--ink)'}">${esc(l[0])}</text>`+
+  (l[1]?`<text x="${AX+AW-14}" y="${y+45}" direction="rtl" text-anchor="start" font-size="13.5" fill="var(--mut)">${esc(l[1])}</text>`:'');});
+ C.forEach((c,i)=>{const y=cy(i);
+  s+=`<rect x="${CX}" y="${y}" width="${CW}" height="${CH}" rx="10" fill="var(--bg)" stroke="var(--line)"/><rect x="${CX+CW-8}" y="${y}" width="8" height="${CH}" rx="3" fill="${CC[i]}"/>`+
+  `<text x="${CX+CW-20}" y="${y+28}" direction="rtl" text-anchor="start" font-size="17" font-weight="800" fill="${CC[i]}">${esc(c[0])}</text>`+
+  `<text x="${CX+CW-20}" y="${y+52}" direction="rtl" text-anchor="start" font-size="13.5" fill="var(--mut)">${esc(c[1])}</text>`;});
+ el.innerHTML=s+'</svg>';
+}
+dia(document.getElementById('dia-plan'),
+ [['קהל קר','לא מכירים את המותג'],['מעורבות ברשתות','בלי ביקור באתר'],['צפו במוצר או הוסיפו לעגלה','ולא קנו'],['קנו לפני יותר משנה',''],['קנו לפני 31–365 יום',''],['קנו לפני 8–30 יום',''],['קנו לפני 1–7 ימים','מוחרגים מכל הקמפיינים',1]],
+ [['C1 · מכירות לכלל הקהל','$54 ביום · כולל לקוחות קיימות'],['C2 · גיוס לקוחות חדשות','$35 ביום · מחריג את כל הקונות'],['C3 · אאוטלט מהקטלוג','$20 ביום · קרוסלה דינמית'],['C4 · כוונה גבוהה','$8 ביום · קופה 7, עגלה 14, מוצר 30'],['C4 · שימור','$12 ביום · מחריג קונות של 30 יום']],
+ [[1,1,1,1,1,1,0],[1,1,1,0,0,0,0],[1,1,1,1,1,1,0],[0,0,.5,0,0,0,0],[0,0,0,0,1,0,0]]);
+dia(document.getElementById('dia-gen'),
+ [['קר','לא מכירים את המותג'],['מעורבות','עוקבים, מגיבים, צפו בסרטון'],['כוונה','מוצר, עגלה, קופה ב-7–30 יום'],['לקוחות','קנו לפני 8–365 יום, רשימות CRM'],['קנו עכשיו','1–7 ימים · מוחרגים מהכול',1]],
+ [['1 · מכירות רחב','תמיד · הקמפיין הראשי'],['2 · גיוס לקוחות חדשים','רק בתקציב גדול'],['3 · קטלוג או אאוטלט','אם יש קטלוג תקין'],['4 · ריטרגטינג','בסיס נמוך, גדל בזמן מבצע'],['5 · שימור','אם יש מוצר שקונים שוב']],
+ [[1,1,1,1,0],[1,1,1,0,0],[1,1,1,1,0],[0,0,1,.5,0],[0,0,0,1,0]]);
+function hier(el,root,camps,cols,rows){
+ const n=cols.length,li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+ let h=`<div class="hroot"><b>${root[0]}</b><span>${root[1]}</span></div><div class="hg" style="grid-template-columns:96px repeat(${n},1fr)">`;
+ h+='<div class="hl">קמפיין</div>';camps.forEach(c=>h+=`<div class="hc" style="--c:${c.c};grid-column:span ${c.span||1}"><b>${c.t}</b><span>${c.s}</span></div>`);
+ const row=(lbl,f)=>{h+=`<div class="hl">${lbl}</div>`;cols.forEach(c=>h+=f(c));};
+ row('קבוצת מודעות',c=>`<div class="ha lnk" style="--c:${c.c}"><div class="nm">${c.as}</div><b>${c.b}</b></div>`);
+ row('קהל: נכלל',c=>`<div class="hi lnk" style="--c:${c.c}">${li(c.inc)}</div>`);
+ row('קהל: מוחרג',c=>`<div class="he lnk" style="--c:${c.c}">${li(c.exc)}</div>`);
+ row('מודעות',c=>`<div class="hd lnk" style="--c:${c.c}">${li(c.ads)}</div>`);
+ (rows||[]).forEach(([lbl,k,cls])=>row(lbl,c=>`<div class="hk lnk ${c[cls]?'w':''}" style="--c:${c.c}">${c[k]||''}</div>`));
+ el.innerHTML=h+'</div>';
+}
+hier(document.getElementById('hier-plan'),['GA-DE ארה״ב · $4,000 בינואר · $129 ביום','Sales / Website / Purchase · Highest volume · פייסבוק ואינסטגרם בלבד: פיד, סטוריז, רילס'],
+ [{t:'C1 · מכירות לכלל הקהל',s:'$54 ביום · $1,674 בחודש',c:CC[0]},{t:'C2 · גיוס לקוחות חדשות',s:'$35 ביום · $1,085 בחודש',c:CC[1]},{t:'C3 · אאוטלט מהקטלוג',s:'$20 ביום · $620 בחודש',c:CC[2]},{t:'C4 · ריטרגטינג ושימור',s:'$20 ביום · $620 בחודש · תקציב לכל קבוצה',c:CC[3],span:2}],
+ [{c:CC[0],as:'AS01_US_BROAD_COMMERCIAL_18PLUS',b:'קהל רחב · $54',inc:['ארה״ב, גיל 18 ומעלה, כל המגדרים','בלי תחומי עניין','כולל לקוחות קיימות'],exc:['קנו ב-7 הימים האחרונים'],
+   ads:['<b>AD01</b> תמונה עם ההטבה ותנאי המימוש','<b>AD02</b> יוצרת מדגימה מראה בשלושה מוצרים','<b>AD03</b> קרוסלת רבי-מכר במבצע','<b>AD04</b> סומק ושפתון במראה יומיומי','<b>AD05</b> שגרת טיפוח'],goal:'ROAS של 2.5–3.5 · $40–$55 לרכישה · סל $125+',diff:'בדשבורד: קמפיין A, תקרה של 20% ללקוחות קיימות',dw:1},
+  {c:CC[1],as:'AS01_US_BROAD_EXCL_BUYERS',b:'לקוחות חדשות · $35',inc:['ארה״ב, גיל 18 ומעלה, קהל רחב','מבקרות ונוטשות עגלה','עוקבות ומנויות שלא קנו'],exc:['כל הקונות ב-Shopify','רכישות באתר ב-180 יום','חוזרות, VIP, Gold Premium'],
+   ads:['<b>AD01</b> סרטון יוצרת, סומק IDYLLIC','<b>AD02</b> מריחה של סטיק סומק','<b>AD03</b> קרוסלת 9 גווני TRUE COLOR','<b>AD04</b> סומק ושפתון יומיומי','<b>AD05</b> הצעת רכישה ראשונה'],goal:'עד $85 לרוכשת חדשה · ROAS של 1.25–1.75',diff:'בדשבורד: מתאחד עם C1',dw:1},
+  {c:CC[2],as:'AS01_US_OUTLET_BROAD',b:'אאוטלט · $20',inc:['ארה״ב, גיל 18 ומעלה, קהל רחב','כולל קונות עבר','קטלוג Shopify: OUTLET_ALL_ELIGIBLE'],exc:['קנו ב-7 הימים האחרונים'],
+   ads:['קרוסלה דינמית קיימת','קרוסלת רבי-מכר חדשה','קרוסלת שפתונים לסבב הבא'],goal:'עד $35 לרכישה · ROAS של 2.2 · סל $85+',diff:'זהה בדשבורד: קמפיין B'},
+  {c:CC[3],as:'AS01_US_RT_HIGH_INTENT_EXCL_BUYERS',b:'כוונה גבוהה · $8',inc:['התחילו קופה ב-7 ימים','הוסיפו לעגלה ב-14 יום','צפו במוצר ב-30 יום'],exc:['כל הקונות המזוהות','לא מוסיפים: כל המנויות','לא מוסיפים: מבקרות של 180 יום'],
+   ads:['קרוסלה דינמית של מוצרים שנצפו','סרטון המלצה אמיתית','תנאי משלוח ברורים'],goal:'ROAS של 2.0 · עד $55 לרכישה',diff:'בדשבורד: קבוצה אחת, $10 ביום, גדלה במבצע',dw:1},
+  {c:CC[3],as:'AS02_US_RETENTION_PAST_BUYERS',b:'שימור · $12',inc:['קונות באתר ב-180 יום','קונות בחנות ב-365 יום','חוזרות ו-VIP'],exc:['קנו ב-30 הימים האחרונים'],
+   ads:['קרוסלה להשלמת השגרה','תמונת הצעה ללקוחות קיימות','סרטון Gold Premium'],goal:'ROAS של 3.2 · עד $45 לרכישה · סל $125+',diff:'בדשבורד: מתאחד עם הריטרגטינג',dw:1}],
+ [['יעד','goal'],['מה שונה בדשבורד','diff','dw']]);
+hier(document.getElementById('hier-gen'),['BRAND · מדינת יעד · תקציב חודשי','Sales / Website / Purchase · פייסבוק ואינסטגרם · בלי Audience Network'],
+ [{t:'1 · מכירות רחב',s:'40–65% מהתקציב · תמיד',c:CC[0]},{t:'2 · גיוס לקוחות חדשים',s:'רק בתקציב גדול',c:CC[1]},{t:'3 · קטלוג או אאוטלט',s:'10–20% · עם תקרה',c:CC[2]},{t:'4 · ריטרגטינג',s:'10–15% · גדל בזמן מבצע',c:CC[3]},{t:'5 · שימור',s:'5–10% · אם יש מוצר מתכלה',c:CC[4]}],
+ [{c:CC[0],as:'BRAND_GEO_C01_SALES / BROAD_18PLUS',b:'קבוצה אחת, קהל רחב',inc:['מדינת היעד, גיל 18 ומעלה','בלי תחומי עניין ובלי דומים','Advantage+ Sales'],exc:['קנו ב-7 הימים האחרונים','לקוחות קיימים: תקרת תקציב, לא החרגה'],
+   ads:['<b>2</b> UGC של יוצרות','<b>2</b> הדגמת מוצר בתקריב','<b>1–2</b> לוק או שימוש מלא','<b>1</b> קרוסלת רבי-מכר','<b>+2–4</b> מודעות מבצע עם תאריך סיום'],when:'נפתח ראשון, תמיד'},
+  {c:CC[1],as:'BRAND_GEO_C02_NEWCUST / BROAD_EXCL_BUYERS',b:'קבוצה אחת, בלי קונים',inc:['קהל רחב','מבקרים ונוטשי עגלה שלא קנו','עוקבים ומנויים שלא קנו'],exc:['כל הקונים: רשימת CRM','רכישה בפיקסל ב-180 יום'],
+   ads:['<b>4–5</b> מודעות','מוצר כניסה זול או נמכר','הצעה לרכישה ראשונה'],when:'רק אם קמפיין 1 מקבל מעל 50 רכישות בשבוע'},
+  {c:CC[2],as:'BRAND_GEO_C03_CATALOG / BROAD',b:'קבוצה אחת, קטלוג',inc:['קהל רחב','כולל לקוחות קיימים','סט מוצרים במלאי'],exc:['קנו ב-7 הימים האחרונים','מוצרים שאוזלים: מהסט'],
+   ads:['קרוסלה דינמית','קרוסלת רבי-מכר'],when:'אם יש קטלוג תקין ומבצע או אאוטלט'},
+  {c:CC[3],as:'BRAND_GEO_C04_RT / HIGH_INTENT',b:'קבוצה אחת, כוונה',inc:['צפו במוצר ב-30 יום','הוסיפו לעגלה ב-14 יום','התחילו קופה ב-7 ימים'],exc:['קנו ב-7 הימים האחרונים'],
+   ads:['קטלוג דינמי של מה שנצפה','סרטון המלצה של לקוחה','מודעת מבצע בזמן מבצע'],when:'בסיס קטן. מגדילים רק כשיש מבצע חזק'},
+  {c:CC[4],as:'BRAND_GEO_C05_RETENTION / PAST_BUYERS',b:'קבוצה אחת, לקוחות',inc:['קנו לפני 31–365 יום','רשימות CRM: חוזרים, VIP, קטגוריה'],exc:['קנו ב-30 הימים האחרונים'],
+   ads:['מוצר משלים לרכישה הקודמת','חידוש מוצר מתכלה','הצעה ללקוחות קיימים'],when:'אם יש אלפי לקוחות ומוצר שקונים שוב'}],
+ [['מתי פותחים','when']]);
 document.getElementById('aud-rows').innerHTML=AUD.map(r=>`<tr><td><bdi>${r[0]}</bdi></td><td>${r[1]}</td><td>${r[2]}</td><td class="${r[3].startsWith('חסר')?'st w':''}">${r[3]}</td></tr>`).join('');
 }</script>
 </body></html>

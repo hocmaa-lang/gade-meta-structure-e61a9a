@@ -67,6 +67,27 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 .hi ul,.he ul,.hd ul{margin:0;padding-inline-start:16px}.hi li,.he li,.hd li{margin:0 0 3px}
 .hd li b{color:var(--c)}
 .hk{font-size:13px!important;color:var(--mut)}.hk.w{color:var(--warn);font-weight:700;border-color:var(--warn)}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.spec div{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--soft)}.spec b{display:block;font-size:16px}.spec span{font-size:14px}
+.slg{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px}
+.sb{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;border:1.5px solid currentColor}
+.s-ready{color:var(--good)}.s-edit{color:light-dark(#2f7a4f,#86d6a8)}.s-part{color:var(--warn)}.s-make{color:light-dark(#2457a6,#8ab4f8)}.s-wait{color:var(--mut)}.s-miss{color:var(--bad)}
+.agh{display:flex;align-items:center;gap:12px;margin:34px 0 4px;flex-wrap:wrap}.agh h3{margin:0}.agh .bud{font-size:14px;color:var(--mut)}
+.agh i{width:14px;height:14px;border-radius:4px;background:var(--c);display:inline-block}
+.agn{font-size:12.5px;color:var(--mut);direction:ltr;text-align:right;margin-bottom:10px}
+.acards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.acard{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.acard .mv{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:8px;background:light-dark(#f4f1f2,#1a1517)}
+.acard .mv img,.acard .mv video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#141113;display:block}
+.acard .mv .sq{aspect-ratio:1;object-fit:contain;background:#fff}
+.acard .ph{justify-self:center;width:100%;max-width:140px;aspect-ratio:9/16;max-height:230px;border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:14px;padding:10px}
+.acard .ph.f45{aspect-ratio:4/5;max-width:200px}.acard .ph.f11{aspect-ratio:1;max-width:230px}
+.acard .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.acard .cd{font-size:13px;font-weight:800;color:var(--c);direction:ltr;text-align:right}
+.acard h4{margin:0;font-size:17px;line-height:1.3}
+.acard dl{grid-template-columns:76px 1fr;margin:2px 0 0;font-size:14px}.acard dt,.acard dd{padding:5px 0}.acard dt{font-size:13px;color:var(--mut);font-weight:700}
+.acard .hook{direction:ltr;text-align:left;font-style:italic}
+.extra{margin-top:30px;border:2px dashed var(--acc);border-radius:12px;padding:14px 18px}.extra b{font-size:17px}.extra p{margin:6px 0 0}
 .tree{margin-top:22px}
 .root{max-width:620px;margin:0 auto;text-align:center;border:2px solid var(--acc);border-radius:12px;padding:14px 18px;background:var(--bg)}
 .root b{font-size:20px;display:block}.root span{font-size:14px;color:var(--mut)}
@@ -103,7 +124,7 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <h1>מבנה המדיה במטא: מה רץ היום ומה משנים לינואר</h1>
 <p>GA-DE ארה״ב, פייסבוק ואינסטגרם. הנתונים הם של 8–21.12.2026 לפי הדיווח של מטא, שמייחסת לעצמה בערך פי 4 רכישות ממה שנרשם בחנות. אף שינוי עוד לא בוצע. כל מה שמסומן כאן מחכה לאישור.</p>
 <nav class="sum" id="sum"></nav>
-<p style="margin:22px 0 0"><a href="#plan" style="color:#fff;font-weight:700">לסכמה לפי תוכנית ינואר</a> · <a href="#generic" style="color:#fff;font-weight:700">לתבנית הכללית ללקוח חדש</a></p>
+<p style="margin:22px 0 0"><a href="#plan" style="color:#fff;font-weight:700">לסכמה לפי תוכנית ינואר</a> · <a href="#ads" style="color:#fff;font-weight:700">למודעות ולמדיה</a> ·<a href="#generic" style="color:#fff;font-weight:700">לתבנית הכללית ללקוח חדש</a></p>
 </header>
 
 <section class="band soft"><h2>בקצרה: שבעה שינויים</h2>
@@ -171,7 +192,22 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <tr><td>דומים</td><td>1% מחוזרות, ערך גבוה, טיפוח ואיפור</td><td>מכינים, אבל בלי תקציב בתחילת ינואר</td></tr>
 </tbody></table></section>
 
-<section class="band" id="generic"><h2>תבנית כללית ללקוח חדש</h2>
+<section class="band" id="ads"><h2>מודעות ומדיה: מה אנחנו רוצים בכל מודעה</h2>
+<p>כל המודעות של תוכנית ינואר, לפי קבוצת המודעות שבה הן רצות. בכל כרטיס כתוב מה רואים במודעה, איזה מוצר, מה המסר, מאיפה המדיה ומה הסטטוס שלה. כשיש כבר מדיה, היא מוצגת. מסגרת מקווקווה פירושה שעוד צריך לצלם או לעצב.</p>
+<div class="nums" id="ads-count"></div>
+<h3>מפרט לכל המודעות</h3>
+<div class="spec">
+<div><b>רילס וסטוריז</b><span>וידאו אנכי 1080×1920, 15–30 שניות, עם כתוביות. הוק בשתי השניות הראשונות. בלי טקסט באזורים שהממשק מסתיר.</span></div>
+<div><b>פיד</b><span>1080×1350, תמונה או וידאו. כל מודעה עולה גם בגודל הזה.</span></div>
+<div><b>קרוסלה</b><span>1080×1080, 3–10 כרטיסים. מוצר, שם ומחיר מהאתר.</span></div>
+<div><b>לכל המודעות</b><span>גווני עור שונים ואור טבעי. צבעי המוצר כמו במקור. בלי קודי קופון. זכויות שימוש מאושרות. דף הנחיתה מתאים למודעה.</span></div>
+</div>
+<div class="slg" id="ads-legend"></div>
+<div id="ads-groups"></div>
+<div class="extra"><b>מחוץ לתוכנית, וכדאי להוסיף: UGC של אייליינר INTENSE</b><p>ארבע יוצרות אושרו ב-JoinBrands, ושרון ביקשה סבב שני. הסרטונים מתאימים למשבצת ה-UGC בקמפיין C1 או C2: 9:16, 15–30 שניות, מריחה, תוצאה ובדיקת עמידות במים. הם לא מופיעים במסמך ינואר, ולכן צריך להחליט איפה הם נכנסים.</p></div>
+</section>
+
+<section class="band soft" id="generic"><h2>תבנית כללית ללקוח חדש</h2>
 <p>אותו היגיון, בלי פרטים של GA-DE. מחלקים את הקהל לפי כמה הוא קרוב לרכישה, ומחליטים מראש איזה קמפיין מדבר עם כל שכבה ואת מי הוא מחריג. מספר הקמפיינים נקבע לפי התקציב, לא לפי מספר השכבות.</p>
 <div class="dia"><div id="dia-gen"></div><div class="dlg"><span><i></i>הקהל נכנס לקמפיין</span><span><i class="d"></i>רק בזמן מבצע</span><span><i class="x"></i>מוחרג מכל הקמפיינים</span></div></div>
 <h3>מבנה מלא: קמפיין, קבוצת מודעות, קהלים ומודעות</h3>
@@ -225,7 +261,7 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <p class="mut" style="margin-top:14px">מוסכמת שמות: <bdi>BRAND_GEO_C##_TYPE</bdi> לקמפיין, <bdi>BRAND_WV_30</bdi>, <bdi>BRAND_ATC_14</bdi>, <bdi>BRAND_PUR_7</bdi>, <bdi>BRAND_CRM_BUYERS</bdi> לקהלים, ו-<bdi>CR##_CONCEPT_FORMAT_DATE</bdi> למודעות.</p>
 </section>
 
-<section class="band soft"><h2>לאישור מול שרון</h2>
+<section class="band"><h2>לאישור מול שרון</h2>
 <p>ארבע נקודות שבהן המבנה שונה מתוכנית ינואר שאושרה:</p>
 <ol>
 <li><strong>C1 ו-C2 מתאחדים לקמפיין אחד.</strong> שני קמפיינים רחבים, אחד של $54 ואחד של $35, יתחרו על אותו קהל. עם תקציב של $4,000 בחודש אף אחד מהם לא יסיים את שלב הלמידה. במקום קמפיין נפרד ללקוחות חדשות מגדירים תקרה של 20% מהתקציב ללקוחות קיימות.</li>
@@ -293,7 +329,7 @@ const COLS=[
  {pct:'65%',t:'A · רכישות כלליות',nm:'GADE_US_A_EVERGREEN_SALES',li:['Advantage+ Sales, אופטימיזציה לרכישה','קבוצה אחת: ארה״ב, גיל 18 ומעלה, קהל רחב','מוחרגות קונות של 7 ימים. תקרה של 20% ללקוחות קיימות','6–8 קונספטים קבועים, ועוד 2–4 מודעות בזמן מבצע','$84 ביום בבסיס'],
   mini:['lib11','ig04','ig03','lib09','es_0','tc_0'],nw:['UGC INTENSE ×4','טקסט קבוע']},
  {pct:'15%',t:'B · אאוטלט',nm:'GADE_US_B_OUTLET_CATALOG',li:['Advantage+ Sales עם קטלוג האאוטלט','קרוסלה דינמית, כמו היום','לא יותר מ-$30 ביום. מעבר לזה הקהל נשחק','$19 ביום'],mini:['o_0','o_1','o_2'],nw:[]},
- {pct:'15%',t:'C · ריטרגטינג',nm:'GADE_US_C_RT_DYNAMIC',li:['מודעות קטלוג דינמיות ומודעת הסרטון של הלקוחה','קהל: מבקרים, עגלה, קופה, מעורבות ב-IG וב-FB, צופים בסרטונים','מוחרגות קונות של 7 ימים','$10 ביום. בימי מבצע חזק עולה דרך תזמון תקציב'],mini:['client'],nw:['קטלוג דינמי']}
+ {pct:'15%',t:'C · ריטרגטינג',nm:'GADE_US_C_RT_DYNAMIC',li:['מודעות קטלוג דינמיות וסרטון המבצע של הלקוח (50% על הפריט השני)','קהל: מבקרים, עגלה, קופה, מעורבות ב-IG וב-FB, צופים בסרטונים','מוחרגות קונות של 7 ימים','$10 ביום. בימי מבצע חזק עולה דרך תזמון תקציב'],mini:['client'],nw:['קטלוג דינמי']}
 ];
 document.getElementById('cols').innerHTML=COLS.map(c=>`<div class="box"><div class="pct">${b(c.pct)}</div><h3>${c.t}</h3><div class="nm">${c.nm}</div><ul>${c.li.map(l=>`<li>${l}</li>`).join('')}</ul><div class="mini">${c.mini.map(f=>`<img src="media/${f}.jpg" alt="" loading="lazy">`).join('')}${c.nw.map(t=>`<div class="new">${t}</div>`).join('')}</div></div>`).join('')+
  `<p class="mut" style="grid-column:1/-1;margin:0">עוד 5% מהתקציב שמורים לתזמון תקציב בקמפיין A בימי מבצע. מסגרת מקווקווה = מודעה שעוד צריך לבנות.</p>`;
@@ -391,6 +427,44 @@ hier(document.getElementById('hier-gen'),['BRAND · מדינת יעד · תקצ�
   {c:CC[4],as:'BRAND_GEO_C05_RETENTION / PAST_BUYERS',b:'קבוצה אחת, לקוחות',inc:['קנו לפני 31–365 יום','רשימות CRM: חוזרים, VIP, קטגוריה'],exc:['קנו ב-30 הימים האחרונים'],
    ads:['מוצר משלים לרכישה הקודמת','חידוש מוצר מתכלה','הצעה ללקוחות קיימים'],when:'אם יש אלפי לקוחות ומוצר שקונים שוב'}],
  [['מתי פותחים','when']]);
+const ST={ready:['מוכן, רץ או עלה','s-ready'],edit:['יש בספרייה, צריך עריכה','s-edit'],part:['חלקי','s-part'],make:['אפשר להפיק מחומר קיים','s-make'],wait:['ממתין לאישור מבצע','s-wait'],miss:['חסר, צריך צילום','s-miss']};
+const AG=[
+ {c:CC[0],t:'C1 · מכירות לכלל הקהל',as:'AS01_US_BROAD_COMMERCIAL_18PLUS',bud:'$54 ביום · עד 5 מודעות פעילות, הצעה מסחרית אחת בכל תקופה',ads:[
+  {cd:'AD01 · CR13',t:'המבצע המרכזי ותנאי המימוש',m:[['spray_feed','i45']],ml:'דוגמה מדצמבר',f:'תמונה 4:5 ו-9:16',p:'המוצרים שמשתתפים במבצע',see:'ההטבה בגדול, 3–4 מוצרים, ותנאי המימוש בשורה אחת',src:'באנר חדש לכל מבצע, בסגנון באנרי דצמבר',s:'wait'},
+  {cd:'AD02 · CR11',t:'שגרת איפור של יוצרת בגיל 50 ומעלה',f:'רילס 9:16, 20–30 שניות',p:'מסקרה, סומק, שפתון, פודרה',see:'יוצרת בגיל 50–60 עושה את השגרה היומית שלה, מההתחלה למראה המלא',hk:'My everyday makeup routine takes less than five minutes.',src:'אין בספרייה. שרון ביקשה יוצרות ״לא מבוגרות מדי״, וצריך ליישב מול המסמך',s:'miss'},
+  {cd:'AD03 · CR10',t:'חמישה רבי-מכר במבצע',ph:'f11',f:'קרוסלה 1080×1080, 5 כרטיסים',p:'IDYLLIC, סטיק סומק, SELFIE, TRUE COLOR, Aqua Jolt',see:'כרטיס לכל מוצר: תמונה, שם ומחיר מהאתר',src:'צילומי המוצר מהאתר',s:'make'},
+  {cd:'AD04 · CR06',t:'סומק ושפתון במראה יומיומי',m:[['ig03','v']],f:'סרטון יוצרת 9:16',p:'סומק ושפתון',see:'יוצרת מראה יומיומי מהיר, ומראה את הלפני ואחרי',src:'IG03 Get the look, רץ היום',s:'ready'},
+  {cd:'AD05 · CR08',t:'מרקם Hydra Sublime בתקריב',m:[['cr08','i']],f:'הדגמה 9:16',p:'Hydra Sublime',see:'תקריב של המרקם על היד ועל העור, בלי מילים מיותרות',src:'ספרייה: 2 סרטונים',s:'edit'},
+  {cd:'AD05 · CR09',t:'שגרת בוקר עם Aqua Jolt',m:[['cr09','i']],f:'הדגמה 9:16',p:'Aqua Jolt',see:'שגרת בוקר קצרה: ניקוי, Aqua Jolt, עור לח',src:'ספרייה: 4 סרטונים',s:'edit'},
+  {cd:'CR14',t:'הדגמת המבצע על סל אמיתי',f:'רילס 9:16',p:'המוצרים שבמבצע',see:'ממלאים סל באתר, ורואים את ההנחה בקופה',src:'הקלטת מסך מהאתר אחרי שהמבצע עולה',s:'wait'}]},
+ {c:CC[1],t:'C2 · גיוס לקוחות חדשות',as:'AS01_US_BROAD_EXCL_BUYERS',bud:'$35 ביום · עד 5 מודעות פעילות, משתנה אחד בכל סבב',ads:[
+  {cd:'AD01 · CR01',t:'סומק IDYLLIC על יוצרת',m:[['lib11','v']],f:'סרטון יוצרת 9:16, 15–20 שניות',p:'סומק IDYLLIC',see:'פותחים בתוצאה, תקריב על הגוון, מריחה וטשטוש, ומסיימים במראה המלא וקריאה לרכישה',hk:'This is how I add a natural flush of color in seconds.',src:'LIB11 של ענבר, רץ היום. לפי המסמך צריך גם יוצרת בגיל 40–50',s:'part'},
+  {cd:'AD02 · CR02',t:'מריחה וטשטוש של סטיק סומק',m:[['ig04','v'],['lib23','v']],f:'רילס 9:16',p:'GLOW FX סטיק סומק',see:'מריחה על הלחי, טשטוש באצבע, תוצאה טבעית',src:'IG04 ו-LIB23, רצים היום',s:'ready'},
+  {cd:'AD03 · CR04',t:'השוואה של תשעה גווני TRUE COLOR',m:[['tc_0','sq'],['tc_1','sq']],f:'קרוסלה 1080×1080',p:'שפתון TRUE COLOR',see:'גוון בכל כרטיס, עם המספר שלו',src:'קרוסלת הקטלוג שעלתה ב-21.12. עוד לא הוציאה כסף',s:'ready'},
+  {cd:'CR03',t:'חמישה גווני TRUE COLOR על אותה אישה',f:'הדגמה 9:16',p:'שפתון TRUE COLOR',see:'יוצרת בגיל 35–45 מורחת חמישה גוונים באותה תאורה, עם מספר הגוון על המסך, ומסיימת בהשוואה אחת',hk:'Five lipstick shades. Five completely different looks.',src:'בספרייה יש רק סרטון TRUE COLOR אחד',s:'miss'},
+  {cd:'AD04 · CR05',t:'בחירת שפתון SELFIE לפי מראה',m:[['cr05','i']],f:'סרטון יוצרת 9:16',p:'שפתון SELFIE',see:'יוצרת בוחרת גוון לפי הלוק: יום, ערב, טבעי',src:'ספרייה: 19 סרטוני SELFIE',s:'edit'},
+  {cd:'CR12',t:'מאפרת מקצועית מדגימה שימוש',m:[['cr12','i']],f:'סרטון יוצרת 9:16',p:'לפי הסרטון, למשל GLOW FX',see:'מאפרת מסבירה איך להשתמש ולמה, בגובה העיניים',src:'ספרייה: סרטוני מאפרות, למשל nicoledanino',s:'edit'},
+  {cd:'AD05 · CR15',t:'הטבה להזמנה ראשונה',ph:'f45',f:'תמונה 4:5',p:'כללי',see:'ההטבה להזמנה ראשונה בגדול, למשל משלוח חינם מעל $79',src:'באנר חדש',s:'wait'}]},
+ {c:CC[2],t:'C3 · אאוטלט מהקטלוג',as:'AS01_US_OUTLET_BROAD',bud:'$20 ביום · קטלוג Shopify, סט OUTLET_ALL_ELIGIBLE',ads:[
+  {cd:'CR16',t:'מוצרים זמינים באאוטלט',m:[['o_0','sq'],['o_1','sq']],f:'קרוסלה דינמית',p:'כל המוצרים הזכאים במלאי',see:'מטא בוחרת לכל צופה את המוצרים מהסט',src:'הקרוסלה שרצה היום. 5 רכישות על $213',s:'ready'},
+  {cd:'CR16 · גרסה',t:'קרוסלת רבי-מכר באאוטלט',ph:'f11',pt:'סט מוצרים חדש בקטלוג',f:'קרוסלה 1080×1080',p:'רבי-המכר מתוך האאוטלט',see:'קרוסלה קבועה של 5–6 מוצרים שנמכרים הכי טוב',src:'סט מוצרים חדש בקטלוג',s:'make'},
+  {cd:'CR17',t:'הנחת אאוטלט על פריטים נבחרים',ph:'f45',f:'תמונה 4:5 ו-9:16',p:'שפתיים, עיניים, סומק, טיפוח',see:'פותחים בהטבה, ועוברים בין הקטגוריות. רק פריטים זכאים',src:'צילומי מוצר מהאתר',s:'make'}]},
+ {c:CC[3],t:'C4 · כוונה גבוהה',as:'AS01_US_RT_HIGH_INTENT_EXCL_BUYERS',bud:'$8 ביום · קופה, עגלה ומוצרים שנצפו',ads:[
+  {cd:'קטלוג',t:'קרוסלה דינמית של מוצרים שנצפו',ph:'f11',pt:'להקים מהקטלוג, בלי עיצוב',f:'קרוסלה דינמית',p:'מה שהצופה ראתה באתר',see:'המוצר שהיא כבר ראתה, עם המחיר מהאתר',src:'הקטלוג הקיים',s:'make'},
+  {cd:'מבצע',t:'סרטון המבצע: 50% על הפריט השני',m:[['client','v']],f:'סטורי 9:16',p:'כל המוצרים במבצע',see:'מסקרה וסרום על רקע משי, ההטבה בגדול, ״אוטומטי בקופה״',src:'רץ היום בריטרגטינג: $169, 2 רכישות, $278. רלוונטי רק כשהמבצע פעיל',s:'ready'},
+  {cd:'CR18',t:'המלצה אמיתית של לקוחה',f:'סרטון 9:16',p:'לפי הלקוחה',see:'לקוחה אמיתית מספרת למה היא קונה שוב. רק באישור שלה',src:'אין בספרייה סרטון כזה. צריך לבקש מלקוחות ולקבל אישור שימוש',s:'miss'},
+  {cd:'CR20',t:'המחשת הטבת משלוח',ph:'',f:'הדגמה 9:16',p:'כללי',see:'מראים בקופה שהמשלוח יורד',src:'אחרי שההטבה מאושרת',s:'wait'}]},
+ {c:CC[4],t:'C4 · שימור',as:'AS02_US_RETENTION_PAST_BUYERS',bud:'$12 ביום · קונות ב-180 וב-365 יום',ads:[
+  {cd:'CR19',t:'מוצרים להשלמת שגרת הטיפוח',ph:'f45',f:'תמונה 4:5 או קרוסלה',p:'מוצר משלים לרכישה הקודמת',see:'קנית שפתון? הנה תוחם. קנית Gold Premium? הנה הקרם מאותה סדרה',src:'צילומי מוצר מהאתר',s:'make'},
+  {cd:'CR07',t:'שגרת ערב עם Gold Premium',m:[['cr07','i']],f:'סרטון יוצרת 9:16',p:'Gold Premium',see:'שגרת ערב: ניקוי, סרום, קרם, תקריב על המרקם',src:'ספרייה: 4 סרטונים',s:'edit'},
+  {cd:'CR13 · גרסה',t:'הצעה ללקוחות קיימות',ph:'f45',f:'תמונה 4:5',p:'לפי המבצע',see:'ההטבה של התקופה, בפנייה ללקוחה שכבר מכירה',src:'גרסה של באנר המבצע',s:'wait'}]}
+];
+const mv=a=>a.m?`<div class="mv">${a.m.map(([f,t])=>t==='v'?`<video controls muted playsinline preload="none" poster="media/${f}.jpg" src="media/${f}.mp4"></video>`:`<img class="${t==='sq'?'sq':''}" src="media/${f}.jpg" alt="" loading="lazy" ${t==='i45'?'style="aspect-ratio:4/5;object-fit:contain;background:#fff"':''}>`).join('')}</div>`:`<div class="mv"><div class="ph ${a.ph||''}">${a.f}<br>${a.pt?a.pt:a.s==='miss'?'צריך לצלם':a.s==='wait'?'אחרי אישור המבצע':'צריך לעצב'}</div></div>`;
+const cnt={};AG.forEach(g=>g.ads.forEach(a=>cnt[a.s]=(cnt[a.s]||0)+1));
+const tot=AG.reduce((t,g)=>t+g.ads.length,0);
+document.getElementById('ads-count').innerHTML=`<div><b>${tot}</b><span>מודעות בתוכנית</span></div>`+['ready','edit','part','make','wait','miss'].map(k=>`<div><b class="${ST[k][1]}">${cnt[k]||0}</b><span>${ST[k][0]}</span></div>`).join('');
+document.getElementById('ads-legend').innerHTML=Object.values(ST).map(([t,c])=>`<span class="sb ${c}">${t}</span>`).join('');
+document.getElementById('ads-groups').innerHTML=AG.map(g=>`<div class="agh" style="--c:${g.c}"><i></i><h3>${g.t}</h3><span class="bud">${g.bud}</span></div><div class="agn">${g.as}</div><div class="acards">${g.ads.map(a=>`<div class="acard" style="--c:${g.c}">${mv(a)}<div class="bd"><div class="cd">${a.cd}</div><h4>${a.t}</h4><div><span class="sb ${ST[a.s][1]}">${ST[a.s][0]}</span></div><dl><dt>פורמט</dt><dd>${a.f}</dd><dt>מוצר</dt><dd>${a.p}</dd><dt>מה רואים</dt><dd>${a.see}</dd>${a.hk?`<dt>הוק</dt><dd class="hook">${a.hk}</dd>`:''}<dt>מדיה</dt><dd>${a.src}${a.ml?` <span class="mut">(${a.ml})</span>`:''}</dd></dl></div></div>`).join('')}</div>`).join('');
 document.getElementById('aud-rows').innerHTML=AUD.map(r=>`<tr><td><bdi>${r[0]}</bdi></td><td>${r[1]}</td><td>${r[2]}</td><td class="${r[3].startsWith('חסר')?'st w':''}">${r[3]}</td></tr>`).join('');
 }</script>
 </body></html>

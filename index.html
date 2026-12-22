@@ -128,7 +128,335 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <p>GA-DE ארה״ב, פייסבוק ואינסטגרם. הנתונים הם של 8–21.12.2026 לפי הדיווח של מטא, שמייחסת לעצמה בערך פי 4 רכישות ממה שנרשם בחנות. אף שינוי עוד לא בוצע. כל מה שמסומן כאן מחכה לאישור.</p>
 <nav class="sum" id="sum"></nav>
 <p style="margin:22px 0 0"><a href="#plan" style="color:#fff;font-weight:700">לסכמה לפי תוכנית ינואר</a> · <a href="#ads" style="color:#fff;font-weight:700">למודעות ולמדיה</a> ·<a href="#generic" style="color:#fff;font-weight:700">לתבנית הכללית ללקוח חדש</a></p>
+<nav class="v2nav" aria-label="גרסה מעודכנת"><a href="#v2-exec">תקציר</a><a href="#v2-struct">מבנה</a><a href="#v2-budget">תקציב 31 ימים</a><a href="#v2-kpi">יעדים</a><a href="#v2-aud">קהלים</a><a href="#v2-ret">שימור</a><a href="#v2-outlet">אאוטלט</a><a href="#v2-lib">קריאייטיב</a><a href="#v2-test">בדיקות</a><a href="#v2-track">מעקב</a><a href="#v2-offer">מבצעים</a><a href="#v2-rec">המלצות היועץ</a><a href="#v2-dec">החלטות</a><a href="#v2-impl">ביצוע</a></nav>
 </header>
+<style>
+.k{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;border:1.5px solid currentColor;margin-inline-start:4px;vertical-align:1px;white-space:nowrap}
+.k-r{color:var(--good)}.k-t{color:light-dark(#2457a6,#8ab4f8)}.k-f{color:var(--warn)}.k-m{color:var(--bad)}
+.tog{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.tog button{font:inherit;font-size:15px;font-weight:700;padding:7px 14px;border-radius:8px;border:2px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}.tog button[aria-pressed=true]{background:var(--acc);color:light-dark(#fff,#1c0a12)}
+.tw{overflow-x:auto;margin-top:12px}.tw table{min-width:720px}
+.v-a{color:var(--good);font-weight:700}.v-m{color:var(--warn);font-weight:700}.v-x{color:var(--bad);font-weight:700}
+.chk{font-weight:800;font-size:18px;padding:10px 14px;border-radius:10px;margin-top:12px;display:inline-block}.chk.ok{background:light-dark(#dff3e7,#163626);color:var(--good)}.chk.bad{background:light-dark(#fbe3e0,#3a1a17);color:var(--bad)}
+.mx2 td{text-align:center}.mx2 td:first-child,.mx2 th:first-child{text-align:start}
+.g{background:light-dark(#dff3e7,#163626)}.r{background:light-dark(#fbe3e0,#3a1a17)}.yl{background:light-dark(#fff1cf,#3a2e10)}.gr{background:light-dark(#eee9eb,#2a2427);color:var(--mut)}
+.fl{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.fl button{font:inherit;font-size:14px;padding:4px 12px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.fl button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:700}
+.v2nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}.v2nav a{color:#fff;font-weight:700}
+.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}.wk div{border:1px solid var(--line);border-top:5px solid var(--acc);border-radius:10px;padding:12px 14px;background:var(--bg);font-size:14.5px}.wk b{font-size:16px;display:block}.wk .d{color:var(--mut);font-size:13px}
+</style>
+
+<section class="band" id="v2-exec"><h2>גרסה מעודכנת 22.12: התוכנית נבדקה מחדש מול הנתונים</h2>
+<p class="mut">הנתונים נשלפו ב־22.12. ממטא: ‏8–21.12 ו־30 ימים לפי רמת מודעה. מ־Klaviyo: ‏10,340 הזמנות מ־2023 ועד היום, מתוכן 9,230 בארה״ב. מ־Shopify: מלאי האאוטלט. ליד כל מספר מסומן מה הוא:
+<span class="k k-r">נתון אמת</span><span class="k k-t">יעד</span><span class="k k-f">תחזית</span><span class="k k-m">חסר</span>.
+גיבוי של הגרסה הקודמת: git tag <bdi>backup-pre-consultant-2212</bdi>.</p>
+<div class="nums">
+<div><b>1.43</b><span>ROAS מדווח במטא, כל החשבון, 14 ימים <span class="k k-r">נתון</span></span></div>
+<div><b>$74</b><span>CPA מדווח, 14 ימים ($1,190 ל־16 רכישות) <span class="k k-r">נתון</span></span></div>
+<div><b>0.84</b><span>ROAS של קבוצת הריטרגטינג, ‏CPA ‏$165 <span class="k k-r">נתון</span></span></div>
+<div><b>$86 / $133</b><span>סל ממוצע בחנות 2026: חדשה / חוזרת <span class="k k-r">נתון</span></span></div>
+<div><b>18.1%</b><span>לקוחות שקנו שוב תוך שנה <span class="k k-r">נתון</span></span></div>
+<div><b>44%</b><span>כיסוי CAPI ברכישות (היעד של מטא: 75%) <span class="k k-r">נתון</span></span></div>
+</div>
+<h3>המסקנות</h3>
+<ol>
+<li><strong>שלושה קמפיינים, $4,000 לחודש: מאושר.</strong> הבסיס נשאר $113 ביום (A ‏$84, ‏B ‏$19, ‏C ‏$10). את ה־$497 שנשארים מוציאים רק בימי מבצע ובהגדלה מותנית של A. סך הכול $3,992 אם מבצע 35% מאושר, ו־$3,672 אם לא.</li>
+<li><strong>C נשאר $10 בבסיס ולא $20.</strong> קבוצת הריטרגטינג הוציאה $331 ב־14 ימים והביאה 2 רכישות (ROAS ‏0.84, ‏CPA ‏$165), והמגמה ב־28 הימים יורדת. ב־C תהיה קבוצת מודעות אחת ולא שתיים: ב־$8 ביום יוצאות בערך ארבע רכישות בחודש, ומזה אי אפשר ללמוד כלום.</li>
+<li><strong>מגבלת התקציב ללקוחות קיימות לא נדרשת.</strong> אי אפשר לאמת דרך ה־API שהיא קיימת. בקבוצה של A כבר רצה היום החרגה קשיחה של כל רשימות הרוכשות, ולכן A מגיע רק לקהל חדש. לקוחות קיימות מקבלות מודעות דרך C.</li>
+<li><strong>Win-back לפי חלונות זמן (31–60, 61–90 ימים) לא מתאים למטא.</strong> בחלונות האלה יש 95 ו־60 לקוחות. Win-back עובר ל־Klaviyo, ובמטא יש קהל אחד: כל הרוכשות, בלי אלה שקנו ב־30 הימים האחרונים.</li>
+<li><strong>היעדים ROAS ‏2.2 וסל ממוצע $125 לא ריאליים לינואר.</strong> היום ROAS הוא 1.43 וסל של לקוחה חדשה הוא $86. מוצע ROAS ‏1.6–1.8 בדיווח של מטא. אי אפשר לחשב את הרווחיות בלי COGS, והנתון חסר.</li>
+<li><strong>במעקב מצאתי את הבעיה העיקרית.</strong> השרת שולח 0% מאירועי fbp, ומזהה הקליק fbc מגיע רק ב־1–2% מהאירועים. כ־56% מהרכישות לא מגיעות דרך CAPI. זה התיקון הראשון שצריך לעשות, לפני הגדלת תקציב.</li>
+<li><strong>ל־INTENSE כבר יש חומר בספרייה.</strong> בדיקת עמידות במים ובלאי לאורך יום קיימות ב־#20, ‏#21 ו־#23, כך שאפשר להתחיל בלי לחכות ל־JoinBrands. הקמפיין ב־JoinBrands נשאר טיוטה עד שתאשר.</li>
+</ol>
+</section>
+
+<section class="band soft" id="v2-struct"><h2>B · המבנה הסופי</h2>
+<p>אפשר לעבור בין המבנה שלי, ההצעה של היועץ ותוכנית ינואר מהמסמך.</p>
+<div class="tog" role="group" aria-label="בחירת מבנה"><button data-s="me" aria-pressed="true">המבנה המומלץ</button><button data-s="cons" aria-pressed="false">הצעת היועץ</button><button data-s="doc" aria-pressed="false">תוכנית ינואר (המסמך)</button></div>
+<div class="tw"><table><thead><tr><th>קמפיין</th><th>קבוצת מודעות</th><th>קהל</th><th>החרגות</th><th class="n">בסיס ליום</th><th>מודעות</th></tr></thead><tbody id="st-rows"></tbody></table></div>
+<p id="st-sum" style="margin-top:12px;font-weight:700"></p>
+<h3>מגבלת התקציב ללקוחות קיימות (Existing Customer Budget Cap)</h3>
+<table><thead><tr><th>מה נבדק</th><th>תוצאה</th></tr></thead><tbody>
+<tr><td>האם השדה זמין ב־API</td><td><code>existing_customer_budget_percentage</code> לא מופיע ב־<code>ads_get_field_context</code>. לא מאומת <span class="k k-m">חסר</span></td></tr>
+<tr><td>מה מטא כותבת בתיעוד</td><td>כדי לשחזר את ההגדרה הזו, מטא ממליצה על שתי קבוצות מודעות, אחת ללקוחות קיימות ואחת לקהל חדש (Marketing API, ‏Advantage campaigns).</td></tr>
+<tr><td>מה רץ היום ב־A</td><td>בקבוצת הווידאו יש החרגה של 5 רשימות: רוכשות לייפטיים, ‏purch 180, רוכשות 27.10.25, ‏Purchasers 7d ו־Klaviyo buyers. זו החרגה קשיחה <span class="k k-r">נתון</span></td></tr>
+<tr><td>חלופה A: קבוצה רחבה אחת עם Audience Segments</td><td class="v-x">נדחתה. אין בה תקרה קשיחה, והמערכת תעדיף לקוחות קיימות כי הרכישה מהן זולה יותר (2026: ‏CPA ‏$49 מול $134).</td></tr>
+<tr><td>חלופה B: שתי קבוצות ב־A (קהל חדש $67, קיימות $17)</td><td class="v-m">שונתה. A נשאר קבוצה אחת לקהל חדש עם ההחרגה הקיימת, ולקוחות קיימות נמצאות ב־C. כך כל קמפיין נמדד על קהל אחד.</td></tr>
+</tbody></table>
+</section>
+
+<section class="band" id="v2-budget"><h2>D · תקציב ל־31 ימים, עם בדיקת תקרה</h2>
+<div class="tog" role="group" aria-label="תרחיש"><button data-p="yes" aria-pressed="true">מבצע 35% ב־1–10 מאושר</button><button data-p="no" aria-pressed="false">בלי מבצע</button><button data-p="cons" aria-pressed="false">הצעת היועץ</button></div>
+<div class="tw"><table><thead><tr><th>ימים</th><th class="n">A</th><th class="n">B</th><th class="n">C</th><th class="n">ליום</th><th class="n">סה״כ לתקופה</th><th>למה</th></tr></thead><tbody id="pace-rows"></tbody></table></div>
+<div id="pace-chk"></div>
+<p class="mut" style="margin-top:10px">כל העלאה בתקציב היא עד 24%. מטא לא מאפסת את הלמידה כשהתקציב משתנה לפי תזמון (BUD-3, ‏META-1). ההגדלה של A ב־19.1 מתבצעת רק אם ב־7 הימים הקודמים ROAS בדיווח של מטא היה 2.0 ומעלה, היו לפחות 3 רכישות שנרשמו גם בחנות, ותדירות מתחת ל־3. אם התנאים לא מתקיימים, ה־$169 לא יוצאים.</p>
+</section>
+
+<section class="band soft" id="v2-kpi"><h2>יעדים: מה ריאלי</h2>
+<div class="tw"><table><thead><tr><th>מדד</th><th>היעד בפרומפט</th><th>היום</th><th>מוצע</th><th>הסבר</th></tr></thead><tbody>
+<tr><td>ROAS כולל (דיווח מטא)</td><td>2.2 (מתקדם 3.33)</td><td class="n">1.43, ‏14 ימים <span class="k k-r">נתון</span></td><td class="n">1.6–1.8 <span class="k k-t">יעד</span></td><td>2.2 דורש שיפור של 54%. בשבוע הראשון המבצע עוזר, ואחריו לא.</td></tr>
+<tr><td>CPA כולל</td><td>$55</td><td class="n">$74 <span class="k k-r">נתון</span></td><td class="n">$65 <span class="k k-t">יעד</span></td><td></td></tr>
+<tr><td>CPA לקהל חדש</td><td>$85</td><td class="n">$71 בקבוצת הווידאו, 14 ימים. ממוצע 2026: ‏$134 <span class="k k-r">נתון</span></td><td class="n">$85 <span class="k k-t">יעד</span></td><td>הסל הממוצע של לקוחה חדשה הוא $86. ב־CPA ‏$85 משלמים את כל ההזמנה הראשונה, וזה מחזיר את עצמו רק אם היא קונה שוב.</td></tr>
+<tr><td>ROAS לקהל חדש</td><td>1.25+</td><td class="n">1.74 <span class="k k-r">נתון</span></td><td class="n">1.3+ <span class="k k-t">יעד</span></td><td>ה־1.74 נמדד בזמן מבצע ״פריט שני ב־50%״.</td></tr>
+<tr><td>ROAS ללקוחות קיימות</td><td>3.2+</td><td class="n">0.84–1.95 בריטרגטינג. ממוצע 2026: ‏2.73 <span class="k k-r">נתון</span></td><td class="n">2.5 <span class="k k-t">יעד</span></td><td>הקבוצה מערבבת לקוחות קיימות עם קהל חם, ולכן אי אפשר להפריד את הנתון.</td></tr>
+<tr><td>סל ממוצע</td><td>$125+</td><td class="n">$110.8 ב־2026, ‏$121 בדצמבר <span class="k k-r">נתון</span></td><td class="n">$110 <span class="k k-t">יעד</span></td><td>לקוחה חדשה: $86.</td></tr>
+<tr><td>הכנסה משויכת למטא</td><td>$8,800</td><td></td><td class="n">כ־$6,400 <span class="k k-f">תחזית</span></td><td>‏1.6 × $4,000. מטא מייחסת לעצמה יותר רכישות ממה שנרשם בחנות (MEAS-1).</td></tr>
+<tr><td>רווחיות</td><td>COGS, הנחות, משלוח, החזרות, עמלות</td><td><span class="k k-m">חסר</span></td><td></td><td>אין COGS, שיעור החזרות ועמלות סליקה, ולכן אי אפשר לחשב ROAS של איזון. אלה נתונים שצריך לקבל מהלקוח.</td></tr>
+</tbody></table></div>
+<p style="margin-top:10px">ערך ללקוחה חדשה ב־12 חודשים: ‏$86 + ‏18.1% × ‏$133 × בערך 1.3 הזמנות = כ־$117 בהכנסה <span class="k k-f">תחזית</span>. מספר הרכישות החוזרות לא מאומת. התחזית נשענת על היסטוריית Klaviyo.</p>
+</section>
+
+<section class="band" id="v2-aud"><h2>C · מטריצת קהלים ובדיקת הקהלים הקיימים</h2>
+<p>בחשבון יש 95 קהלים בעמוד הראשון. 30 מהם Lookalike לא פעילים, ו־7 הם עותקים זהים של ״Interacted with Product Set 563904487599876״. ב־API כל הקהלים שמבוססים על הפיקסל מופיעים בגודל 20. ברשימות לקוחות מופיעים גדלים אמיתיים, למשל 13.5–15.9 אלף. ככל הנראה זו מגבלת תצוגה של ה־API ולא קהל ריק, כי קבוצת הריטרגטינג מוציאה כסף על הקהלים האלה. צריך לוודא בממשק <span class="k k-m">לא מאומת</span>.</p>
+<p><span class="g" style="padding:2px 8px;border-radius:4px">כלול</span> <span class="r" style="padding:2px 8px;border-radius:4px">מוחרג</span> <span class="yl" style="padding:2px 8px;border-radius:4px">אופציונלי</span> <span class="gr" style="padding:2px 8px;border-radius:4px">לא בשימוש</span></p>
+<div class="tw"><table class="mx2"><thead><tr><th>קהל (שם בחשבון)</th><th>גודל</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody id="mx-rows"></tbody></table></div>
+<h3>קהלים להקים (אחרי אישור). לא משכפלים קהלים שכבר קיימים</h3>
+<table><thead><tr><th>שם</th><th>הגדרה</th><th>למה צריך אותו</th></tr></thead><tbody>
+<tr><td><bdi>GADE_PUR_30</bdi></td><td>Purchase, 30 ימים</td><td>החרגה ב־C. רק 2.9% מהלקוחות קונות שוב תוך 30 יום, והמייל מגיע אליהן בחינם.</td></tr>
+<tr><td><bdi>GADE_VC_30</bdi></td><td>ViewContent, ‏30 ימים</td><td>קהל עם כוונת קנייה ל־C. היום יש רק Visitors 7d.</td></tr>
+<tr><td><bdi>GADE_IC_7</bdi></td><td>InitiateCheckout, ‏7 ימים</td><td>הקהל עם הכוונה הכי חזקה. היום יש רק IC 30d.</td></tr>
+<tr><td><bdi>GADE_VV50_30</bdi></td><td>צפייה של 50% בסרטון, 30 ימים</td><td>אין היום קהל של צופים בסרטונים. הקהל של 2023 מוגבל לקמפיין אחד.</td></tr>
+<tr><td><bdi>GADE_BUYERS_EXCL30</bdi></td><td>סגמנט ב־Klaviyo: קנו, אבל לא ב־30 הימים האחרונים. סנכרון אוטומטי</td><td>מחליף את ההעלאות הידניות. ההעלאה האחרונה הייתה ב־22.11.26.</td></tr>
+</tbody></table>
+<p class="mut">משתמשים שוב בקהלים שכבר קיימים: <bdi>OCT26 | ATC 14d</bdi>, ‏<bdi>OCT26 | InitiateCheckout 30d</bdi>, ‏<bdi>OCT26 | Visitors 7d</bdi>, ‏<bdi>OCT26 | Purchasers 7d</bdi>, ‏<bdi>OCT26 | IG engaged 60d</bdi>. מחיקת העותקים הכפולים היא ניקיון בלבד ולא משפיעה על ביצועים, אז היא לא דחופה.</p>
+</section>
+
+<section class="band soft" id="v2-ret"><h2>Win-back ושימור: נמדד ב־Klaviyo</h2>
+<div class="nums">
+<div><b>2.9%</b><span>קנו שוב תוך 30 יום</span></div><div><b>6.5%</b><span>תוך 90 יום</span></div><div><b>11.5%</b><span>תוך 180 יום</span></div><div><b>18.1%</b><span>תוך 365 יום</span></div><div><b>194</b><span>חציון הימים עד הקנייה השנייה</span></div>
+</div>
+<p class="mut">הבסיס: 5,177 לקוחות בארה״ב שההזמנה הראשונה שלהן הייתה לפני 22.12.25, כך שלכל אחת הייתה לפחות שנה לחזור <span class="k k-r">נתון</span>.</p>
+<div class="tw"><table><thead><tr><th>זמן מאז הקנייה האחרונה</th><th class="n">לקוחות</th><th class="n">מתוכן קנו יותר מפעם אחת</th><th>איפה מטפלים</th></tr></thead><tbody>
+<tr><td>0–30</td><td class="n">135</td><td class="n">86</td><td>מחריגים מכל קמפיין במטא. מייל בלבד</td></tr>
+<tr><td>31–60</td><td class="n">95</td><td class="n">45</td><td>Klaviyo: המלצה למוצר משלים</td></tr>
+<tr><td>61–90</td><td class="n">60</td><td class="n">31</td><td>Klaviyo: תזכורת לחידוש מלאי</td></tr>
+<tr><td>91–180</td><td class="n">207</td><td class="n">94</td><td>Klaviyo, ובמטא בתוך הקהל הכללי של C</td></tr>
+<tr><td>181–365</td><td class="n">448</td><td class="n">193</td><td>Klaviyo ו־C</td></tr>
+<tr><td>יותר מ־365</td><td class="n">4,778</td><td class="n">926</td><td>C, בימי מבצע בלבד (META-3)</td></tr>
+</tbody></table></div>
+<p>אף חלון זמן לא מגיע ל־1,000 אנשים, ולכן לא בונים קבוצת מודעות נפרדת לכל חלון. במטא יש קהל אחד, <bdi>GADE_BUYERS_EXCL30</bdi>, בתוך C.</p>
+<h3>חידוש מלאי ומכירה משלימה</h3>
+<div class="tw"><table><thead><tr><th>קטגוריה</th><th class="n">חציון ימים עד קנייה חוזרת מאותה קטגוריה</th><th class="n">25% הראשונות חוזרות תוך</th><th>מה קונים בהזמנה הבאה (לפי סדר)</th><th>מתי לשלוח מייל</th></tr></thead><tbody>
+<tr><td>טיפוח</td><td class="n">135</td><td class="n">75</td><td>טיפוח 234, עיניים 159, מארזים 148</td><td>יום 70</td></tr>
+<tr><td>שפתיים</td><td class="n">141</td><td class="n">44</td><td>שפתיים 450, עיניים 292, מארזים 196</td><td>יום 40, מוצר משלים לעיניים</td></tr>
+<tr><td>עיניים</td><td class="n">168</td><td class="n">85</td><td>עיניים 559, מארזים 307, פנים 303</td><td>יום 80</td></tr>
+<tr><td>פנים</td><td class="n">167</td><td class="n">87</td><td>פנים 341, עיניים 291, מארזים 231</td><td>יום 80</td></tr>
+<tr><td>אאוטלט</td><td class="n">95</td><td class="n">34</td><td>עיניים 103, פנים 88, מארזים 79. רק 56 חזרו לאאוטלט</td><td>יום 30, מוצרים במחיר מלא</td></tr>
+</tbody></table></div>
+<p class="mut">רוב מי שקונה באאוטלט חוזרת לקנות מוצרים במחיר מלא. זה נתון שתומך בכך שקמפיין B מביא לקוחות חדשות ולא רק נפטר ממלאי. הקטגוריות נקבעו לפי product_type ב־Shopify.</p>
+</section>
+
+<section class="band" id="v2-outlet"><h2>בדיקת קמפיין B: האאוטלט</h2>
+<div class="nums">
+<div><b>68</b><span>וריאציות פעילות באאוטלט</span></div><div><b>55</b><span>במלאי</span></div><div><b>41</b><span>עם 20 יחידות ומעלה</span></div><div><b>7</b><span>עם 1–5 יחידות</span></div><div><b>41%</b><span>חציון ההנחה (בין 38% ל־47%)</span></div>
+</div>
+<p><strong>מלאי נמוך, להוציא מהסט:</strong> <bdi>CRYSTAL LIGHTS #821 (1)</bdi>, ‏<bdi>SELFIE #851 (1)</bdi>, ‏<bdi>SELFIE #867 (2)</bdi>, ‏<bdi>SELFIE 850 (3)</bdi>, ‏<bdi>IDYLLIC #737 (3)</bdi>, ‏<bdi>Velveteen Lip Gel (4)</bdi>, ‏<bdi>VELVETEEN #757 (5)</bdi>.</p>
+<table><thead><tr><th>נושא</th><th>ממצא</th><th>החלטה</th></tr></thead><tbody>
+<tr><td>הסט שרץ היום</td><td><bdi>OUTLET – in stock, no perfume (EZ Nov-26)</bdi>, ‏54 פריטים. הוא מסנן לפי זמינות וסוג מוצר, אבל לא לפי כמות במלאי ולא לפי גוון אדום.</td><td class="v-m">להוסיף החרגה של 7 הפריטים עם מלאי נמוך. לבדוק בממשק שאין בסט שפתון אדום (הבקשה של שרון מ־14.12).</td></tr>
+<tr><td>קטלוג: אבחון</td><td>117 וריאציות לא במלאי (כבר מסוננות מהמודעות). ל־97 פריטים יש תמונה אחת בלבד. 13 Content IDs לא מתאימים לפריטים בקטלוג.</td><td>לא חוסם. התמונות משפיעות על איכות הקרוסלה.</td></tr>
+<tr><td>ביצועים</td><td>קרוסלת דצמבר: ‏$301, ‏8 רכישות, ‏ROAS ‏1.90 (30 ימים). קבוצת המודעות, 14 ימים: ‏CPA ‏$42.75, ‏ROAS ‏1.97. לפי ההשוואה של מטא ל־5 מפרסמים דומים, ה־CTR טוב מהחציון ב־44%, וה־CPM ‏$62 גבוה בפי 5 מהחציון <span class="k k-r">נתון</span>.</td><td>ממשיכים עם $19.</td></tr>
+<tr><td>תקרה של $30 ביום</td><td>באפריל 2025, ב־$35 ביום: ‏ROAS ‏4.53. כשההוצאה הוכפלה: ‏1.71 (HIST-4).</td><td class="v-a">התקרה נשענת על נתונים. משאירים אותה.</td></tr>
+<tr><td>החרגת Purchase 7d</td><td>היום אין שום החרגה בקבוצה.</td><td class="v-a">מתקבל.</td></tr>
+<tr><td>סטים לפי קטגוריה (LIPS, ‏EYES, ‏FACE, ‏SKINCARE)</td><td>ב־$19 ביום כל קבוצת מודעות נוספת מפצלת את הלמידה (META-2).</td><td class="v-x">לא כקבוצות מודעות נפרדות.</td></tr>
+<tr><td>HIGH_STOCK, ‏20 יחידות ומעלה</td><td>41 וריאציות מתאימות.</td><td class="v-a">כמודעת קטלוג שנייה, כבדיקה. לא כחוק קבוע.</td></tr>
+<tr><td>B01–B04</td><td>B01 קרוסלה דינמית (רצה), ‏B02 סרטון V1T1 (‏$22, ‏2 רכישות בנובמבר), ‏B03 ‏CR17, ‏B04 סרטון סוואצ׳ים מהספרייה.</td><td>שתי מודעות פעילות בכל רגע: B01 קבועה, והשנייה מתחלפת.</td></tr>
+</tbody></table>
+</section>
+
+<section class="band soft" id="v2-lib"><h2>E · ספריית הקריאייטיב</h2>
+<p>כל מודעה מהתוכנית, כולל CR21–CR31 והמדיה של B. אפשר לסנן לפי קמפיין או לפי סטטוס.</p>
+<div class="fl" id="lf-c" role="group" aria-label="קמפיין"></div>
+<div class="fl" id="lf-s" role="group" aria-label="סטטוס"></div>
+<div class="tw"><table><thead><tr><th>קוד</th><th>מה זה</th><th>קמפיין</th><th>סטטוס</th><th>מקור / מה חסר</th><th>הוק / מסר / CTA</th><th>עדיפות</th></tr></thead><tbody id="lib-rows"></tbody></table></div>
+<h3>פורמטים, סאונד וכתוביות</h3>
+<ul>
+<li>9:16 לסטורי ולרילס: 14% עליונים ו־35% תחתונים בלי טקסט. ‏4:5 לפיד.</li>
+<li>בגרסאות שהסאונד שלהן הוסר (CR01, ‏CR07, ‏CR11, ו־#20 של INTENSE) צריך לצרוב כתוביות או טקסט על המסך. בלי זה, מי שצופה בלי סאונד לא מבין את המסר.</li>
+<li>המוצר מופיע ב־2 השניות הראשונות.</li>
+<li><strong>שיפורים של Advantage+ Creative שצריך לכבות:</strong> יצירת רקע, הרחבת תמונה, ‏Visual/Video touch-ups, אנימציה ו־3D. כולם משנים את צבע המוצר, וצבע המוצר חייב להיות זהה למקור. לכבות גם וריאציות טקסט, כי בלעדיהן אין סיכון לקוד הנחה או לטענה שלא אושרה. לכבות גם Add catalog items, כי הוא עלול להציג מוצר שנגמר, מוצר מהאאוטלט או שפתון אדום. מוזיקה לכבות בסרטונים שמדברים בהם.</li>
+</ul>
+<h3>סוגי קמפיינים ופורמטים: מה נכנס לשלושת הקמפיינים</h3>
+<table><thead><tr><th>סוג</th><th>החלטה</th><th>איפה</th></tr></thead><tbody>
+<tr><td>Advantage+ Sales</td><td class="v-a">כן</td><td>A ו־C</td></tr>
+<tr><td>Advantage+ Catalog</td><td class="v-a">כן</td><td>B, וגם מודעת קטלוג של רבי־מכר בתוך A. מודעת ״ALL ITEMS״ הביאה $586 עם 13 רכישות, ‏ROAS ‏2.04, ‏30 ימים</td></tr>
+<tr><td>Partnership Ads</td><td class="v-m">בדיקה בתוך A</td><td>רק אחרי שהיוצרת נותנת הרשאה ורישיון לשימוש בפרסום. בלי קמפיין רביעי ובלי פנייה ליוצרות בלי אישור. העלות לא ידועה <span class="k k-m">חסר</span></td></tr>
+<tr><td>Collection / Instant Experience</td><td class="v-x">לא עכשיו</td><td>אין נתונים שתומכים בזה, ו־96 פריטים לא מוצגים ב־Shops.</td></tr>
+<tr><td>Engagement / Traffic / Video Views / Leads</td><td class="v-x">לא</td><td>הם לא מתמקדים ברכישה, ויחייבו קמפיין רביעי.</td></tr>
+</tbody></table>
+</section>
+
+<section class="band" id="v2-test"><h2>F · בדיקות קריאייטיב, שבוע אחרי שבוע</h2>
+<p>הבדיקות רצות בתוך A. בכל רגע יש 7–9 מודעות פעילות, ומתוכן לכל היותר 2 חדשות. לפי ההשוואה של מטא לקבוצות מודעות דומות, בקבוצת הווידאו ה־CTR נמוך מהחציון (1.62%) וה־CPM ‏$44.73, אבל אחוז ההמרה אחרי הקליק טוב מ־77% מהן. הבעיה היא במשיכת תשומת הלב בהתחלת המודעה, לא באתר.</p>
+<p><strong>חוקים לכל בדיקה:</strong> בודקים תוצאות ראשונות אחרי כ־$40 הוצאה. עוצרים מודעה שהוציאה $110 בלי רכישה שנרשמה בחנות (DATA-1). מגדילים רק אחרי 7 ימים ולפחות 3 רכישות. מודעה חדשה שקיבלה פחות מ־$15 ב־3 ימים מוחלפת.</p>
+<p class="mut">דוגמה מאומתת: LIB35 (מסקרה SELFIE LASH) קיבלה $163.31 מתוך $358.5 בקבוצה, כלומר 45.6% מהתקציב, ב־ROAS ‏0.92. היא נעצרת.</p>
+<div class="wk" id="wk"></div>
+</section>
+
+<section class="band soft" id="v2-prod"><h2>G · ביצועים לפי מוצר ומודעה (30 ימים, דיווח מטא)</h2>
+<p class="mut">פחות מ־10 רכישות לכל שורה, כך שאלה רק סימנים ראשונים ולא מסקנות.</p>
+<div class="tw"><table><thead><tr><th>מודעה / מוצר</th><th class="n">הוצאה</th><th class="n">רכישות</th><th class="n">ROAS</th><th>החלטה</th></tr></thead><tbody id="pp-rows"></tbody></table></div>
+</section>
+
+<section class="band" id="v2-nr"><h2>H · לקוחות חדשות מול חוזרות (החנות כולה, 2026)</h2>
+<div class="nums">
+<div><b>46%</b><span>מההזמנות מלקוחות חדשות</span></div><div><b>36%</b><span>מההכנסה מלקוחות חדשות</span></div><div><b>$86</b><span>סל ממוצע, חדשה</span></div><div><b>$133</b><span>סל ממוצע, חוזרת</span></div>
+</div>
+<p class="mut">המקור: Klaviyo, ‏Placed Order, ‏1.1–22.12.2026. ״חדשה״ היא לקוחה בלי הזמנה קודמת מאז 2023. סכומי ההכנסה המלאים נמצאים בגרסה הפרטית ולא בדף הזה. היסטוריית 2026 לפי מטא (מהפרומפט): קהל חדש: ‏$16,925, ‏126 רכישות, ‏ROAS ‏0.74. לקוחות קיימות: ‏$14,371, ‏295 רכישות, ‏ROAS ‏2.73.</p>
+</section>
+
+<section class="band soft" id="v2-track"><h2>מעקב ומדידה</h2>
+<div class="tw"><table><thead><tr><th>אירוע</th><th class="n">EMQ</th><th class="n">כיסוי CAPI</th><th class="n">כפילויות שזוהו לפי event_id</th><th>הערה</th></tr></thead><tbody>
+<tr><td>Purchase</td><td class="n">8.0</td><td class="n">44.4%</td><td class="n">43%</td><td>EMQ טוב. כיסוי השרת נמוך</td></tr>
+<tr><td>InitiateCheckout</td><td class="n">6.4</td><td class="n">45.9%</td><td class="n">39%</td><td></td></tr>
+<tr><td>AddToCart</td><td class="n">6.1</td><td class="n">43.8%</td><td class="n">39%</td><td>fbc ‏2.4%</td></tr>
+<tr><td>ViewContent</td><td class="n">4.5</td><td class="n">39%</td><td class="n">85%</td><td>אימייל 2%, ‏fbc ‏0.3%</td></tr>
+<tr><td>PageView</td><td class="n">4.7</td><td class="n">30.8%</td><td class="n">73%</td><td></td></tr>
+</tbody></table></div>
+<ul style="margin-top:12px">
+<li><strong>הבעיה המרכזית:</strong> אירועי השרת לא כוללים fbp (0%), ו־fbc מגיע רק ב־0.3–2.4% מהאירועים. לכן מטא לא מצליחה לקשר רכישה לקליק. התיקון נעשה באפליקציית Facebook &amp; Instagram ב־Shopify: לבחור שיתוף נתונים ברמת Maximum, ולבדוק שה־CAPI שולח fbp ו־fbc. צריך הרשאה לממשק <span class="k k-m">חסר</span>.</li>
+<li>Value ו־currency נשלחים עם Purchase. Content IDs: ‏13 לא תואמים לקטלוג.</li>
+<li>GA4, ‏consent ו־UTM בהזמנות לא נבדקו בריצה הזו <span class="k k-m">חסר</span>.</li>
+<li>הפער בין מטא לחנות: ב־14 ימים מטא דיווחה על 16 רכישות. בחנות היו 54 הזמנות מכל הערוצים מ־1.12 עד היום. אי אפשר לשייך הזמנה למטא בלי UTM. מעכשיו מודדים לפי רכישות שנרשמו בחנות (MEAS-1).</li>
+<li>תבנית UTM: <bdi>utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign={{campaign.name}}&amp;utm_term={{adset.name}}&amp;utm_content={{ad.name}}&amp;utm_id={{campaign.id}}</bdi>. מתקבלת.</li>
+</ul>
+</section>
+
+<section class="band" id="v2-offer"><h2>מבצעים ומשלוח: החשבון המלא</h2>
+<p>דמי המשלוח ששולמו בפועל בהזמנות של 2026: חינם ב־647 הזמנות (55%), ‏$26 ב־401 (34%), ‏$24 ב־64, ‏$29 ב־28, ‏$19 ב־15 <span class="k k-r">נתון</span>. זאת אומרת שיש יותר מתעריף אחד. לא הצלחתי לקרוא את הגדרות המשלוח, כי אין הרשאה ל־deliveryProfiles. לא מאומת גם אם הסף של $149 נמדד לפני ההנחה או אחריה <span class="k k-m">חסר</span>. ‏129 הזמנות (11%) היו בין $120 ל־$149, כלומר קרוב לסף.</p>
+<div class="tw"><table><thead><tr><th>הצעה (סל במחיר מלא של $100)</th><th class="n">הלקוחה משלמת</th><th>מה קרה בעבר</th><th>במטא?</th></tr></thead><tbody>
+<tr><td>בלי מבצע</td><td class="n">$100 + $26 = $126</td><td></td><td></td></tr>
+<tr><td>35% על כל האתר</td><td class="n">$65 + $26 = $91</td><td>עבד (HIST-2)</td><td class="v-a">כן, ‏1–10.1</td></tr>
+<tr><td>פריט שני ב־50% (שני פריטים של $50)</td><td class="n">$75 + $26 = $101</td><td>עבד (HIST-2)</td><td class="v-a">כן, אם יאושר</td></tr>
+<tr><td>$100 ב־$75</td><td class="n">$75 + $26 = $101</td><td>ROAS ‏0 (HIST-2). המשלוח מבטל את ההנחה</td><td class="v-x">לא. רק במייל ובאתר</td></tr>
+<tr><td>משלוח חינם מעל $79 בהזמנה ראשונה</td><td class="n">$80 במקום $106</td><td>ROAS ‏0.31–1.5 (HIST-2)</td><td class="v-x">לא. רק בפופאפ ובמייל</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="band soft" id="v2-opt"><h2>חוקי אופטימיזציה לכל קמפיין</h2>
+<div class="tw"><table><thead><tr><th>קמפיין</th><th>יעד</th><th>מגדילים כש...</th><th>עוצרים / מחליפים כש...</th></tr></thead><tbody>
+<tr><td>A</td><td>CPA ‏$65–70, ‏ROAS ‏1.6–2.0</td><td>7 ימים ברצף עם ROAS 2.0 ומעלה ולפחות 3 רכישות שנרשמו בחנות. אז מוסיפים 10–15%</td><td>מודעה שהוציאה $110 בלי רכישה בחנות. תדירות מעל 3 ב־7 ימים</td></tr>
+<tr><td>B</td><td>CPA ‏$40, ‏ROAS ‏2.2</td><td>ROAS 2.2 ומעלה ב־7 ימים. מוסיפים עד התקרה של $30</td><td>ROAS מתחת ל־1.2 אחרי $110</td></tr>
+<tr><td>C</td><td>CPA ‏$55, ‏ROAS ‏2.0</td><td>רק בימי מבצע ($30)</td><td>תדירות מעל 4 ב־7 ימים. בלי רכישה בחנות אחרי $110</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="band" id="v2-rec"><h2>כל המלצה של היועץ: התקבלה, שונתה או נדחתה</h2>
+<div class="tw"><table><thead><tr><th>#</th><th>המלצה</th><th>החלטה</th><th>הנתון שמאחורי ההחלטה</th></tr></thead><tbody id="rec-rows"></tbody></table></div>
+</section>
+
+<section class="band soft" id="v2-dec"><h2>מה מחכה להחלטה, ומה השתנה</h2>
+<div class="cols" style="grid-template-columns:1fr 1fr">
+<div class="box"><h3>החלטות שלך (דביר)</h3><ul>
+<li>המבנה והתקציב: ‏A ‏$84, ‏B ‏$19, ‏C ‏$10, והשימוש ב־$497</li>
+<li>קבוצת מודעות אחת ב־C, והחרגה של Purchase 30d</li>
+<li>הקמת 5 הקהלים החסרים</li>
+<li>כיבוי השיפורים האוטומטיים של Advantage+ Creative</li>
+<li>תיקון ה־CAPI באפליקציה ב־Shopify</li>
+<li>עצירה של LIB35 ושל IG14</li>
+<li>אישור לקמפיין ב־JoinBrands, ול־Partnership Ads</li>
+</ul></div>
+<div class="box"><h3>החלטות של שרון / הלקוח</h3><ul>
+<li>מבצעי ינואר: האם יש 35% ב־1–10, והאם יש פריט שני ב־50%</li>
+<li>אישור של 12 מדיות שהכנתי (הרשימה ב־#ads)</li>
+<li>IG03: אישור שזו לא LARA</li>
+<li>תמונות מוצר ברזולוציה גבוהה (בשביל CR10 ו־CR19)</li>
+<li>צילום המלצה של לקוחה (CR18) וצילום מחדש של CR11</li>
+<li>COGS, אחוז החזרות ועמלות סליקה</li>
+<li>אם הסף של $149 נמדד לפני ההנחה או אחריה</li>
+</ul></div></div>
+<h3>התוכנית הקודמת מול התוכנית המעודכנת</h3>
+<div class="tw"><table><thead><tr><th>נושא</th><th>תוכנית ינואר (המסמך)</th><th>הגרסה מ־22.12 בבוקר</th><th>הגרסה המעודכנת</th></tr></thead><tbody>
+<tr><td>קמפיינים</td><td>4 (C1–C4)</td><td>3</td><td>3</td></tr>
+<tr><td>בסיס ליום</td><td>$129</td><td>$113</td><td>$113, ועוד עד $489 בימים מוגדרים</td></tr>
+<tr><td>C</td><td>$20, שתי קבוצות מודעות</td><td>$10</td><td>$10, קבוצה אחת, החרגה של 30 ימים</td></tr>
+<tr><td>קהל חדש</td><td>קמפיין C2 נפרד</td><td>בתוך A</td><td>בתוך A, עם החרגה קשיחה</td></tr>
+<tr><td>Win-back</td><td>לא מוגדר</td><td>לא מוגדר</td><td>Klaviyo לפי חלונות זמן, ובמטא קהל אחד</td></tr>
+<tr><td>מעקב</td><td>בדיקות כלליות</td><td>CAPI ‏38.5%</td><td>fbp/fbc לא מגיעים מהשרת. זה התיקון הראשון</td></tr>
+<tr><td>INTENSE</td><td>לא מופיע</td><td>JoinBrands, טיוטה</td><td>חומר מהספרייה בשבוע 2, ו־JoinBrands אחרי אישור</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="band" id="v2-impl"><h2>I · רשימת ביצוע (רק אחרי אישור)</h2>
+<div class="tw"><table><thead><tr><th>#</th><th>פעולה</th><th>מתי</th><th>תלוי ב</th><th>מטרה עסקית</th></tr></thead><tbody id="impl-rows"></tbody></table></div>
+</section>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const ST={
+me:[['A · <bdi>GADE_US_A_EVERGREEN_SALES</bdi>','NEW · Advantage+ US 18–65','רחב, FB+IG בלי Audience Network','כל רשימות הרוכשות, Purchase 180d, Purchase 7d',84,'7–9 מודעות, כולל קטלוג רבי־מכר ו־2 בבדיקה'],
+['B · <bdi>GADE_US_B_OUTLET_CATALOG</bdi>','OUTLET · Advantage+ catalog','רחב','Purchase 7d (חדש), 7 פריטים עם מלאי נמוך',19,'B01 קבועה, ועוד מודעה אחת מתחלפת. תקרה: $30'],
+['C · <bdi>GADE_US_C_RT_RETENTION</bdi>','WARM+BUYERS · אחת','IC/ATC/VC, מעורבות, רוכשות','Purchase 30d',10,'הצעה, שגרה, השלמה. $30 בימי מבצע']],
+cons:[['A','NEW $67 + EXISTING $17','רחב / רוכשות','',84,''],['B','OUTLET','רחב','Purchase 7d',19,'B01–B04, ‏2 פעילות'],['C','C1 High Intent','IC 7d, ATC 14d, VC 14–30d','כל הרוכשות',8,''],['C','C2 Retention / Win-back','רוכשות לפי חלונות זמן','',12,'']],
+doc:[['C1 Commercial','Advantage+ Sales','US 18+','Purchase 7d',54,''],['C2 New Customers','גיוס ובדיקות קריאייטיב','חדש','כל הרוכשות ב־Shopify, ‏180d',35,''],['C3 Outlet','קטלוג','רחב','',20,''],['C4 RT','high intent $8 + retention $12','חם','',20,'']]};
+const drawS=k=>{const r=ST[k];$('#st-rows').innerHTML=r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${x[3]}</td><td class="n">$${x[4]}</td><td>${x[5]}</td></tr>`).join('');const t=r.reduce((s,x)=>s+x[4],0);$('#st-sum').textContent=`בסיס: $${t} ביום · ‏31 ימים = $${(t*31).toLocaleString()}`+(k==='me'?' · עוד עד $489 לפי התנאים בטבלת התקציב':k==='cons'?' · ועוד רזרבה של $187':' · בהתחלה $94 ביום, ואחר כך $129');};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawS(b.dataset.s)});drawS('me');
+const P={yes:[['1–3.1',104,19,30,3,'פתיחת מבצע 35%. ‏A ‏+$20, ‏C ‏+$20'],['4–7.1',84,19,30,4,'אמצע המבצע. רק C בתוספת'],['8–10.1',104,19,30,3,'הימים האחרונים של המבצע'],['11–18.1',84,19,10,8,'בסיס'],['19–31.1',97,19,10,13,'A ‏+15%, רק אם התנאים מתקיימים']],
+no:[['1–18.1',84,19,10,18,'בסיס, בלי מבצע'],['19–31.1',97,19,10,13,'A ‏+15%, רק אם התנאים מתקיימים']],
+cons:[['1–31.1',84,19,20,31,'הבסיס של היועץ ($123)'],['רזרבה','','','',0,'$187 למבצעים']]};
+const drawP=k=>{let tot=0;$('#pace-rows').innerHTML=P[k].map(x=>{const d=x[1]===''?0:x[1]+x[2]+x[3];const s=d*x[4]+(x[0]==='רזרבה'?187:0);tot+=s;return`<tr><td>${x[0]}</td><td class="n">${x[1]!==''?'$'+x[1]:''}</td><td class="n">${x[2]!==''?'$'+x[2]:''}</td><td class="n">${x[3]!==''?'$'+x[3]:''}</td><td class="n">${d?'$'+d:''}</td><td class="n">$${s.toLocaleString()}</td><td>${x[5]}</td></tr>`}).join('');
+const ok=tot<=4000;$('#pace-chk').innerHTML=`<span class="chk ${ok?'ok':'bad'}">סך הכול: $${tot.toLocaleString()} · ממוצע $${(tot/31).toFixed(2)} ליום · ${ok?'בתוך התקרה של $4,000':'מעל התקרה!'}</span>`;};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawP(b.dataset.p)});drawP('yes');
+const C={i:['g','כלול'],x:['r','מוחרג'],o:['yl','אופציונלי'],n:['gr','—']};
+const MX=[['רחב, Advantage+ ‏(US 18–65)','—','i','i','n'],['<bdi>GA-DE | Buyers all time (Klaviyo 22.11.26)</bdi>','13.5–15.9K','x','o','i'],['<bdi>רוכשות בינלאומי - מעודכן 27.10.25</bdi>','14.7–17.3K','x','o','i'],['<bdi>גייד רוכשי לייפטיים - 2.3.25</bdi>','11.8–13.9K','x','o','i'],['<bdi>purch (180) - 16.2.25</bdi>','מוצג 20','x','n','i'],['<bdi>OCT26 | Purchasers 7d</bdi>','מוצג 20','x','x','x'],['<bdi>GADE_PUR_30</bdi> (חדש)','—','n','n','x'],['<bdi>OCT26 | ATC 14d</bdi> / <bdi>InitiateCheckout 30d</bdi>','מוצג 20','n','n','i'],['<bdi>OCT26 | Visitors 7d</bdi> + <bdi>GADE_VC_30</bdi>','מוצג 20','n','n','i'],['<bdi>OCT26 | IG engaged 60d</bdi>','1.3–1.5K','n','n','o'],['<bdi>FB ENG. (60) -21.12.23</bdi>','1K','n','n','o'],['<bdi>GA-DE | Subscribers engaged (Klaviyo)</bdi>','10.8–12.7K','n','n','o'],['<bdi>Shopify Audiences - Retargeting Boost</bdi>','9.3–11K','n','n','n'],['30 Lookalikes לא פעילים, ו־LAL buyers BF26','—','n','n','n'],['7 עותקים של ״Interacted with Product Set״','1K','n','n','n']];
+$('#mx-rows').innerHTML=MX.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td>${r.slice(2).map(v=>`<td class="${C[v][0]}">${C[v][1]}</td>`).join('')}</tr>`).join('');
+const L=[
+['CR01','סומק IDYLLIC: גוון, מריחה, תוצאה','A','appr','#170 + #432, ערוך. בלי סאונד, צריך כתוביות','Shade → swatch → result · Shop now','2'],
+['CR02','מריחה של סטיק סומק','A','have','IG04 ו־LIB23. ‏IG04: ‏$38.5, רכישה אחת, ROAS ‏3.10','Blend in seconds','1'],
+['CR03','גווני TRUE COLOR','A','edit','#366. צריך עריכה חוזרת: להוציא את הגוונים 246, 252, 259, 04, 282 ו־284 (אאוטלט / לא פעילים)','9 shades · Find yours','1'],
+['CR04','השוואה של 9 גווני TRUE COLOR','A','have','קרוסלת קטלוג','',''],
+['CR05','שפתון SELFIE #864','A','appr','#343. במלאי: 510','',''],
+['CR06','Get the look 0→100 ‏(IG03)','A','appr','לבדוק שזו לא LARA. ‏$39, אפס רכישות','',''],
+['CR07','שגרת Gold Premium','C','appr','#411. בלי סאונד','',''],
+['CR08','מרקם Hydra Sublime','A','appr','#412','',''],
+['CR09','שגרת בוקר עם Aqua Jolt','A','appr','#390, עם כתוביות באנגלית','',''],
+['CR10','5 רבי־מכר','A','edit','תמונות האתר ברזולוציה נמוכה (444×543). צריך תמונות ברזולוציה גבוהה','',''],
+['CR11','שגרת איפור של דוגמנית בוגרת','A','shoot','#298 כולל את SELFIE 851 (אאוטלט, 1 יחידה) ואת EVERLASTING 84 (לא באתר האמריקאי). צריך לצלם מחדש','','2'],
+['CR12','מאפרת מקצועית','A','appr','#391','',''],
+['CR13','המבצע ותנאי המימוש','A/C','miss','אחרי שהמבצע יאושר','',''],
+['CR14','המבצע על סל אמיתי','A','miss','הקלטת מסך, אחרי שהמבצע עולה לאתר','',''],
+['CR15','הטבה להזמנה ראשונה','—','miss','נדחה למטא (HIST-2). פופאפ ומייל בלבד','',''],
+['CR16','מוצרים באאוטלט ‏(B01)','B','have','קרוסלה דינמית: ‏$301, ‏8 רכישות','',''],
+['CR17','האאוטלט: פריטים נבחרים ‏(B03)','B','appr','תמונה 4:5 שהכנתי','',''],
+['CR18','המלצה אמיתית של לקוחה','C','shoot','אין אף המלצה בספרייה. עדיפות גבוהה','','1'],
+['CR19','השלמת שגרת Gold Premium','C','edit','רזולוציה נמוכה','',''],
+['CR20','המחשת הטבת משלוח','—','miss','נדחה למטא','',''],
+['CR21','Brand Story','A','shoot','אין בספרייה צילום של מייסדים, מעבדה או מאחורי הקלעים','צריך מסר מאושר מהלקוח','3'],
+['CR22','Why GA-DE','A','make','אפשר לבנות מרבי־המכר ומהמספרים שאושרו, אחרי אישור טקסטים','3 reasons · Shop best sellers','3'],
+['CR23','Testimonials (וידאו)','A/C','shoot','אין בספרייה','','2'],
+['CR24','תמונות עם ביקורות מאומתות','A','miss','צריך את הביקורות המאומתות מהאתר. לא נבדק מאיזו אפליקציה','','2'],
+['CR25','הדרכה','A','have','105 קבצים מסוג tutorial, למשל #3, ‏#6, ‏#192','How to · Step by step','2'],
+['CR26','גווני עור שונים','A','edit','רק #28 (LONGEVITY eyeliner). אפשר לחבר כמה קבצים','','3'],
+['CR27','בעיה ופתרון','A','have','#126–128 WAVELASH לפני/אחרי, ‏#192 קונסילר IDYLLIC','Before → after','2'],
+['CR28','חידוש מלאי','C','make','CR19 ו־CR07 + קטלוג. מתאים לטיפוח, שחוזרים אליו אחרי כ־135 ימים בחציון','Running low?','2'],
+['CR29','Win-back','C','miss','תלוי בהצעה ללקוחות קיימות','',''],
+['CR30','מכירה משלימה','C','make','קטלוג לפי ״מה קונים בהזמנה הבאה״: שפתיים ← עיניים','Complete the look','3'],
+['CR31','סרטון לאאוטלט ‏(B02/B04)','B','have','V1T1: ‏$22, ‏2 רכישות','',''],
+['INT-1','INTENSE: עמידות במים','A','have','#20 (בלי סאונד, מדברת) ו־#21 (בדיקת שפשוף)','Waterproof test','1'],
+['INT-2','INTENSE: מריחה קלה','A','have','#68, ‏#23','',''],
+['INT-3','INTENSE: מחזיק כל היום','A','have','#23 (יום שלם, חדר כושר)','All day wear','1'],
+['INT-4','INTENSE: הדרכה','A','miss','JoinBrands, אחרי אישור','','2']];
+const SN={have:['s-ready','קיים'],appr:['s-make','הכנתי, מחכה לאישור'],edit:['s-part','צריך עריכה'],make:['s-edit','אפשר להכין'],shoot:['s-miss','צריך צילום'],miss:['s-miss','חסר']};
+let fc='all',fs='all';
+const draw=()=>{$('#lib-rows').innerHTML=L.filter(x=>(fc==='all'||x[2].includes(fc))&&(fs==='all'||x[3]===fs)).map(x=>`<tr><td class="n"><bdi>${x[0]}</bdi></td><td>${x[1]}</td><td>${x[2]}</td><td><span class="sb ${SN[x[3]][0]}">${SN[x[3]][1]}</span></td><td>${x[4]}</td><td><bdi>${x[5]}</bdi></td><td class="n">${x[6]}</td></tr>`).join('')};
+const mk=(el,opts,cb)=>{el.innerHTML=opts.map(([k,t],i)=>`<button data-k="${k}" aria-pressed="${i===0}">${t}</button>`).join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b.dataset.k);draw()})};
+mk($('#lf-c'),[['all','כל הקמפיינים'],['A','A'],['B','B'],['C','C']],k=>fc=k);
+mk($('#lf-s'),[['all','כל הסטטוסים'],...Object.entries(SN).map(([k,v])=>[k,v[1]])],k=>fs=k);draw();
+const WK=[['1–7.1','IDYLLIC מול סטיק הסומק','השערה: סרטון של גוון ומריחה מביא ROAS גבוה יותר. שתי המודעות כבר הוציאו כסף (ROAS ‏2.42 ו־3.10)','מינימום $80 לכל מודעה. המבצע מערבב את התוצאות, אז השוואה בין השתיים בלבד'],
+['8–14.1','TRUE COLOR ‏(CR03 אחרי עריכה) מול SELFIE ‏(CR05)','השערה: מגוון גוונים מנצח מוצר בודד (HIST-7)','מינימום $80 לכל מודעה'],
+['15–21.1','INTENSE: עמידות במים מול מחזיק כל היום','מהספרייה (#20, ‏#21, ‏#23). לא תלוי ב־JoinBrands','עצירה ב־$110 בלי רכישה'],
+['22–28.1','הדרכה ‏(CR25) מול בעיה ופתרון ‏(CR27)','במקום Brand Story ו־Testimonials, שעוד לא קיימים','אם תוכן JoinBrands יגיע, הוא נכנס כאן'],
+['29–31.1','המנצחות נשארות','המודעות שעברו את הבדיקה מקבלות את התקציב, והמודעות שנכשלו יוצאות','']];
+$('#wk').innerHTML=WK.map(w=>`<div><span class="d">${w[0]}</span><b>${w[1]}</b>${w[2]}<br><span class="d">${w[3]}</span></div>`).join('');
+const PP=[['קטלוג ״ALL ITEMS״ ‏(TRUE COLOR)',586.35,13,1196.67,'עובר לתוך A כמודעת רבי־מכר'],['ריטרגטינג: סרטון הלקוח + P1T2',306.30,6,901.98,'נשאר ב־C'],['קרוסלת האאוטלט, דצמבר',300.59,8,570.32,'B01'],['קטלוג האאוטלט, נובמבר',303.82,6,464.14,''],['LIB35 · מסקרה SELFIE LASH',163.31,2,151,'עוצרים'],['FLASH35 לקהל חדש',128.67,2,379.62,'35% עובד (HIST-2)'],['IG14 · עיפרון שפתיים',95.92,0,0,'עוצרים (DATA-1)'],['ON POINT · השקה (במה)',238.11,1,73.25,'נגמר'],['LIB11 · סומק IDYLLIC',72.54,1,175.5,'לבדיקה בשבוע 1'],['IG04 · סטיק סומק',38.52,1,119.39,'לבדיקה בשבוע 1'],['SPRAY GWP · באנר',73.22,2,246,'נגמר ב־18.12']];
+$('#pp-rows').innerHTML=PP.map(p=>`<tr><td>${p[0]}</td><td class="n">$${p[1].toFixed(0)}</td><td class="n">${p[2]}</td><td class="n">${p[3]?(p[3]/p[1]).toFixed(2):'0'}</td><td>${p[4]}</td></tr>`).join('');
+const RC=[['3 קמפיינים: A, ‏B ו־C','a','תואם את HIST-9 ואת המבנה שעבד ב־2025'],['תקציב A ‏$84, ‏B ‏$19, ‏C ‏$20 ורזרבה של $187','m','C ‏$10: הריטרגטינג הביא ROAS ‏0.84 ו־CPA ‏$165 ב־14 ימים. ה־$497 מחולקים לימים מוגדרים, עם תנאים'],['Existing Customer Budget Cap','m','לא מאומת ב־API. ההחרגה הקשיחה שרצה היום נשארת'],['חלופה B: שתי קבוצות מודעות ב־A','m','לקוחות קיימות עוברות ל־C'],['יעדי ה־KPI','m','ROAS ‏2.2 במקום 1.43 היום, וסל $125 במקום $110.8. ראו את טבלת היעדים'],['בדיקת קהלים וקהלי GADE_*','m','מקימים 5 קהלים ומשתמשים שוב ב־5 קהלי OCT26'],['Win-back לפי חלונות זמן במטא','x','בכל חלון 60–448 אנשים. עובר ל־Klaviyo'],['C1 ‏$8 ו־C2 ‏$12 בנפרד','x','ב־$8 ביום יוצאות כ־4 רכישות בחודש (HIST-8, ‏META-2)'],['B: החרגת Purchase 7d','a','היום אין בקבוצה שום החרגה'],['B: סטים לפי קטגוריה','x','לא כקבוצות מודעות ב־$19 ביום'],['B: ‏HIGH_STOCK, ‏20 יחידות ומעלה','a','כמודעה שנייה. 41 וריאציות מתאימות'],['B: תקרה של $30','a','HIST-4'],['CR03: עריכה חוזרת','a','6 גוונים לא פעילים או מהאאוטלט'],['CR11: צילום מחדש','a','851 באאוטלט, ‏84 לא באתר האמריקאי'],['CR10 ו־CR19 ברזולוציה נמוכה','a','444×543'],['CR18 בעדיפות גבוהה','a','אין המלצה של לקוחה בספרייה'],['CR21–CR31','m','לפי מה שזמין. ראו את הספרייה'],['INTENSE עם 4 יוצרות','m','שני קונספטים מהספרייה כבר עכשיו. JoinBrands אחרי אישור'],['Partnership Ads','m','בתוך A, אחרי הרשאה. בלי קמפיין רביעי'],['לוח הבדיקות','m','שבועות 2–4 הוזזו, כי Brand Story ו־Testimonials עוד לא קיימים'],['מבצעים','m','35% כן. ‏$100 ב־$75 ומשלוח חינם מעל $79: לא במטא (HIST-2)'],['בדיקת המעקב','a','fbp ו־fbc לא מגיעים מהשרת'],['יעדי האופטימיזציה','m','לפי רכישות שנרשמו בחנות (MEAS-1, ‏DATA-1)'],['7–9 מודעות פעילות','a',''],['לעצור את SELFIE LASH','a','אומת: 45.6% מהתקציב ב־ROAS ‏0.92'],['Collection / Instant Experience','x','אין נתונים שתומכים בזה']];
+const V={a:['v-a','התקבלה'],m:['v-m','שונתה'],x:['v-x','נדחתה']};
+$('#rec-rows').innerHTML=RC.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${r[0]}</td><td class="${V[r[1]][0]}">${V[r[1]][1]}</td><td>${r[2]}</td></tr>`).join('');
+const IM=[['תיקון CAPI: שיתוף נתונים Maximum, ולוודא ש־fbp ו־fbc נשלחים','23–24.12','הרשאה ל־Shopify','מדידה נכונה לפני שמגדילים תקציב'],['הקמת 5 הקהלים החסרים','24.12','אישור שלך','החרגות ו־C'],['הריטרגטינג הישן נגמר (24.12). הקמת C בבסיס $10','25.12','אישור שלך','לא להוציא כסף על ROAS ‏0.84'],['קבוצת הווידאו הופכת ל־A: מודעות חדשות עם טקסט קבוע','28–30.12','אישור מדיות (שרון)','קמפיין קבוע במקום קמפיינים למבצעים'],['מעבירים את קטלוג רבי־המכר ל־A וסוגרים את קמפיין TRUE COLOR','30.12','—','ROAS ‏2.04 לאורך 30 ימים'],['B: החרגת Purchase 7d ו־7 פריטים עם מלאי נמוך','30.12','—','לא לפרסם מוצר שעומד להיגמר'],['כיבוי השיפורים של Advantage+ Creative בכל המודעות','בזמן ההקמה','—','צבע המוצר זהה למקור'],['תזמון תקציב ל־1–10.1 (אם 35% מאושר)','31.12','החלטה של שרון','ה־$497'],['עוצרים את LIB35 ו־IG14','31.12','—','DATA-1'],['בדיקה ראשונה: 72 שעות אחרי ההשקה','4.1','—',''],['זרימות ב־Klaviyo: חידוש מלאי ביום 70/80 ומכירה משלימה','ינואר','אישור שלך','שימור בלי לשלם על מדיה']];
+$('#impl-rows').innerHTML=IM.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${r[0]}</td><td class="n">${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+})();
+</script>
+
+<section class="band top" style="padding-top:22px;padding-bottom:22px"><h2>מכאן: הגרסה מ־22.12 בבוקר, להשוואה</h2><p>לא נמחק כלום. מה שלמעלה מחליף את מה שלמטה בכל מקום שבו יש סתירה.</p></section>
 
 <section class="band soft"><h2>בקצרה: שבעה שינויים</h2>
 <ol>

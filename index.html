@@ -87,6 +87,9 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 .acard h4{margin:0;font-size:17px;line-height:1.3}
 .acard dl{grid-template-columns:76px 1fr;margin:2px 0 0;font-size:14px}.acard dt,.acard dd{padding:5px 0}.acard dt{font-size:13px;color:var(--mut);font-weight:700}
 .acard .hook{direction:ltr;text-align:left;font-style:italic}
+.rules{margin:14px 0 6px;padding:12px 16px;border-radius:10px;background:var(--soft);border:1px solid var(--line)}.rules b{display:block;margin-bottom:4px}.rules span{font-size:14px}
+.bkh{margin:34px 0 12px;border-inline-start:6px solid currentColor;padding:4px 14px}.bkh h3{margin:0;color:inherit}.bkh h3 span{font-size:15px;border:1.5px solid currentColor;border-radius:99px;padding:0 9px;margin-inline-start:6px}.bkh p{margin:4px 0 0;color:var(--fg);font-size:15px}
+.acard.wide{grid-column:span 2}.acard .askd{font-weight:600}.dls{display:flex;flex-wrap:wrap;gap:6px}.dlb{align-self:flex-start;margin-top:6px;font-size:14px;font-weight:700;color:var(--c);border:1.5px solid var(--c);border-radius:8px;padding:5px 12px;text-decoration:none}
 .extra{margin-top:30px;border:2px dashed var(--acc);border-radius:12px;padding:14px 18px}.extra b{font-size:17px}.extra p{margin:6px 0 0}
 .tree{margin-top:22px}
 .root{max-width:620px;margin:0 auto;text-align:center;border:2px solid var(--acc);border-radius:12px;padding:14px 18px;background:var(--bg)}
@@ -192,18 +195,17 @@ table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:10px 8p
 <tr><td>דומים</td><td>1% מחוזרות, ערך גבוה, טיפוח ואיפור</td><td>מכינים, אבל בלי תקציב בתחילת ינואר</td></tr>
 </tbody></table></section>
 
-<section class="band" id="ads"><h2>מודעות ומדיה: מה אנחנו רוצים בכל מודעה</h2>
-<p>כל המודעות של תוכנית ינואר, לפי קבוצת המודעות שבה הן רצות. בכל כרטיס כתוב מה רואים במודעה, איזה מוצר, מה המסר, מאיפה המדיה ומה הסטטוס שלה. כשיש כבר מדיה, היא מוצגת. מסגרת מקווקווה פירושה שעוד צריך לצלם או לעצב.</p>
+<section class="band" id="ads"><h2>מדיה למודעות: מה יש, מה יצרתי ומה חסר</h2>
+<p>בדיקה מעמיקה מ־22.12 של כל 20 הקריאייטיבים בתוכנית ינואר מול ספריית המדיה המאושרת (Dropbox של ירון, 468 קבצים, עם הסריקה של כל קובץ) ומול האתר: האם המוצר פעיל, במלאי ולא באאוטלט. כשהיה חומר שלא מתאים כמו שהוא, חתכתי וערכתי אותו ל־1080×1920. כל קובץ חדש נמצא כאן לצפייה ולהורדה, וממתין לאישור הלקוח לפני שהוא עולה למטא.</p>
 <div class="nums" id="ads-count"></div>
-<h3>מפרט לכל המודעות</h3>
-<div class="spec">
-<div><b>רילס וסטוריז</b><span>וידאו אנכי 1080×1920, 15–30 שניות, עם כתוביות. הוק בשתי השניות הראשונות. בלי טקסט באזורים שהממשק מסתיר.</span></div>
-<div><b>פיד</b><span>1080×1350, תמונה או וידאו. כל מודעה עולה גם בגודל הזה.</span></div>
-<div><b>קרוסלה</b><span>1080×1080, 3–10 כרטיסים. מוצר, שם ומחיר מהאתר.</span></div>
-<div><b>לכל המודעות</b><span>גווני עור שונים ואור טבעי. צבעי המוצר כמו במקור. בלי קודי קופון. זכויות שימוש מאושרות. דף הנחיתה מתאים למודעה.</span></div>
-</div>
-<div class="slg" id="ads-legend"></div>
+<div class="rules"><b>כללים שבדקתי בכל פריט</b><span>מוצר פעיל באתר ארה״ב ובמלאי · לא אאוטלט (חוץ מקמפיין האאוטלט) · בלי שפתון אדום ובלי בשמים (הנחיית שרון מ־14.12) · בלי טקסט בעברית · בלי הדוגמנית LARA · סרטון שיש בו דיבור הושתק · צבעי המוצר כמו במקור, בלי AI</span></div>
 <div id="ads-groups"></div>
+<h3>מפרט טכני</h3>
+<div class="spec">
+<div><b>רילס וסטוריז</b><span>1080×1920. כל הסרטונים שערכתי יצאו בגודל הזה. כתוביות עוד לא נוספו.</span></div>
+<div><b>פיד</b><span>1080×1350. אפשר להוציא מכל סרטון חיתוך 4:5 אחרי האישור.</span></div>
+<div><b>קרוסלה</b><span>1080×1080. השם והמחיר נכתבים בכותרת של כל כרטיס במטא, לא על התמונה.</span></div>
+</div>
 <div class="extra"><b>מחוץ לתוכנית, וכדאי להוסיף: UGC של אייליינר INTENSE</b><p>ארבע יוצרות אושרו ב-JoinBrands, ושרון ביקשה סבב שני. הסרטונים מתאימים למשבצת ה-UGC בקמפיין C1 או C2: 9:16, 15–30 שניות, מריחה, תוצאה ובדיקת עמידות במים. הם לא מופיעים במסמך ינואר, ולכן צריך להחליט איפה הם נכנסים.</p></div>
 </section>
 
@@ -427,44 +429,38 @@ hier(document.getElementById('hier-gen'),['BRAND · מדינת יעד · תקצ�
   {c:CC[4],as:'BRAND_GEO_C05_RETENTION / PAST_BUYERS',b:'קבוצה אחת, לקוחות',inc:['קנו לפני 31–365 יום','רשימות CRM: חוזרים, VIP, קטגוריה'],exc:['קנו ב-30 הימים האחרונים'],
    ads:['מוצר משלים לרכישה הקודמת','חידוש מוצר מתכלה','הצעה ללקוחות קיימים'],when:'אם יש אלפי לקוחות ומוצר שקונים שוב'}],
  [['מתי פותחים','when']]);
-const ST={ready:['מוכן, רץ או עלה','s-ready'],edit:['יש בספרייה, צריך עריכה','s-edit'],part:['חלקי','s-part'],make:['אפשר להפיק מחומר קיים','s-make'],wait:['ממתין לאישור מבצע','s-wait'],miss:['חסר, צריך צילום','s-miss']};
-const AG=[
- {c:CC[0],t:'C1 · מכירות לכלל הקהל',as:'AS01_US_BROAD_COMMERCIAL_18PLUS',bud:'$54 ביום · עד 5 מודעות פעילות, הצעה מסחרית אחת בכל תקופה',ads:[
-  {cd:'AD01 · CR13',t:'המבצע המרכזי ותנאי המימוש',m:[['spray_feed','i45']],ml:'דוגמה מדצמבר',f:'תמונה 4:5 ו-9:16',p:'המוצרים שמשתתפים במבצע',see:'ההטבה בגדול, 3–4 מוצרים, ותנאי המימוש בשורה אחת',src:'באנר חדש לכל מבצע, בסגנון באנרי דצמבר',s:'wait'},
-  {cd:'AD02 · CR11',t:'שגרת איפור של יוצרת בגיל 50 ומעלה',f:'רילס 9:16, 20–30 שניות',p:'מסקרה, סומק, שפתון, פודרה',see:'יוצרת בגיל 50–60 עושה את השגרה היומית שלה, מההתחלה למראה המלא',hk:'My everyday makeup routine takes less than five minutes.',src:'אין בספרייה. שרון ביקשה יוצרות ״לא מבוגרות מדי״, וצריך ליישב מול המסמך',s:'miss'},
-  {cd:'AD03 · CR10',t:'חמישה רבי-מכר במבצע',ph:'f11',f:'קרוסלה 1080×1080, 5 כרטיסים',p:'IDYLLIC, סטיק סומק, SELFIE, TRUE COLOR, Aqua Jolt',see:'כרטיס לכל מוצר: תמונה, שם ומחיר מהאתר',src:'צילומי המוצר מהאתר',s:'make'},
-  {cd:'AD04 · CR06',t:'סומק ושפתון במראה יומיומי',m:[['ig03','v']],f:'סרטון יוצרת 9:16',p:'סומק ושפתון',see:'יוצרת מראה יומיומי מהיר, ומראה את הלפני ואחרי',src:'IG03 Get the look, רץ היום',s:'ready'},
-  {cd:'AD05 · CR08',t:'מרקם Hydra Sublime בתקריב',m:[['cr08','i']],f:'הדגמה 9:16',p:'Hydra Sublime',see:'תקריב של המרקם על היד ועל העור, בלי מילים מיותרות',src:'ספרייה: 2 סרטונים',s:'edit'},
-  {cd:'AD05 · CR09',t:'שגרת בוקר עם Aqua Jolt',m:[['cr09','i']],f:'הדגמה 9:16',p:'Aqua Jolt',see:'שגרת בוקר קצרה: ניקוי, Aqua Jolt, עור לח',src:'ספרייה: 4 סרטונים',s:'edit'},
-  {cd:'CR14',t:'הדגמת המבצע על סל אמיתי',f:'רילס 9:16',p:'המוצרים שבמבצע',see:'ממלאים סל באתר, ורואים את ההנחה בקופה',src:'הקלטת מסך מהאתר אחרי שהמבצע עולה',s:'wait'}]},
- {c:CC[1],t:'C2 · גיוס לקוחות חדשות',as:'AS01_US_BROAD_EXCL_BUYERS',bud:'$35 ביום · עד 5 מודעות פעילות, משתנה אחד בכל סבב',ads:[
-  {cd:'AD01 · CR01',t:'סומק IDYLLIC על יוצרת',m:[['lib11','v']],f:'סרטון יוצרת 9:16, 15–20 שניות',p:'סומק IDYLLIC',see:'פותחים בתוצאה, תקריב על הגוון, מריחה וטשטוש, ומסיימים במראה המלא וקריאה לרכישה',hk:'This is how I add a natural flush of color in seconds.',src:'LIB11 של ענבר, רץ היום. לפי המסמך צריך גם יוצרת בגיל 40–50',s:'part'},
-  {cd:'AD02 · CR02',t:'מריחה וטשטוש של סטיק סומק',m:[['ig04','v'],['lib23','v']],f:'רילס 9:16',p:'GLOW FX סטיק סומק',see:'מריחה על הלחי, טשטוש באצבע, תוצאה טבעית',src:'IG04 ו-LIB23, רצים היום',s:'ready'},
-  {cd:'AD03 · CR04',t:'השוואה של תשעה גווני TRUE COLOR',m:[['tc_0','sq'],['tc_1','sq']],f:'קרוסלה 1080×1080',p:'שפתון TRUE COLOR',see:'גוון בכל כרטיס, עם המספר שלו',src:'קרוסלת הקטלוג שעלתה ב-21.12. עוד לא הוציאה כסף',s:'ready'},
-  {cd:'CR03',t:'חמישה גווני TRUE COLOR על אותה אישה',f:'הדגמה 9:16',p:'שפתון TRUE COLOR',see:'יוצרת בגיל 35–45 מורחת חמישה גוונים באותה תאורה, עם מספר הגוון על המסך, ומסיימת בהשוואה אחת',hk:'Five lipstick shades. Five completely different looks.',src:'בספרייה יש רק סרטון TRUE COLOR אחד',s:'miss'},
-  {cd:'AD04 · CR05',t:'בחירת שפתון SELFIE לפי מראה',m:[['cr05','i']],f:'סרטון יוצרת 9:16',p:'שפתון SELFIE',see:'יוצרת בוחרת גוון לפי הלוק: יום, ערב, טבעי',src:'ספרייה: 19 סרטוני SELFIE',s:'edit'},
-  {cd:'CR12',t:'מאפרת מקצועית מדגימה שימוש',m:[['cr12','i']],f:'סרטון יוצרת 9:16',p:'לפי הסרטון, למשל GLOW FX',see:'מאפרת מסבירה איך להשתמש ולמה, בגובה העיניים',src:'ספרייה: סרטוני מאפרות, למשל nicoledanino',s:'edit'},
-  {cd:'AD05 · CR15',t:'הטבה להזמנה ראשונה',ph:'f45',f:'תמונה 4:5',p:'כללי',see:'ההטבה להזמנה ראשונה בגדול, למשל משלוח חינם מעל $79',src:'באנר חדש',s:'wait'}]},
- {c:CC[2],t:'C3 · אאוטלט מהקטלוג',as:'AS01_US_OUTLET_BROAD',bud:'$20 ביום · קטלוג Shopify, סט OUTLET_ALL_ELIGIBLE',ads:[
-  {cd:'CR16',t:'מוצרים זמינים באאוטלט',m:[['o_0','sq'],['o_1','sq']],f:'קרוסלה דינמית',p:'כל המוצרים הזכאים במלאי',see:'מטא בוחרת לכל צופה את המוצרים מהסט',src:'הקרוסלה שרצה היום. 5 רכישות על $213',s:'ready'},
-  {cd:'CR16 · גרסה',t:'קרוסלת רבי-מכר באאוטלט',ph:'f11',pt:'סט מוצרים חדש בקטלוג',f:'קרוסלה 1080×1080',p:'רבי-המכר מתוך האאוטלט',see:'קרוסלה קבועה של 5–6 מוצרים שנמכרים הכי טוב',src:'סט מוצרים חדש בקטלוג',s:'make'},
-  {cd:'CR17',t:'הנחת אאוטלט על פריטים נבחרים',ph:'f45',f:'תמונה 4:5 ו-9:16',p:'שפתיים, עיניים, סומק, טיפוח',see:'פותחים בהטבה, ועוברים בין הקטגוריות. רק פריטים זכאים',src:'צילומי מוצר מהאתר',s:'make'}]},
- {c:CC[3],t:'C4 · כוונה גבוהה',as:'AS01_US_RT_HIGH_INTENT_EXCL_BUYERS',bud:'$8 ביום · קופה, עגלה ומוצרים שנצפו',ads:[
-  {cd:'קטלוג',t:'קרוסלה דינמית של מוצרים שנצפו',ph:'f11',pt:'להקים מהקטלוג, בלי עיצוב',f:'קרוסלה דינמית',p:'מה שהצופה ראתה באתר',see:'המוצר שהיא כבר ראתה, עם המחיר מהאתר',src:'הקטלוג הקיים',s:'make'},
-  {cd:'מבצע',t:'סרטון המבצע: 50% על הפריט השני',m:[['client','v']],f:'סטורי 9:16',p:'כל המוצרים במבצע',see:'מסקרה וסרום על רקע משי, ההטבה בגדול, ״אוטומטי בקופה״',src:'רץ היום בריטרגטינג: $169, 2 רכישות, $278. רלוונטי רק כשהמבצע פעיל',s:'ready'},
-  {cd:'CR18',t:'המלצה אמיתית של לקוחה',f:'סרטון 9:16',p:'לפי הלקוחה',see:'לקוחה אמיתית מספרת למה היא קונה שוב. רק באישור שלה',src:'אין בספרייה סרטון כזה. צריך לבקש מלקוחות ולקבל אישור שימוש',s:'miss'},
-  {cd:'CR20',t:'המחשת הטבת משלוח',ph:'',f:'הדגמה 9:16',p:'כללי',see:'מראים בקופה שהמשלוח יורד',src:'אחרי שההטבה מאושרת',s:'wait'}]},
- {c:CC[4],t:'C4 · שימור',as:'AS02_US_RETENTION_PAST_BUYERS',bud:'$12 ביום · קונות ב-180 וב-365 יום',ads:[
-  {cd:'CR19',t:'מוצרים להשלמת שגרת הטיפוח',ph:'f45',f:'תמונה 4:5 או קרוסלה',p:'מוצר משלים לרכישה הקודמת',see:'קנית שפתון? הנה תוחם. קנית Gold Premium? הנה הקרם מאותה סדרה',src:'צילומי מוצר מהאתר',s:'make'},
-  {cd:'CR07',t:'שגרת ערב עם Gold Premium',m:[['cr07','i']],f:'סרטון יוצרת 9:16',p:'Gold Premium',see:'שגרת ערב: ניקוי, סרום, קרם, תקריב על המרקם',src:'ספרייה: 4 סרטונים',s:'edit'},
-  {cd:'CR13 · גרסה',t:'הצעה ללקוחות קיימות',ph:'f45',f:'תמונה 4:5',p:'לפי המבצע',see:'ההטבה של התקופה, בפנייה ללקוחה שכבר מכירה',src:'גרסה של באנר המבצע',s:'wait'}]}
-];
-const mv=a=>a.m?`<div class="mv">${a.m.map(([f,t])=>t==='v'?`<video controls muted playsinline preload="none" poster="media/${f}.jpg" src="media/${f}.mp4"></video>`:`<img class="${t==='sq'?'sq':''}" src="media/${f}.jpg" alt="" loading="lazy" ${t==='i45'?'style="aspect-ratio:4/5;object-fit:contain;background:#fff"':''}>`).join('')}</div>`:`<div class="mv"><div class="ph ${a.ph||''}">${a.f}<br>${a.pt?a.pt:a.s==='miss'?'צריך לצלם':a.s==='wait'?'אחרי אישור המבצע':'צריך לעצב'}</div></div>`;
-const cnt={};AG.forEach(g=>g.ads.forEach(a=>cnt[a.s]=(cnt[a.s]||0)+1));
-const tot=AG.reduce((t,g)=>t+g.ads.length,0);
-document.getElementById('ads-count').innerHTML=`<div><b>${tot}</b><span>מודעות בתוכנית</span></div>`+['ready','edit','part','make','wait','miss'].map(k=>`<div><b class="${ST[k][1]}">${cnt[k]||0}</b><span>${ST[k][0]}</span></div>`).join('');
-document.getElementById('ads-legend').innerHTML=Object.values(ST).map(([t,c])=>`<span class="sb ${c}">${t}</span>`).join('');
-document.getElementById('ads-groups').innerHTML=AG.map(g=>`<div class="agh" style="--c:${g.c}"><i></i><h3>${g.t}</h3><span class="bud">${g.bud}</span></div><div class="agn">${g.as}</div><div class="acards">${g.ads.map(a=>`<div class="acard" style="--c:${g.c}">${mv(a)}<div class="bd"><div class="cd">${a.cd}</div><h4>${a.t}</h4><div><span class="sb ${ST[a.s][1]}">${ST[a.s][0]}</span></div><dl><dt>פורמט</dt><dd>${a.f}</dd><dt>מוצר</dt><dd>${a.p}</dd><dt>מה רואים</dt><dd>${a.see}</dd>${a.hk?`<dt>הוק</dt><dd class="hook">${a.hk}</dd>`:''}<dt>מדיה</dt><dd>${a.src}${a.ml?` <span class="mut">(${a.ml})</span>`:''}</dd></dl></div></div>`).join('')}</div>`).join('');
+const BK={have:['יש לנו, מוכן לשימוש','s-ready','החומר קיים ורץ, או קיים בקטלוג. לא נדרשת הפקה.'],appr:['יצרתי מהספרייה, ממתין לאישור הלקוח','s-make','ערכתי או בניתי מחומר מאושר. צריך אישור לפני העלאה, ובחלק מהפריטים גם החלטה.'],no:['חסר, אי אפשר לייצר עכשיו','s-miss','אין חומר מתאים, או שהמבצע עדיין לא אושר.']};
+const F=f=>'media/full/'+f;
+const IT=[
+{b:'have',cr:'CR02',c:'C2',t:'מריחה וטשטוש של סטיק סומק',m:[['ig04','v'],['lib23','v']],src:'IG04 ו־LIB23, רצים היום בקבוצת הווידאו',chk:'GLOW FX BLUSH STICK #11 פעיל, 1,814 במלאי · #12 פעיל, 562',more:'גרסה נוספת בספרייה: #136, ‎@may_davary, 38.8 שניות. יש בה דיבור, ולכן היא תעלה מושתקת.'},
+{b:'have',cr:'CR04',c:'C2',t:'השוואה של תשעה גווני TRUE COLOR',m:[['tc_0','sq'],['tc_1','sq']],src:'קרוסלת קטלוג שעלתה ב־21.12',chk:'מהקטלוג, כך שהמחיר והמלאי מתעדכנים לבד',more:'עד היום לא הוציאה כסף. לבדוק מסירה.'},
+{b:'have',cr:'CR16',c:'C3',t:'מוצרים זמינים באאוטלט',m:[['o_0','sq'],['o_1','sq']],src:'קרוסלה דינמית שרצה היום',chk:'5 רכישות על $213 ב־14 ימים',more:''},
+{b:'have',cr:'C4 · קטלוג',t:'קרוסלה דינמית של מוצרים שנצפו',c:'C4',ph:'f11',pt:'מקטלוג Shopify',src:'אין צורך במדיה. רק להקים את המודעה מהקטלוג',chk:'הקטלוג מחובר ופעיל',more:''},
+{b:'have',cr:'מבצע',c:'C4',t:'סרטון המבצע: 50% על הפריט השני',m:[['client','v']],src:'סטורי של הלקוח שרץ בריטרגטינג',chk:'$169, 2 רכישות, $278',more:'רלוונטי רק בזמן שהמבצע פעיל. הריטרגטינג מסתיים ב־24.12.'},
+{b:'appr',cr:'CR01',c:'C2',t:'סומק IDYLLIC: גוון, מריחה, תוצאה',m:[['new/cr01','v']],dl:'cr01.mp4',src:'#170 ‎@inbar_batash (תקריב על הקופסה וסוואץ׳) + #432 ‎@julia_bushanski (IDYLLIC 45 Cashmere Rose על הפנים)',ed:'שני חיתוכים: 0.3–6.3 ו־0.8–7.6 שניות. סה״כ 12.8 שניות, 1080×1920, מושתק. הורדתי את הסוף שבו מופיעה פלטה VELVETEEN #56, שנמצאת בארכיון.',chk:'IDYLLIC #45 פעיל, 828 · #46 פעיל, 58 · #47 פעיל, 579',ask:'היוצרת בת 30 בערך, והבריף מבקש 40–50. שרון ביקשה ״לא מבוגרות מדי״. לאשר כמו שהוא?'},
+{b:'appr',cr:'CR03',c:'C2',t:'גווני TRUE COLOR (במקום ״חמישה גוונים על אותה אישה״)',m:[['new/cr03','v']],dl:'cr03.mp4',src:'#366 ‎@inbar_batash: שורת שפתונים וסוואצ׳ים על היד, עם מספרי גוונים',ed:'בלי חיתוך, רק התאמה ל־1080×1920. 22.6 שניות, עם הסאונד המקורי.',chk:'בתווית על היד מופיעים גם גוונים של אאוטלט (246, 252, 282, 284) וגם גוונים שלא פעילים באתר.',ask:'זה תחליף. הבריף המקורי, חמישה גוונים על הפנים של אותה יוצרת, לא קיים בספרייה. לאשר את התחליף, או לצלם (אפשר בסבב JoinBrands)?'},
+{b:'appr',cr:'CR05',c:'C2',t:'שפתון SELFIE #864 Miami',m:[['new/cr05','v']],dl:'cr05.mp4',src:'#343 ‎@valeriepoluyan: ספוט אור, תקריבים ומריחה',ed:'בלי חיתוך, רק התאמה ל־1080×1920. 18.5 שניות, עם הסאונד המקורי.',chk:'SELFIE #864 פעיל, 510 במלאי, נמצא ברבי־המכר. גוון גליטר ברי, לא אדום.',ask:'הבריף מבקש ״בחירה לפי מראה״. בסרטון יש מראה אחד. אפשר להוסיף את #342 (בוחרת בין ארבעה גוונים), אבל שם יש גוונים של אאוטלט והסוף אדום.'},
+{b:'appr',cr:'CR06',c:'C1',t:'Get the look 0→100 (IG03)',m:[['ig03','v']],src:'IG03, רץ היום',chk:'',ask:'באודיט מנובמבר הריל הזה סומן ״אולי LARA״. בהשוואה שעשיתי מול הקובץ החסום זו לא אותה דוגמנית: שיער כהה ופנים אחרות, ונראה שזו ‎@valeriepoluyan. צריך אישור מפורש להמשיך להריץ אותו.'},
+{b:'appr',cr:'CR07',c:'C4',t:'שגרת Gold Premium',m:[['new/cr07','v']],dl:'cr07.mp4',src:'#411 ‎@lironhazan_makeup (גרסה בלי כתוביות)',ed:'חיתוך 12.5–30.5 שניות: הצנצנת, הקרם מתחת לעיניים, הפנים והצוואר. 18 שניות, מושתק, כי במקור היא מדברת.',chk:'GOLD PREMIUM: קרם יום 565 · קרם לילה 1,977 · סרום 2,383 · קרם עיניים 506. כולם פעילים.',ask:'היוצרת בשנות ה־50 לחייה, וזה מתאים לבריף. לאשר מול ההערה של שרון ״לא מבוגרות מדי״.'},
+{b:'appr',cr:'CR08',c:'C1',t:'מרקם Hydra Sublime בתקריב',m:[['new/cr08','v']],dl:'cr08.mp4',src:'#412 ‎@inbar_batash: סטודיו ורוד עם רימונים',ed:'שני חיתוכים: 0.4–13.2 ו־27–32.8 שניות. סה״כ 18.6 שניות, מושתק.',chk:'קרם יום 775 · סרום 350, פעילים. בסרטון מופיע גם שמן לילה Royal Pomegranate, ולא בדקתי שהוא נמכר באתר ארה״ב.',ask:''},
+{b:'appr',cr:'CR09',c:'C1',t:'שגרת בוקר עם Aqua Jolt',m:[['new/cr09','v']],dl:'cr09.mp4',src:'#390 ‎@lironhazan_makeup: AM / PM routine, עם כתוביות באנגלית במקור',ed:'רק חלק ה־AM: 3.0–22.0 שניות. סה״כ 19 שניות, מושתק, כי במקור יש דיבור.',chk:'ג׳ל עיניים 2,039 · סרום 1,053 · ג׳ל קרם 941. כולם פעילים.',ask:''},
+{b:'appr',cr:'CR10',c:'C1',t:'חמישה רבי־מכר',m:[['new/cr10_1','sq'],['new/cr10_2','sq'],['new/cr10_3','sq'],['new/cr10_4','sq'],['new/cr10_5','sq']],dl:'cr10_1.jpg,cr10_2.jpg,cr10_3.jpg,cr10_4.jpg,cr10_5.jpg',src:'תמונות המוצר מהאתר, לפי הסדר באוסף Best Sellers: Hydra Sublime, INTENSE Eyeliner, Gold Premium לילה, Gold Premium סרום, LONGEVITY Foundation',ed:'חמישה כרטיסים 1080×1080. המוצר במרכז, והרקע הוא אותה תמונה מטושטשת. בלי טקסט על התמונה.',chk:'כל החמישה פעילים ובמלאי.',ask:'בספרייה אין פאקשוטים נקיים, ולכן התמונות מהאתר. שם הן ברוחב 444 פיקסלים בלבד, כך שעדיף לקבל מהלקוח קבצים ברזולוציה גבוהה.'},
+{b:'appr',cr:'CR11',c:'C1',t:'שגרת איפור של דוגמנית בוגרת',m:[['new/cr11','v']],dl:'cr11.mp4',src:'#298 צילום סטודיו של GA־DE: EVERLASTING LL 84 + SELFIE 851',ed:'שלושה חיתוכים: תוחם, שפתון ופודרה. סה״כ 22 שניות, מושתק.',chk:'⚠ SELFIE #851 באאוטלט, עם 0–1 במלאי. EVERLASTING #84 לא נמצא באתר ארה״ב. CRYSTAL LIGHTS #501 מהסרטון המקביל (#285) לא פעיל.',ask:'זה החומר היחיד בספרייה עם דוגמנית בגיל 45 ומעלה, אבל המוצרים שבו לא נמכרים. בפועל לא שמיש לקמפיין C1. אפשר להשתמש בו רק אם מכסים את שמות המוצרים, או לצלם מחדש.'},
+{b:'appr',cr:'CR12',c:'C2',t:'מאפרת מקצועית מדגימה',m:[['new/cr12','v']],dl:'cr12.mp4',src:'#391 ‎@rikiperetzmakeup: מאפרת על דוגמנית, סטודיו',ed:'שני חיתוכים: 1.5–18.5 (בסיס, קונסילר, קונטור, גבות) ו־48.5–53.5 (מראה סופי). סה״כ 22 שניות, מושתק.',chk:'CONTOUR STICK ON POINT #01 פעיל, 1,016. שאר המוצרים לא מסומנים בסרטון.',ask:'צריך שהלקוח יאשר מה המוצרים בסרטון, כדי לבדוק שכולם פעילים.'},
+{b:'appr',cr:'CR17',c:'C3',t:'האאוטלט: פריטים נבחרים',m:[['new/cr17','i45']],dl:'cr17.jpg',src:'תמונות המוצר מהאתר + הלוגו הרשמי',ed:'תמונה 4:5 בגודל 1080×1350. כותרת THE OUTLET בפונט Media Gothic, מסגרת זהב #C5A059. בלי אחוז הנחה, כי ההנחה לא הוגדרה.',chk:'TRUE COLOR #284 (159) · IDYLLIC #738 (202) · GLOW FX #02 (356) · SEEDOLOGY קרם עיניים (141). כולם באאוטלט ופעילים. את SELFIE #862 הוצאתי, כי הוא אדום.',ask:'אם רוצים מספר (למשל ״עד X% הנחה״), צריך לאשר אותו.'},
+{b:'appr',cr:'CR19',c:'C4',t:'השלמת שגרת Gold Premium',m:[['new/cr19_1','sq'],['new/cr19_2','sq'],['new/cr19_3','sq'],['new/cr19_4','sq']],dl:'cr19_1.jpg,cr19_2.jpg,cr19_3.jpg,cr19_4.jpg',src:'תמונות המוצר מהאתר',ed:'ארבעה כרטיסים 1080×1080: סרום, קרם יום, קרם לילה, קרם עיניים.',chk:'כולם פעילים ובמלאי.',ask:'אותה הערה על הרזולוציה כמו ב־CR10.'},
+{b:'no',cr:'CR13',c:'C1',t:'המבצע המרכזי ותנאי המימוש',ph:'f45',pt:'אחרי אישור המבצע',src:'',why:'ההצעות בלוח ינואר (35% בימים 1–10, ‏$100 ב־$75 בימים 18–24) עוד לא אושרו, וגם לא תואמות לגאנט הישראלי. אחרי האישור: באנר 4:5 ו־9:16 בסגנון באנרי דצמבר, בערך שעה עבודה.'},
+{b:'no',cr:'CR14',c:'C1',t:'המבצע על סל אמיתי',ph:'',pt:'הקלטת מסך מהאתר',src:'',why:'אי אפשר לצלם את ההנחה בקופה לפני שהמבצע עולה באתר.'},
+{b:'no',cr:'CR15',c:'C2',t:'הטבה להזמנה ראשונה',ph:'f45',pt:'אחרי אישור ההטבה',src:'',why:'משלוח חינם מעל $79 להזמנה ראשונה עוד לא אושר. היום סף המשלוח החינם באתר הוא $149.'},
+{b:'no',cr:'CR20',c:'C2 / C4',t:'המחשת הטבת משלוח',ph:'',pt:'אחרי אישור ההטבה',src:'',why:'תלוי באותה החלטה כמו CR15.'},
+{b:'no',cr:'CR18',c:'C4',t:'המלצה אמיתית של לקוחה',ph:'',pt:'צריך לצלם',src:'',why:'בכל 468 הקבצים בספרייה אין אף המלצה של לקוחה. כולם יוצרות ותוכן סטודיו. צריך לבקש מלקוחות סרטון, יחד עם אישור שימוש.'},
+{b:'no',cr:'C4 · שימור',c:'C4',t:'הצעה ללקוחות קיימות',ph:'f45',pt:'אחרי אישור ההצעה',src:'',why:'אין הצעה מאושרת ללקוחות חוזרות.'}];
+const mv=a=>a.m?`<div class="mv">${a.m.map(([f,t])=>t==='v'?`<video controls playsinline preload="none" poster="media/${f}.jpg" src="media/${f}.mp4"></video>`:`<img class="${t==='sq'?'sq':''}" src="media/${f}.jpg" alt="" loading="lazy" ${t==='i45'?'style="aspect-ratio:4/5;object-fit:contain;background:#fff"':''}>`).join('')}</div>`:`<div class="mv"><div class="ph ${a.ph||''}">${a.pt||''}</div></div>`;
+const CCm={C1:CC[0],C2:CC[1],C3:CC[2],C4:CC[3]};
+const cnt={};IT.forEach(a=>cnt[a.b]=(cnt[a.b]||0)+1);
+document.getElementById('ads-count').innerHTML=`<div><b>${IT.length}</b><span>פריטים בתוכנית</span></div>`+Object.entries(BK).map(([k,v])=>`<div><b class="${v[1]}">${cnt[k]||0}</b><span>${v[0]}</span></div>`).join('');
+const row=(l,v,c)=>v?`<dt>${l}</dt><dd${c?` class="${c}"`:''}>${v.replace(/(#\d+\s*\u200e?@[\w._]+|\u200e?@[\w._]+)/g,'<bdi>$1</bdi>')}</dd>`:'';
+document.getElementById('ads-groups').innerHTML=Object.entries(BK).map(([k,v])=>`<div class="bkh ${v[1]}"><h3>${v[0]} <span>${cnt[k]}</span></h3><p>${v[2]}</p></div><div class="acards">${IT.filter(a=>a.b===k).map(a=>{const col=CCm[a.c.slice(0,2)]||CC[4];const multi=a.m&&a.m.length>2;return `<div class="acard${multi?' wide':''}" style="--c:${col}">${mv(a)}<div class="bd"><div class="cd">${a.cd||a.cr} · ${a.c}</div><h4>${a.t}</h4><dl>${row('מקור',a.src)}${row('מה עשיתי',a.ed)}${row('בדיקה',a.chk)}${row('צריך החלטה',a.ask,'askd')}${row('למה חסר',a.why,'askd')}${row('עוד',a.more)}</dl>${a.dl?`<div class="dls">${a.dl.split(',').map((d,i,A)=>`<a class="dlb" href="${F(d)}" download>${A.length>1?'כרטיס '+(i+1):'הורדת קובץ מלא'+(d.endsWith('.mp4')?' (1080×1920)':'')}</a>`).join('')}</div>`:''}</div></div>`}).join('')}</div>`).join('');
 document.getElementById('aud-rows').innerHTML=AUD.map(r=>`<tr><td><bdi>${r[0]}</bdi></td><td>${r[1]}</td><td>${r[2]}</td><td class="${r[3].startsWith('חסר')?'st w':''}">${r[3]}</td></tr>`).join('');
 }</script>
 </body></html>

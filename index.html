@@ -317,16 +317,16 @@ const S={ok:'s-ready',ap:'s-make',ed:'s-part',ms:'s-miss',tb:'s-wait'};
 const cell=([t,s])=>t?`<td><span class="sb ${S[s]}">${t}</span></td>`:'<td class="gr">—</td>';
 const A=[
 ['1 · סומק ופנים',[['CR02 סטיק סומק','ok'],['המנצחת בשבוע 1','tb'],['ממשיכה','tb'],['ממשיכה','tb'],['ממשיכה','tb']]],
-['2 · סומק ופנים',[['CR01 ‏IDYLLIC (בדיקה)','ap'],['המנצחת, או CR12 מאפרת','ap'],['ממשיכה','tb'],['ממשיכה','tb'],['ממשיכה','tb']]],
+['2 · סומק ופנים',[['IDYLLIC קונסילר, סרטון של סיבל (+ CR01)','ok'],['המנצחת, או CR12 מאפרת','ap'],['ממשיכה','tb'],['ממשיכה','tb'],['ממשיכה','tb']]],
 ['3 · שפתיים',[['CR04 קרוסלת TRUE COLOR','ok'],['CR03 ‏TRUE COLOR (בדיקה)','ed'],['המנצחת','tb'],['ממשיכה','tb'],['ממשיכה','tb']]],
 ['4 · שפתיים',[['',''],['CR05 ‏SELFIE ‏#864 (בדיקה)','ap'],['המנצחת, או CR04 קרוסלה','tb'],['ממשיכה','tb'],['ממשיכה','tb']]],
 ['5 · עיניים',[['WAVELASH לפני/אחרי','ed'],['ממשיכה','tb'],['INTENSE: עמידות במים (בדיקה)','ed'],['המנצחת','tb'],['ממשיכה','tb']]],
-['6 · עיניים / בדיקה',[['',''],['',''],['INTENSE: מחזיק כל היום (בדיקה)','ed'],['CR25 הדרכה (בדיקה)','ed'],['המנצחת','tb']]],
+['6 · פנים / בדיקה',[['IDYLLIC ברונזר, סרטון של סיבל','ok'],['ממשיכה','tb'],['INTENSE: מחזיק כל היום (בדיקה)','ed'],['CR25 הדרכה (בדיקה)','ed'],['המנצחת','tb']]],
 ['7 · טיפוח יומי',[['CR09 ‏Aqua Jolt','ap'],['ממשיכה','tb'],['CR08 ‏Hydra Sublime','ap'],['המנצחת','tb'],['ממשיכה','tb']]],
-['8 · קטלוג / מבצע',[['קטלוג BEST SELLERS + פריט שני 50% (1–5) ו־$99=$25 (מ־5.1)','ms'],['קטלוג + $99=$25','ms'],['קטלוג + FLASH35 ‏(15–18)','ms'],['קטלוג + CR27 בסיס (בדיקה)','ed'],['קטלוג','ok']]]];
+['8 · קטלוג / מבצע',[['קטלוג BEST SELLERS + פריט שני 50% (1–4) ו־$99=$25 (מ־5.1)','ms'],['קטלוג + $99=$25','ms'],['קטלוג + FLASH35 ‏(15–18)','ms'],['קטלוג + CR27 בסיס (בדיקה)','ed'],['קטלוג','ok']]]];
 q('#ln-a').innerHTML=A.map(([n,w])=>`<tr><td><b>${n}</b></td>${w.map(cell).join('')}</tr>`).join('');
 const C=[
-['מבצעי הגאנט (תקציב מוגדל בימי מבצע)',[['פריט שני 50% ‏(1–5) · EYE DUO ‏(7–8) · LIP DUO ‏(10)','ed'],['LIP DUO ‏(11) · BASE ‏(13–14) · FLASH35 ‏(15–18)','ms'],['SKIN ‏(20–21) · GOLD DUO ‏(24–25) · CRYSTAL GLOW ‏(26–27) · משלוח ‏(28–31)','ms']]],
+['מבצעי הגאנט (תקציב מוגדל בימי מבצע)',[['פריט שני 50% ‏(1–4) · LIP DUO ‏(6–7) · EYE DUO ‏(10)','ed'],['EYE DUO ‏(11) · FLASH35 ‏(15–18)','ed'],['SKIN ‏(20–21) · GOLD DUO ‏(24–25) · משלוח ‏(28–31)','ms']]],
 ['סרטון הלקוח + P1T2 (הכי טוב בריטרגטינג: ROAS ‏2.94)',[['ממשיכה','ok'],['ממשיכה','ok'],['ממשיכה','ok']]],
 ['טיפוח פרימיום: שגרת Gold Premium',[['',''],['CR07','ap'],['ממשיכה','tb']]],
 ['חידוש מלאי בטיפוח',[['',''],['',''],['CR19 / CR28','ed']]],
@@ -358,6 +358,13 @@ q('#ln-prep').innerHTML=P.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class=
 <div id="gt-sum" style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0"></div>
 <div class="tw"><table><thead><tr><th>תאריך</th><th>מבצע</th><th>קמפיין</th><th>קהל</th><th>מדיה</th><th>סטטוס</th><th>מה חסר</th><th>מוכן עד</th></tr></thead><tbody id="gt-rows"></tbody></table></div>
 <p class="mut">הגבלה: 50% (פריט שני) עובר את תקרת ה־40% במודעות. זה מבצע של הלקוח, ולכן צריך אישור לנוסח. במודעות לא כותבים <bdi>free gift</bdi> ולא קוד קופון.</p>
+<h3 style="margin-top:22px">ספריית החומרים לינואר (עודכן 23.12)</h3>
+<div class="tw"><table><thead><tr><th>חומר</th><th>מקור</th><th>שימוש בינואר</th><th>הערה</th></tr></thead><tbody>
+<tr><td><img src="media/jan/conc.jpg" alt="" style="width:44px;height:78px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-inline-end:6px"><a href="https://drive.google.com/file/d/1AsWxj_KbY4YLu16neRddWIEj0_vJRBxg/view" target="_blank" rel="noopener"><bdi>IDYLLIC BRIGHTENING CONCEALER</bdi></a>, ‏15 שנ׳, 9:16</td><td>הסטודיו של סיבל, דרך שרון</td><td>A, וידאו קבוע לכל החודש</td><td><span class="sb s-ready">נבחר לשימוש</span> טקסט באנגלית, בלי מחיר</td></tr>
+<tr><td><img src="media/jan/bronz.jpg" alt="" style="width:44px;height:78px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-inline-end:6px"><a href="https://drive.google.com/file/d/1Jib03DDW0JMUvEu2stbTDzYfNIdtYs56/view" target="_blank" rel="noopener"><bdi>IDYLLIC BRONZING POWDER</bdi> 62/65/66</a>, ‏12 שנ׳, 9:16</td><td>הסטודיו של סיבל, דרך שרון</td><td>A, וידאו קבוע לכל החודש</td><td><span class="sb s-ready">נבחר לשימוש</span> טקסט באנגלית, בלי מחיר</td></tr>
+<tr><td><a href="https://drive.google.com/drive/folders/1ew0DAGpYztX0KQpwaC78mRL9QwwrAQHm" target="_blank" rel="noopener">אינסטגרם <bdi>@gade_cosmetics</bdi></a>: ‏23 סרטונים ו־11 תמונות (ספטמבר עד דצמבר)</td><td>הפיד הבינלאומי</td><td>שובצו בטבלה למעלה: LIP, EYE, <bdi>WINTER IN COLOR</bdi>, <bdi>GOLD PREMIUM</bdi>, <bdi>FLASH35</bdi>, משלוח חינם</td><td><span class="sb s-part">צריך עריכה</span> אין עברית על המסך. צריך לבדוק את שפת הסאונד בסרטונים שיש בהם דיבור, ואת הזכויות לשימוש ממומן בסרטוני המשפיעניות</td></tr>
+</tbody></table></div>
+<p class="mut">לא נכנסו: הסרטון <bdi>BAG IT LOVE IT</bdi> (יש בו בושם, והמבצע של המתנה הסתיים), והקרוסלה של <bdi>GLOW FX</bdi> מ־10.12 (ייתכן שהדוגמנית היא LARA). כל החומרים נמצאים בתיקייה ״סרטונים״ של שרון בדרייב.</p>
 </section>
 <script>
 (()=>{
@@ -365,21 +372,20 @@ const q=s=>document.querySelector(s);
 const S={ok:['s-ready','קיים'],ap:['s-make','מחכה לאישור'],ed:['s-part','צריך עריכה'],ms:['s-miss','חסר']};
 const th=f=>f?`<img src="media/${f}" alt="" loading="lazy" style="width:44px;height:58px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-inline-end:4px">`:'';
 const R=[
-['1–5.1','50% על הפריט השני (המשך מדצמבר)','C + באנר באתר','מבקרות ועגלות 30 יום, רוכשות','סרטון המבצע של הלקוח',['client.jpg'],'ok','אישור נוסח (מעל 40%)','—'],
+['1–4.1','50% על הפריט השני (המשך מדצמבר)','C + באנר באתר','מבקרות ועגלות 30 יום, רוכשות','סרטון המבצע של הלקוח',['client.jpg'],'ok','אישור נוסח (מעל 40%)','—'],
+['5–31.1','<bdi>IDYLLIC</bdi>: קונסילר וברונזר (סרטוני הסטודיו של סיבל, באנגלית)','A, מודעות וידאו קבועות לכל החודש','רחב בלי רוכשות 7 ימים','<bdi>IDYLLIC CONCEALER</bdi> ‏15 שנ׳, <bdi>BRONZING POWDER</bdi> ‏62/65/66 ‏12 שנ׳. ההצעה של השבוע נכתבת בטקסט המודעה ולא בסרטון',['jan/conc.jpg','jan/bronz.jpg'],'ok','להעלות למטא כמודעות מושהות, ולחבר לדף המוצר','30.12'],
 ['1–5.1','<bdi>VITALAGE 10ML</bdi> במתנה מעל $99','—','—','אין',[],'ms','המוצר לא פעיל באתר האמריקאי. לבחור <bdi>CB2 10ML</bdi> או <bdi>GOLD PREMIUM 3ML</bdi>, ואז עיצוב','30.12'],
 ['כל החודש','אאוטלט','B','רחב','CR16 קרוסלה דינמית, CR17, CR31',['new/cr17.jpg'],'ok','—','—'],
-['3–31.1','<bdi>WINTER IN COLOR</bdi>: סומק ושפתון','A, מקומות 1–4','רחב בלי רוכשות 7 ימים','CR02, CR01, CR04, CR05',['ig04.jpg','new/cr01.jpg','new/cr05.jpg'],'ap','אישור של שרון ל־CR01 ול־CR05','30.12'],
+['3–31.1','<bdi>WINTER IN COLOR</bdi>: סומק ושפתון','A, מקומות 1–4','רחב בלי רוכשות 7 ימים','CR02, CR01, CR04, CR05. חדש מהאינסטגרם: <bdi>GLOW FX</bdi> ‏Destination Glow, סווטץ׳ ו־Blush x Contour',['ig04.jpg','new/cr01.jpg','jan/destglow.jpg','jan/blushswatch.jpg','jan/blushcont.jpg'],'ap','אישור של שרון ל־CR01 ול־CR05. ב־Blush x Contour יש דיבור, ולכן צריך לבדוק את שפת הסאונד','30.12'],
 ['3–31.1','<bdi>TRUE COLOR</bdi> ב־$19 או 2 ב־$40','A מקום 3, ו־C כמוצר משלים','רחב, ריטרגטינג','CR04 קרוסלה, CR03 עם מחיר',['tc_0.jpg','new/cr03.jpg'],'ed','לבחור מנגנון אחד, ולהוסיף את המחיר ל־CR03','1.1'],
-['3–31.1','סטרייקים <bdi>GOLD PREMIUM</bdi>','C','רוכשות טיפוח ומבקרות','CR07, CR19',['new/cr07.jpg','new/cr19_1.jpg'],'ap','אישור ל־CR07. ל־CR19 צריך תמונות ברזולוציה גבוהה','1.1'],
-['5–28.1','מבצע מסגרת: $99 = $25 הנחה','A מקום 8, C','כולם','CR13: המבצע ותנאי המימוש',[],'ms','עיצוב באנר 4:5 ו־9:16','3.1'],
-['7–8.1','48H <bdi>EYE DUO</bdi>: מסקרה ואייליינר ב־$35','C + מייל/SMS','ריטרגטינג, רוכשות שפתיים (משלים)','<bdi>WAVELASH</bdi> ‏#126–128, <bdi>INTENSE</bdi> ‏#20–23, CR30',['es_0.jpg'],'ed','חיתוך ל־9:16 וכרטיס מחיר','5.1'],
-['10–11.1','48H <bdi>LIP DUO</bdi>: <bdi>EVERLASTING</bdi> ועיפרון ב־$35','C + מייל/SMS','ריטרגטינג, רוכשות','אין',[],'ms','תמונות מוצר ברזולוציה גבוהה של <bdi>EVERLASTING</bdi> ושל העיפרון','8.1'],
-['13–14.1','48H <bdi>PERFECT BASE</bdi>: מייקאפ וקונסילר ב־$45','C + מייל','ריטרגטינג','CR27 (‏#192 קונסילר)',[],'ed','חיתוך וכרטיס מחיר','11.1'],
-['15–18.1','<bdi>FLASH35</bdi>, סוף השבוע של <bdi>MLK</bdi>','A מקום 8, C עם תקציב מוגדל','כולם','CR13 בגרסת 35%, ‏CR14 הקלטת קופה',[],'ms','עיצוב באנר. הקלטת מסך אחרי שהקוד עולה לאתר','13.1'],
-['20–21.1','48H <bdi>WINTER SKIN ROUTINE</bdi>: <bdi>HYDRA SUBLIME</bdi> וג׳ל ניקוי במתנה','C + מייל','רוכשות טיפוח לפני 90–180 יום','CR08, וכרטיס מתנה',['new/cr08.jpg'],'ap','אישור ל־CR08. כרטיס מתנה חסר','18.1'],
-['24–25.1','48H <bdi>GOLD PREMIUM DUO</bdi> ב־$110','C','רוכשות טיפוח','CR07, ‏CR19',['new/cr07.jpg','new/cr19_2.jpg'],'ap','אישור. רזולוציה גבוהה ל־CR19','22.1'],
-['26–27.1','48H לק <bdi>CRYSTAL GLOW</bdi> במתנה מעל $49','C + מייל','ריטרגטינג','אין',[],'ms','צילום או תמונות מוצר. בלי הניסוח <bdi>free gift</bdi>','24.1'],
-['28–31.1','משלוח חינם מעל $99','C + באנר באתר','ריטרגטינג','CR20',[],'ms','היום הסף באתר $149. צריך החלטה על $99, ואז עיצוב','26.1']];
+['3–31.1','סטרייקים <bdi>GOLD PREMIUM</bdi>','C','רוכשות טיפוח ומבקרות','CR07, CR19. חדש מהאינסטגרם: סרטון 8 שנ׳ של <bdi>GOLD PREMIUM</bdi> קרם עיניים',['new/cr07.jpg','new/cr19_1.jpg','jan/goldeye.jpg'],'ap','אישור ל־CR07. ל־CR19 צריך תמונות ברזולוציה גבוהה','1.1'],
+['5–28.1','מבצע מסגרת: $99 = $25 הנחה','A מקום 8, C','כולם','CR13: המבצע ותנאי המימוש. במודעות הווידאו (<bdi>IDYLLIC</bdi> ‏×2) ההצעה נכתבת בטקסט',['jan/conc.jpg','jan/bronz.jpg'],'ms','עיצוב באנר 4:5 ו־9:16','3.1'],
+['6–7.1','48H <bdi>LIP DUO</bdi>: <bdi>EVERLASTING</bdi> ועיפרון ב־$35 (DROP 01)','C + מייל/SMS','ריטרגטינג, רוכשות','מהאינסטגרם: <bdi>EVERLASTING LIP LINER</bdi> בחמישה גוונים (7 שנ׳), <bdi>SELFIE</bdi> שפתון ועיפרון (33 שנ׳)',['jan/lipliner.jpg','jan/lipmatch.jpg'],'ed','כרטיס מחיר $35 בסוף, וקיצור הסרטון של 33 השניות. צריך לבדוק את שפת הסאונד','4.1'],
+['10–11.1','48H <bdi>EYE DUO</bdi>: מסקרה ואייליינר ב־$35 (DROP 02)','C + מייל/SMS','ריטרגטינג, רוכשות שפתיים (משלים)','<bdi>WAVELASH</bdi> ‏#126–128, <bdi>INTENSE</bdi> ‏#20–23, CR30. חדש מהאינסטגרם: <bdi>EVERLASTING EYELINER 303</bdi> של ketty_arama (15 שנ׳), Choose your mascara',['es_0.jpg','jan/eyeliner.jpg','jan/mascara.jpg'],'ed','כרטיס מחיר $35. לבדוק אם יש זכויות לשימוש ממומן בסרטון של המשפיענית','8.1'],
+['15–18.1','<bdi>FLASH35</bdi>, סוף השבוע של <bdi>MLK</bdi> (DROP 03)','A מקום 8, C עם תקציב מוגדל','כולם','CR13 בגרסת 35%, ‏CR14 הקלטת קופה. וידאו מהאינסטגרם: <bdi>SELFIE</bdi> Get The Look וסווטץ׳ הפלטה',['jan/selfielook.jpg','jan/selfieswatch.jpg'],'ms','עיצוב באנר. הקלטת מסך אחרי שהקוד עולה לאתר','13.1'],
+['20–21.1','48H <bdi>WINTER SKIN ROUTINE</bdi>: <bdi>HYDRA SUBLIME</bdi> וג׳ל ניקוי במתנה (DROP 04)','C + מייל','רוכשות טיפוח לפני 90–180 יום','CR08, וכרטיס מתנה. תמונה מהאינסטגרם: <bdi>HYDRA SUBLIME</bdi> על רקע אדום',['new/cr08.jpg','jan/hydra.jpg'],'ap','אישור ל־CR08. כרטיס מתנה חסר','18.1'],
+['24–25.1','48H <bdi>GOLD PREMIUM DUO</bdi> ב־$110 (DROP 05)','C','רוכשות טיפוח','CR07, ‏CR19, וסרטון קרם העיניים מהאינסטגרם',['new/cr07.jpg','new/cr19_2.jpg','jan/goldeye.jpg'],'ap','אישור. רזולוציה גבוהה ל־CR19','22.1'],
+['28–31.1','משלוח חינם מעל $99 (DROP 06)','C + באנר באתר','ריטרגטינג','CR20. וידאו <bdi>LONGEVITY</bdi> עם ביקורות (9 שנ׳) מהאינסטגרם',['jan/longev.jpg'],'ms','היום הסף באתר $149. צריך החלטה על $99, ואז עיצוב','26.1']];
 q('#gt-rows').innerHTML=R.map(r=>`<tr><td class="n"><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[5].map(th).join('')}${r[4]}</td><td><span class="sb ${S[r[6]][0]}">${S[r[6]][1]}</span></td><td>${r[7]}</td><td class="n"><b>${r[8]}</b></td></tr>`).join('');
 const c={};R.forEach(r=>c[r[6]]=(c[r[6]]||0)+1);
 q('#gt-sum').innerHTML=Object.keys(S).map(k=>`<span class="sb ${S[k][0]}">${S[k][1]}: ${c[k]||0}</span>`).join('');
